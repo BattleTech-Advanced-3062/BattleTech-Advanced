@@ -8,7 +8,7 @@
 		},
 		"BonusDescriptions": [
 				"ReservedSlots: 2",
-				"RunSpeed: +0.3",
+				"RunSpeed: +0.2",
 				"HeatGenerated: +10%",
 				"UpgradeWeight: 25%"
 			],
@@ -72,7 +72,7 @@
 			"statisticData": {
 				"statName": "CBTBE_RunMultiMod",
 				"operation": "Float_Add",
-				"modValue": "0.4",
+				"modValue": "0.2",
 				"modType": "System.Single"
 			},
 			"nature": "Buff"
