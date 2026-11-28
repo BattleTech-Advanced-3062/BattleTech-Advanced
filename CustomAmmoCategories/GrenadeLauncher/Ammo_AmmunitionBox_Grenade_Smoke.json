@@ -20,14 +20,14 @@
 			"SmokeSight: 80%",
 			"Signature: 25%",
 			"CostPerShot: 500",
-			"AmmoCount: 8"
+			"AmmoCount: 6"
 		],
 		"AmmoCost": {
 			"PerUnitCost": 500
 		}
 	},
 	"AmmoID": "Ammunition_Grenade_Smoke",
-	"Capacity": 8,
+	"Capacity": 6,
 	"Description": {
 		"Cost": 40000,
 		"Rarity": 1,

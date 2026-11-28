@@ -14,15 +14,15 @@
 		},
 		"BonusDescriptions": [
 			"AreaOfEffect: 30",
-			"AreaOfEffectDmg: 15",
-			"AreaOfEffectHeatDmg: 30",
+			"AreaOfEffectDmg: 10",
+			"AreaOfEffectHeatDmg: 20",
 			"AreaOfEffectSTABDmg: 5",
 			"AlwaysStartsFireAnywhere",
 			"FireTerrainSize: 1",
 			"FireTerrainDuration: 2",
 			"FireTerrainStrength: 2",
 			"CostPerShot: 500",
-			"AmmoCount: 8",
+			"AmmoCount: 6",
 			"OHDamage: 50%",
 			"AntiBA: 150%"
 		],
@@ -31,7 +31,7 @@
 		}
 	},
 	"AmmoID": "Ammunition_Grenade_Inferno",
-	"Capacity": 8,
+	"Capacity": 6,
 	"Description": {
 		"Cost": 40000,
 		"Rarity": 1,
