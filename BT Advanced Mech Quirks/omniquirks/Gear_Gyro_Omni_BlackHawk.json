@@ -33,7 +33,7 @@
 			"ignore_damage"
 		],
 		"BonusDescriptions": [
-			"JumpDistance: +50%",
+			"JumpDistance: +35%",
 			"HeatPerTurn: -6",
 			"ArmAccuracy: +2",
 			"GyroStab: 60",
@@ -142,7 +142,7 @@
 			"statisticData": {
 				"statName": "JumpDistanceMultiplier",
 				"operation": "Float_Multiply",
-				"modValue": "1.5",
+				"modValue": "1.35",
 				"modType": "System.Single"
 			},
 			"nature": "Buff"
