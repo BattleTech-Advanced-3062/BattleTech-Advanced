@@ -1,0 +1,1134 @@
+{
+	"Key": "MC2_06",
+	"Metadata": {
+		"DesignerVersion": "1.0",
+		"MinCompatibleMCVersion": "1.4.2",
+		"ContractTypeVersion": "0",
+		"Author": "KOS\nMC2 by FASA Interactive, Micropose & MS"
+	},
+	"Plots": [
+		{"Name": "Plot1", "Variant": "Default", "IsActive": true}
+	],
+	"Chunks": [
+		{
+			"Name": "Chunk_PlayerLance",
+			"Type": "Chunk",
+			"SubType": "PlayerLance",
+			"Children": [
+				{
+					"Name": "Spawner_PlayerLance",
+					"Type": "Spawner",
+					"SubType": "SimpleLance",
+					"Description": "",
+					"Guid": "76b654a6-4f2c-4a6f-86e6-d4cf868335fe",
+					"Team": "Player1",
+					"SpawnPointGuids": [
+						"ec9d2280-ca9a-4d90-8a20-963d8a4c0a39",
+						"5df48a48-1840-49b0-84e9-126847053afa",
+						"a55fc76c-c955-4b61-bb64-2608c9beb9f5",
+						"0f10a383-7325-4726-b2c4-a0ef416e4b27",
+						"5bd6cdbe-c20b-40a1-b93c-ccac95a38741",
+						"d3c659df-6471-49cd-b5a2-dad533e48cd8",
+						"ed7dce24-d8e0-4d8e-8443-ac299b807a94",
+						"d001b77a-43bc-467b-82cf-31b02d87fb7b",
+						"b3779250-80f0-4290-90fd-0e3e4767da37",
+						"7995627d-0f10-4ec8-b747-86e540df7235",
+						"6341d888-3950-4c2d-bf9e-80fd9d9dad4d",
+						"816d3962-2a7e-480e-963f-08ba623a6aef",
+						"f431afe4-6fc0-46ed-a9d2-42131bbf79b3",
+						"5fbfd266-9522-4636-b5b6-8bd44ac2d15d",
+						"10050749-bdf2-4add-ba62-28ee5f169406",
+						"5c995dc3-3097-4347-a8e4-af50881c7c6c"
+					],
+					"Position": { "Type": "World", "Value": { "x": -406.00, "y": 287.25, "z": 72.74 } },
+					"Rotation": { "Type": "World", "Value": { "x": 0.0, "y": 0.0, "z": 0.0 } },
+					"SpawnPointPositions": {
+						"ec9d2280-ca9a-4d90-8a20-963d8a4c0a39": { "x": 0.0, "y": 0.0, "z": 0.0 },
+						"5df48a48-1840-49b0-84e9-126847053afa": { "x": 28.00, "y": -11.18, "z": 0.00 },
+						"a55fc76c-c955-4b61-bb64-2608c9beb9f5": { "x": -14.00, "y": 0.49, "z": -24.25 },
+						"0f10a383-7325-4726-b2c4-a0ef416e4b27": { "x": 14.00, "y": -12.38, "z": -24.25 },
+						"5bd6cdbe-c20b-40a1-b93c-ccac95a38741": { "x": -28.0, "y": -2.4, "z": -48.5 },
+						"d3c659df-6471-49cd-b5a2-dad533e48cd8": { "x": 0.0, "y": -12.7, "z": -48.5 },
+						"ed7dce24-d8e0-4d8e-8443-ac299b807a94": { "x": -14.0, "y": -10.36, "z": -72.74 },
+						"d001b77a-43bc-467b-82cf-31b02d87fb7b": { "x": 14.0, "y": -20.9, "z": -72.7 },
+						"b3779250-80f0-4290-90fd-0e3e4767da37": { "x": 112.00, "y": -56.51, "z": -242.48 },
+						"7995627d-0f10-4ec8-b747-86e540df7235": { "x": 140.00, "y": -65.87, "z": -242.48 },
+						"6341d888-3950-4c2d-bf9e-80fd9d9dad4d": { "x": 126.00, "y": -63.40, "z": -266.72 },
+						"816d3962-2a7e-480e-963f-08ba623a6aef": { "x": 154.0, "y": -66.0, "z": -266.7 },
+						"f431afe4-6fc0-46ed-a9d2-42131bbf79b3": { "x": 196.00, "y": -53.48, "z": -193.98 },
+						"5fbfd266-9522-4636-b5b6-8bd44ac2d15d": { "x": 224.00, "y": -54.08, "z": -193.98 },
+						"10050749-bdf2-4add-ba62-28ee5f169406": { "x": 210.00, "y": -62.54, "z": -218.23 },
+						"5c995dc3-3097-4347-a8e4-af50881c7c6c": { "x": 238.0, "y": -60.2, "z": -218.2 }
+					},
+					"SpawnPointRotations": {}, 
+					"SpawnType": "Instant", "MountOn": {},
+					"SpawnUnitTypeHint": "Mech",
+					"PreciseSpawnPoints": false,
+					"AlertLanceOnSpawn": false,
+					"DefaultDetectionRange": 200.0,
+					"Tags": ["Player_1"]
+				}
+			]
+		},
+		{
+			"Name": "Chunk_Target_Lance_01",
+			"Type": "Chunk",
+			"SubType": "Container",
+			"Guid": "80cb669a-c6c2-4838-b02b-46c98803bc75",
+			"StartingStatus": "Active",
+			"ControlledByContract": false,
+			"OnActiveExecute": [],
+			"Children": [
+				{
+					"Name": "Spawner_Target_Lance_01",
+					"Type": "Spawner",
+					"SubType": "SimpleLance",
+					"Description": "",
+					"Guid": "f78cce05-8078-4f5d-b240-256af1f7f71b",
+					"Team": "Target",
+					"SpawnPointGuids": [
+						"67d95242-284a-4316-b93d-7c03951e1664",
+						"d50c4ce7-6596-49c2-947d-28d3c95a8d6d"
+					],
+					"Position": { "Type": "World", "Value": { "x": -546.00, "y": 283.76, "z": 800.20 } },
+					"Rotation": { "Type": "World", "Value": { "x": 0.0, "y": 180.0, "z": 0.0 } },
+					"SpawnPointPositions": {
+						"67d95242-284a-4316-b93d-7c03951e1664": { "x": 0.0, "y": 0.0, "z": 0.0 },
+						"d50c4ce7-6596-49c2-947d-28d3c95a8d6d": { "x": -28.00, "y": -2.99, "z": 0.00 }
+					},
+					"SpawnPointRotations": {}, "MountOn": {},
+					"SpawnType": "Instant",
+					"SpawnUnitTypeHint": "Mech",
+					"PreciseSpawnPoints": false,
+					"AlertLanceOnSpawn": true,
+					"DefaultDetectionRange": 200.0,
+					"Tags": ["Hostiles"],
+					"AI": [{"Type": "MagicKnowledgeByTag", "Action": "Add", "Tags": ["Player_1"]}]
+				},
+				{
+					"Name": "Objective_Defeat_Target_Lance_01",
+					"Type": "Objective",
+					"SubType": "DestroyLance",
+					"Description": "",
+					"Guid": "441e4360-9a2c-46df-a140-6c9497129d0d",
+					"ContractObjectiveGuid": "73275787-720a-4c33-9f20-953b1bbf48bd",
+					"Title": "Destroy Defense Grid Control Guards",
+					"Priority": 5,
+					"DisplayToUser": true,
+					"IsPrimaryObjective": false,
+					"LanceToDestroyGuid": "f78cce05-8078-4f5d-b240-256af1f7f71b"
+				},
+				{
+					"Name": "Region_Target_Lance_01_Zone",
+					"Type": "Region",
+					"SubType": "Normal",
+					"Guid": "27957ebb-e48e-48e7-9992-c9576a48ff77",
+					"RegionDefId": "regionDef_Positive",
+					"Position": {"Type": "World", "Value": { "x": 616.0, "y": 157.08, "z": 387.97 } },
+  					"Rotation": {"Type": "World", "Value": { "x": 0, "y": 0, "z": 0 }},
+  					"Radius": 360
+				}
+			]
+		},
+		{
+			"Name": "Chunk_Target_Lance_03",
+			"Type": "Chunk",
+			"SubType": "Container",
+			"Guid": "bf776b5b-1215-40b5-853f-4023793cdae3",
+			"StartingStatus": "Inactive",
+			"ControlledByContract": false,
+			"Children": [
+				{
+					"Name": "Spawner_Target_Lance_03",
+					"Type": "Spawner",
+					"SubType": "SimpleLance",
+					"Description": "",
+					"Guid": "fddf5e8b-07c6-492b-861e-2d9c2bde80ee",
+					"Team": "Target",
+					"SpawnPointGuids": [
+						"37634f3f-6855-4572-b526-1fa66e770831",
+						"c2f52419-e1ba-43db-bb53-f2d21eba4f8c",
+						"3ae6c2d2-470c-4c61-866a-1e2ff3cfb918"
+					],
+					"Position": { "Type": "World", "Value": { "x": -924.00, "y": 276.80, "z": 921.44 } },
+					"Rotation": { "Type": "World", "Value": { "x": 0.0, "y": 115.0, "z": 0.0 } },
+					"SpawnPointPositions": {
+						"37634f3f-6855-4572-b526-1fa66e770831": { "x": 0.0, "y": 0.0, "z": 0.0 },
+						"c2f52419-e1ba-43db-bb53-f2d21eba4f8c": { "x": -14.00, "y": 0.12, "z": 24.25 },
+						"3ae6c2d2-470c-4c61-866a-1e2ff3cfb918": { "x": -28.00, "y": -3.11, "z": 0.00 }
+					},
+					"SpawnPointRotations": {}, "MountOn": {},
+					"SpawnType": "Instant",
+					"SpawnUnitTypeHint": "Mech",
+					"PreciseSpawnPoints": false,
+					"AlertLanceOnSpawn": true,
+					"DefaultDetectionRange": 200.0,
+					"Tags": ["Hostiles"],
+					"AI": [
+						{"Type": "MagicKnowledgeByTag", "Action": "Add", "Tags": ["Player_1"]},
+						{"Type": "PrioritiseTaggedUnit", "Tags": ["BaseAries"], "Priority": 10}
+					]
+				},
+				{
+					"Name": "Objective_Defeat_Target_Lance_03",
+					"Type": "Objective",
+					"SubType": "DestroyLance",
+					"Description": "",
+					"Guid": "c2b71e9d-6d6a-4c51-b317-79a53a556858",
+					"ContractObjectiveGuid": "73275787-720a-4c33-9f20-953b1bbf48bd",
+					"Title": "Destroy Initial Wave of Attackers",
+					"Priority": 4,
+					"DisplayToUser": true,
+					"IsPrimaryObjective": true,
+					"LanceToDestroyGuid": "fddf5e8b-07c6-492b-861e-2d9c2bde80ee"
+				}
+			]
+		},
+		{
+			"Name": "Chunk_Target_Lance_04",
+			"Type": "Chunk",
+			"SubType": "Container",
+			"Guid": "96baf0af-9aac-4962-ada0-50c95809c9a6",
+			"StartingStatus": "Inactive",
+			"ControlledByContract": false,
+			"OnActiveExecute": [],
+			"Children": [
+				{
+					"Name": "Spawner_Target_Lance_04",
+					"Type": "Spawner",
+					"SubType": "SimpleLance",
+					"Description": "",
+					"Guid": "9cd2da77-9a07-4c41-afbe-bbfdfbe0a257",
+					"Team": "Target",
+					"SpawnPointGuids": [
+						"8b83155c-95b9-486c-acba-9621a0a88ac5",
+						"5ac42749-004e-46a6-9e39-16530ceaafb1",
+						"5d56649b-20a9-4b5f-8b48-4fd147ade7cf",
+						"4b762f22-4c5b-4b80-8a05-3ad929e27a8f"
+					],
+					"Position": { "Type": "World", "Value": { "x": 490.00, "y": 264.20, "z": 897.20 } },
+					"Rotation": { "Type": "World", "Value": { "x": 0.0, "y": 225.0, "z": 0.0 } },
+					"SpawnPointPositions": {
+						"8b83155c-95b9-486c-acba-9621a0a88ac5": { "x": 0.0, "y": 0.0, "z": 0.0 },
+						"5ac42749-004e-46a6-9e39-16530ceaafb1": { "x": -14.00, "y": -2.45, "z": 24.25 },
+						"5d56649b-20a9-4b5f-8b48-4fd147ade7cf": { "x": 14.00, "y": 0.93, "z": 24.25 },
+						"4b762f22-4c5b-4b80-8a05-3ad929e27a8f": { "x": 0.00, "y": -2.94, "z": 48.49 }
+					},
+					"SpawnPointRotations": {}, "MountOn": {},
+					"SpawnType": "Instant",
+					"SpawnUnitTypeHint": "Mech",
+					"PreciseSpawnPoints": false,
+					"AlertLanceOnSpawn": true,
+					"DefaultDetectionRange": 200.0,
+					"Tags": ["Hostiles"],
+					"AI": [{"Type": "MagicKnowledgeByTag", "Action": "Add", "Tags": ["Player_1"]}]
+				},
+				{
+					"Name": "Objective_Defeat_Target_Lance_04",
+					"Type": "Objective",
+					"SubType": "DestroyLance",
+					"Description": "",
+					"Guid": "0093c92b-8b4e-413f-ab83-e90080bdbe44",
+					"ContractObjectiveGuid": "73275787-720a-4c33-9f20-953b1bbf48bd",
+					"Title": "Repel Northern assault forces",
+					"Priority": 3,
+					"DisplayToUser": true,
+					"IsPrimaryObjective": true,
+					"LanceToDestroyGuid": "9cd2da77-9a07-4c41-afbe-bbfdfbe0a257"
+				}
+			]
+		},
+		{
+			"Name": "Chunk_Target_Lance_05",
+			"Type": "Chunk",
+			"SubType": "Container",
+			"Guid": "ca19cb2c-07e1-43a0-9b73-ed387ba0de5a",
+			"StartingStatus": "Inactive",
+			"ControlledByContract": false,
+			"OnActiveExecute": [],
+			"Children": [
+				{
+					"Name": "Spawner_Target_Lance_05",
+					"Type": "Spawner",
+					"SubType": "SimpleLance",
+					"Description": "",
+					"Guid": "c76a6d7f-2e68-46f8-b2b1-797b5c46462c",
+					"Team": "Target",
+					"SpawnPointGuids": [
+						"24f0af6b-6e66-46fc-8561-25dc66fb8f8f",
+						"72837ee7-79ed-4f8e-9058-55514e7a4999"
+					],
+					"Position": { "Type": "World", "Value": { "x": 854.00, "y": 217.26, "z": -509.22 } },
+					"Rotation": { "Type": "World", "Value": { "x": 0.0, "y": 310.0, "z": 0.0 } },
+					"SpawnPointPositions": {
+						"24f0af6b-6e66-46fc-8561-25dc66fb8f8f": { "x": 0.0, "y": 0.0, "z": 0.0 },
+						"72837ee7-79ed-4f8e-9058-55514e7a4999": { "x": 14.00, "y": 0.00, "z": -24.25 }
+					},
+					"SpawnPointRotations": {}, "MountOn": {},
+					"SpawnType": "Instant",
+					"SpawnUnitTypeHint": "Mech",
+					"PreciseSpawnPoints": false,
+					"AlertLanceOnSpawn": true,
+					"DefaultDetectionRange": 200.0,
+					"Tags": ["Hostiles"],
+					"AI": [{"Type": "MagicKnowledgeByTag", "Action": "Add", "Tags": ["Player 1"]}]
+				},
+				{
+					"Name": "Objective_Defeat_Target_Lance_05",
+					"Type": "Objective",
+					"SubType": "DestroyLance",
+					"Description": "",
+					"Guid": "7b4e9d84-4d93-43bb-a42f-1647ab66d17c",
+					"ContractObjectiveGuid": "73275787-720a-4c33-9f20-953b1bbf48bd",
+					"Title": "Destroy incoming Southeastern forces ",
+					"Priority": 2,
+					"DisplayToUser": true,
+					"IsPrimaryObjective": true,
+					"LanceToDestroyGuid": "c76a6d7f-2e68-46f8-b2b1-797b5c46462c"
+				}
+			]
+		},
+		{
+			"Name": "Chunk_Target_Lance_06",
+			"Type": "Chunk",
+			"SubType": "Container",
+			"Guid": "99999853-b45f-4f30-85c3-3febcbdd7521",
+			"StartingStatus": "Inactive",
+			"ControlledByContract": false,
+			"OnActiveExecute": [],
+			"Children": [
+				{
+					"Name": "Spawner_Target_Lance_06",
+					"Type": "Spawner",
+					"SubType": "SimpleLance",
+					"Description": "",
+					"Guid": "a7944fc0-efe6-44e4-a5fc-b32fb14dbb3b",
+					"Team": "Target",
+					"SpawnPointGuids": [
+						"693f94f8-0a0a-49e5-8059-7880f662318a",
+						"3d9462b0-03e7-40b6-814a-9eceda8df20d",
+						"06c2b57f-5d6e-445d-a84a-1c38ba9e2569",
+						"b42a763a-fe97-4d01-adb0-f30c7bf26e95"
+					],
+					"Position": { "Type": "World", "Value": { "x": -924.00, "y": 232.88, "z": 387.97 } },
+					"Rotation": { "Type": "World", "Value": { "x": 0.0, "y": 90.0, "z": 0.0 } },
+					"SpawnPointPositions": {
+						"693f94f8-0a0a-49e5-8059-7880f662318a": { "x": 0.0, "y": 0.0, "z": 0.0 },
+						"3d9462b0-03e7-40b6-814a-9eceda8df20d": { "x": -14.00, "y": 0.00, "z": 24.25 },
+						"06c2b57f-5d6e-445d-a84a-1c38ba9e2569": { "x": -14.00, "y": 0.00, "z": -24.24 },
+						"b42a763a-fe97-4d01-adb0-f30c7bf26e95": { "x": -28.00, "y": 0.00, "z": 0.00 }
+					},
+					"SpawnPointRotations": {}, "MountOn": {},
+					"SpawnType": "Instant",
+					"SpawnUnitTypeHint": "Mech",
+					"PreciseSpawnPoints": false,
+					"AlertLanceOnSpawn": true,
+					"DefaultDetectionRange": 200.0,
+					"Tags": ["Hostiles"],
+					"AI": [{"Type": "MagicKnowledgeByTag", "Action": "Add", "Tags": ["Player_1"]}]
+				},
+				{
+					"Name": "Objective_DestroyLance_Target_Lance_06",
+					"Type": "Objective",
+					"SubType": "DestroyLance",
+					"Description": "",
+					"Guid": "5816098c-fe5e-43ad-ab68-bde0f8d0dfd1",
+					"ContractObjectiveGuid": "73275787-720a-4c33-9f20-953b1bbf48bd",
+					"Title": "Hold against the Western assault",
+					"Priority": 1,
+					"DisplayToUser": true,
+					"IsPrimaryObjective": true,
+					"LanceToDestroyGuid": "a7944fc0-efe6-44e4-a5fc-b32fb14dbb3b"
+				}
+			]
+		},
+		{
+			"Name": "Chunk_BaseAries_Turrets",
+			"Type": "Chunk",
+			"SubType": "Container",
+			"Guid": "896cb43c-93b6-41e7-b1f4-65fb032bd2f6",
+			"StartingStatus": "Active",
+			"ControlledByContract": false,
+			"OnActiveExecute": [],
+			"Children": [
+				{
+					"Name": "Spawner_BaseAries_Turrets",
+					"Type": "Spawner",
+					"SubType": "SimpleLance",
+					"Description": "",
+					"Guid": "40decd4d-427d-4f2e-8fc7-fc379ae4bbc2",
+					"Team": "Employer",
+					"SpawnPointGuids": [
+						"26da7487-142c-4be0-bff2-d2d1194df6b8",
+						"60b090eb-ec4e-4852-a36e-a942842955d1",
+						"08b13e63-0a1d-4299-aea6-9fd4d5365e6a"
+					],
+					"Position": { "Type": "World", "Value": { "x": -216.80, "y": 247.05, "z": 85.80 } },
+					"Rotation": { "Type": "World", "Value": { "x": 0.0, "y": 0.0, "z": 0.0 } },
+					"SpawnPointPositions": {
+						"26da7487-142c-4be0-bff2-d2d1194df6b8": { "x": 0.0, "y": 0.0, "z": 0.0 },
+						"60b090eb-ec4e-4852-a36e-a942842955d1": { "x": 97.83, "y": 0.0, "z": 138.51 },
+						"08b13e63-0a1d-4299-aea6-9fd4d5365e6a": { "x": 113.70, "y": 0.0, "z": -59.21 }
+					},
+					"SpawnPointRotations": {}, "MountOn": {
+						"26da7487-142c-4be0-bff2-d2d1194df6b8": "PlotParent/Plot1/Default/envPrfFndn_turretTowerMount (3)",
+						"60b090eb-ec4e-4852-a36e-a942842955d1": "PlotParent/Plot1/Default/envPrfFndn_turretTowerMount (2)",
+						"08b13e63-0a1d-4299-aea6-9fd4d5365e6a": "PlotParent/Plot1/Default/envPrfFndn_turretTowerMount (1)"
+					},
+					"SpawnType": "Instant",
+					"SpawnUnitTypeHint": "Turret",
+					"PreciseSpawnPoints": false,
+					"AlertLanceOnSpawn": false,
+					"DefaultDetectionRange": 200.0,
+					"Tags": ["BaseAries_Turrets"]
+				}
+			]
+		},
+		{
+			"Name": "Chunk_BaseAries",
+			"Type": "Chunk",
+			"SubType": "Container",
+			"StartingStatus": "Active",
+			"ControlledByContract": false,
+			"OnActiveExecute": [],
+			"Children": [
+				{
+					"Name": "Region_BaseAries",
+					"Type": "Region",
+					"SubType": "Normal",
+					"Guid": "15965b3d-2396-4212-a5c2-bc243b3b2810",
+					"RegionDefId": "regionDef_Positive",
+					"Position": {"Type": "World", "Value": { "x": -196.00, "y": 247.15, "z": 145.49 } },
+  					"Rotation": {"Type": "World", "Value": { "x": 0, "y": 0, "z": 0 }},
+  					"Radius": 180,
+  					"ShowHexWhenActive": true,
+  					"AlwaysShowRegionWhenActive": false,
+  					"ShowPreviewOfRegionWhenInactive": false
+				},
+				{
+					"Name": "Objective_Defend_BaseAries",
+					"Type": "Objective",
+					"SubType": "DefendXUnits",
+					"Description": "",
+					"Guid": "11c09aa2-9855-476e-bd60-5d621f45db9d",
+					"ContractObjectiveGuid": "73275787-720a-4c33-9f20-953b1bbf48bd",
+					"Title": "Defend BaseAries",
+					"Priority": 20,
+					"DisplayToUser": true,
+					"IsPrimaryObjective": true,
+					"RequiredTagsOnUnit": ["BaseAries"],
+					"NumberOfUnitsToDefend": 1,
+					"DurationToDefend": 0,
+					//"DurationType": "Rounds",
+					"ProgressFormat": "[numberOfUnitsToDefend] Structure Must Survive, [numberOfUnitsToDefendRemaining] Remains"
+				}
+			]
+		},
+		{
+			"Name": "Chunk_DGC_NW_Turrets",
+			"Type": "Chunk",
+			"SubType": "Container",
+			"Guid": "1ac6b771-4b65-4a0f-8b20-037d6a43e05a",
+			"StartingStatus": "Active",
+			"ControlledByContract": false,
+			"OnActiveExecute": [],
+			"Children": [
+				{
+					"Name": "Spawner_DGC_NW_Turrets",
+					"Type": "Spawner",
+					"SubType": "SimpleLance",
+					"Description": "",
+					"Guid": "d99c0cf7-23e1-426d-a2bd-c9dce9cf7d91",
+					"Team": "NeutralToAll",
+					"SpawnPointGuids": [
+						"573d4abe-c618-41fa-90da-c8e0529330e3",
+						"1cf2fd22-963a-4a6e-baeb-04c6947dc542",
+						"99767a24-9b16-47e4-8060-2aeeeaa98088",
+						"09d9a640-190b-4900-a927-79354c595547"
+					],
+					"Position": { "Type": "World", "Value": { "x": -448.00, "y": 297.31, "z": 727.46 } },
+					"Rotation": { "Type": "World", "Value": { "x": 0.0, "y": 0.0, "z": 0.0 } },
+					"SpawnPointPositions": {
+						"573d4abe-c618-41fa-90da-c8e0529330e3": { "x": 0.0, "y": 0.0, "z": 0.0 },
+						"1cf2fd22-963a-4a6e-baeb-04c6947dc542": { "x": -84.00, "y": 0.0, "z": -145.50 },
+						"99767a24-9b16-47e4-8060-2aeeeaa98088": { "x": 98.00, "y": 0.0, "z": -315.24 },
+						"09d9a640-190b-4900-a927-79354c595547": { "x": 210.00, "y": 0.0, "z": -315.24 }
+					},
+					"SpawnPointRotations": {}, "MountOn": {},
+					"SpawnType": "Instant",
+					"SpawnUnitTypeHint": "Turret",
+					"PreciseSpawnPoints": false,
+					"AlertLanceOnSpawn": false,
+					"DefaultDetectionRange": 200.0,
+					"Tags": ["DGC_NW_Turrets"]
+				}
+			]
+		},
+		{
+			"Name": "Chunk_DGC_W_Turrets",
+			"Type": "Chunk",
+			"SubType": "Container",
+			"Guid": "018985a4-6162-4a6f-991a-afad1cbed4a6",
+			"StartingStatus": "Active",
+			"ControlledByContract": false,
+			"OnActiveExecute": [],
+			"Children": [
+				{
+					"Name": "Spawner_DGC_W_Turrets",
+					"Type": "Spawner",
+					"SubType": "SimpleLance",
+					"Description": "",
+					"Guid": "223fd528-c333-4367-883c-a817acf24360",
+					"Team": "NeutralToAll",
+					"SpawnPointGuids": [
+						"6826832c-83d5-4287-b349-33008dc1fac5",
+						"0329e03f-9d9c-4a5d-99df-ccdb6afe2bb5",
+						"b6ed8b59-d83f-4169-b3fc-040134ea6407",
+						"016d07bc-8ee3-44c7-acb1-f5660f626da8"
+					],
+					"Position": { "Type": "World", "Value": { "x": -644.00, "y": 289.07, "z": 0.00 } },
+					"Rotation": { "Type": "World", "Value": { "x": 0.0, "y": 0.0, "z": 0.0 } },
+					"SpawnPointPositions": {
+						"6826832c-83d5-4287-b349-33008dc1fac5": { "x": 0.0, "y": 0.0, "z": 0.0 },
+						"0329e03f-9d9c-4a5d-99df-ccdb6afe2bb5": { "x": 140.00, "y": 0.0, "z": -96.99 },
+						"b6ed8b59-d83f-4169-b3fc-040134ea6407": { "x": 126.00, "y": 0.0, "z": 218.23 },
+						"016d07bc-8ee3-44c7-acb1-f5660f626da8": { "x": 42.00, "y": 0.0, "z": 121.24 }
+					},
+					"SpawnPointRotations": {}, "MountOn": {},
+					"SpawnType": "Instant",
+					"SpawnUnitTypeHint": "Turret",
+					"PreciseSpawnPoints": false,
+					"AlertLanceOnSpawn": false,
+					"DefaultDetectionRange": 200.0,
+					"Tags": ["DGC_W_Turrets"]
+				}
+			]
+		},
+		{
+			"Name": "Chunk_DGC_NE_Turrets",
+			"Type": "Chunk",
+			"SubType": "Container",
+			"Guid": "55eccedf-cbf1-4b70-9359-50e693477155",
+			"StartingStatus": "Active",
+			"ControlledByContract": false,
+			"OnActiveExecute": [],
+			"Children": [
+				{
+					"Name": "Spawner_DGC_NE_Turrets",
+					"Type": "Spawner",
+					"SubType": "SimpleLance",
+					"Description": "",
+					"Guid": "332c97dd-ca1d-4bb5-8e5d-f84dfbdb0201",
+					"Team": "NeutralToAll",
+					"SpawnPointGuids": [
+						"5b7db039-6fce-4b41-8b54-aa5e3145d8d7",
+						"ca6edacb-54b7-4779-b3c8-38d00d110d5c",
+						"d8c9ccb1-5436-4fd8-a5d7-5d1ade06162c",
+						"ef408e71-1456-416b-adb8-17f2a94a8a97"
+					],
+					"Position": { "Type": "World", "Value": { "x": 140.00, "y": 242.64, "z": 678.96 } },
+					"Rotation": { "Type": "World", "Value": { "x": 0.0, "y": 0.0, "z": 0.0 } },
+					"SpawnPointPositions": {
+						"5b7db039-6fce-4b41-8b54-aa5e3145d8d7": { "x": 0.0, "y": 0.0, "z": 0.0 },
+						"ca6edacb-54b7-4779-b3c8-38d00d110d5c": { "x": -154.00, "y": 0.0, "z": -145.49 },//y:13.78>0
+						"d8c9ccb1-5436-4fd8-a5d7-5d1ade06162c": { "x": 84.00, "y": -4.82, "z": -193.99 },
+						"ef408e71-1456-416b-adb8-17f2a94a8a97": { "x": -84.00, "y": 21.09, "z": 96.99 }
+					},
+					"SpawnPointRotations": {}, "MountOn": {
+						//"5b7db039-6fce-4b41-8b54-aa5e3145d8d7": "PlotParent/Plot1/Default/envPrfComp_lowWallTowerB (1)",
+						//"ca6edacb-54b7-4779-b3c8-38d00d110d5c": "PlotParent/Plot1/Default/envPrfComp_lowWallTowerB (4)",
+						//"d8c9ccb1-5436-4fd8-a5d7-5d1ade06162c": "PlotParent/Plot1/Default/envPrfComp_lowWallTowerB (2)",
+						//"ef408e71-1456-416b-adb8-17f2a94a8a97": "PlotParent/Plot1/Default/envPrfComp_lowWallTowerB (3)"
+					},
+					"SpawnType": "Instant",
+					"SpawnUnitTypeHint": "Turret",
+					"PreciseSpawnPoints": false,
+					"AlertLanceOnSpawn": false,
+					"DefaultDetectionRange": 200.0,
+					"Tags": ["DGC_NE_Turrets"]
+				}
+			]
+		},
+		{
+			"Name": "Chunk_DGC_SE_Turrets",
+			"Type": "Chunk",
+			"SubType": "Container",
+			"Guid": "a2e0e0eb-15b5-4aca-9434-ecc80666d433",
+			"StartingStatus": "Active",
+			"ControlledByContract": false,
+			"OnActiveExecute": [],
+			"Children": [
+				{
+					"Name": "Spawner_DGC_SE_Turrets",
+					"Type": "Spawner",
+					"SubType": "SimpleLance",
+					"Description": "",
+					"Guid": "56e7ff5a-3be5-4670-94f4-efe25eadae0e",
+					"Team": "NeutralToAll",
+					"SpawnPointGuids": [
+						"498ae23b-57ee-4a03-a0d7-b2df5de7d9fa",
+						"1313a8a8-5950-4951-8652-60bac8ce4d39",
+						"b0ec72f0-f490-4adf-96a5-dd9db3c2fcab",
+						"e06cd0c7-accb-47ad-aae0-339a064e71f8"
+					],
+					"Position": { "Type": "World", "Value": { "x": 756.00, "y": 248.07, "z": -193.98 } },
+					"Rotation": { "Type": "World", "Value": { "x": 0.0, "y": 0.0, "z": 0.0 } },
+					"SpawnPointPositions": {
+						"498ae23b-57ee-4a03-a0d7-b2df5de7d9fa": { "x": 0.0, "y": 0.0, "z": 0.0 },
+						"1313a8a8-5950-4951-8652-60bac8ce4d39": { "x": -266.00, "y": 0.0, "z": -121.25 },
+						"b0ec72f0-f490-4adf-96a5-dd9db3c2fcab": { "x": -140.00, "y": 0.0, "z": -97.00 },
+						"e06cd0c7-accb-47ad-aae0-339a064e71f8": { "x": -70.00, "y": 0.0, "z": 0.00 }
+					},
+					"SpawnPointRotations": {}, "MountOn": {
+						"498ae23b-57ee-4a03-a0d7-b2df5de7d9fa": "PlotParent/Plot1/Default/envPrfComp_lowWallTowerB (1)",
+						"1313a8a8-5950-4951-8652-60bac8ce4d39": "PlotParent/Plot1/Default/envPrfComp_lowWallTowerB (4)",
+						"b0ec72f0-f490-4adf-96a5-dd9db3c2fcab": "PlotParent/Plot1/Default/envPrfComp_lowWallTowerB (2)",
+						"e06cd0c7-accb-47ad-aae0-339a064e71f8": "PlotParent/Plot1/Default/envPrfComp_lowWallTowerB (3)"						
+					},
+					"SpawnType": "Instant",
+					"SpawnUnitTypeHint": "Turret",
+					"PreciseSpawnPoints": false,
+					"AlertLanceOnSpawn": false,
+					"DefaultDetectionRange": 200.0,
+					"Tags": ["DGC_SE_Turrets"]
+				}
+			]
+		},
+		{
+			"Name": "Chunk_DefenseGridControl_01",
+			"Type": "Chunk",
+			"SubType": "Container",
+			"Guid": "12472df6-1007-446d-ae7e-b5b86e98d391",
+			"StartingStatus": "Active",
+			"ControlledByContract": false,
+			"OnActiveExecute": [],
+			"Children": [
+				{
+					"Name": "Region_DefenseGridControl_01",
+					"Type": "Region",
+					"SubType": "Normal",
+					"Guid": "edb1e37b-6061-4e5a-85d8-4b9d5b7fc457",
+					"RegionDefId": "regionDef_CaptureZone",
+					"Position": {"Type": "World", "Value": { "x": -504.00, "y": 282.34, "z": 872.95 } },
+  					"Rotation": {"Type": "World", "Value": { "x": 0, "y": 0, "z": 0 }},
+  					"Radius": 120,
+  					"ShowHexWhenActive": true,
+  					"AlwaysShowRegionWhenActive": false,
+  					"ShowPreviewOfRegionWhenInactive": false
+				},
+				{
+					"Name": "Objective_Occupy_DefenseGridControl_01",
+					"Type": "Objective",
+					"SubType": "OccupyRegion",
+					"Guid": "0ae86b4f-0444-44d2-b254-e6235dc039de",
+					"ContractObjectiveGuid": "73275787-720a-4c33-9f20-953b1bbf48bd",
+					"Title": "[Optional] Retake the Defense Grid Control",
+					"Priority": 19,
+					"IsPrimaryObjective": false,
+					"RegionGuid": "edb1e37b-6061-4e5a-85d8-4b9d5b7fc457",
+					"LanceToUseRegionGuid": "76b654a6-4f2c-4a6f-86e6-d4cf868335fe",
+					"DisplayToUser": true,
+					"ProgressFormat": "with 1 Friendly Unit for 2 Rounds",
+					"Description": "",
+					"RequiredTagsOnUnit": ["Player_1"],
+					"NumberOfUnitsToOccupy": 1,
+					"DurationToOccupy": 0,
+					"DurationType": "Instant"
+				}
+			]
+		},
+		{
+			"Name": "Chunk_DefenseGridControl_02",
+			"Type": "Chunk",
+			"SubType": "Container",
+			"Guid": "e626b194-b478-47d5-b067-d4ce6cad7e38",
+			"StartingStatus": "Inactive",
+			"ControlledByContract": false,
+			"OnActiveExecute": [],
+			"Children": [
+				{
+					"Name": "Region_DefenseGridControl_02",
+					"Type": "Region",
+					"SubType": "Normal",
+					"Guid": "e81ad3e2-98ee-4e18-8e59-6587e8c39429",
+					"RegionDefId": "regionDef_CaptureZone",
+					"Position": {"Type": "World", "Value": { "x": -504.00, "y": 282.34, "z": 872.95 } },
+  					"Rotation": {"Type": "World", "Value": { "x": 0, "y": 0, "z": 0 }},
+  					"Radius": 120,
+  					"ShowHexWhenActive": true,
+  					"AlwaysShowRegionWhenActive": false,
+  					"ShowPreviewOfRegionWhenInactive": false
+				},
+				{
+					"Name": "Objective_Occupy_DefenseGridControl_02",
+					"Type": "Objective",
+					"SubType": "OccupyRegion",
+					"Guid": "866cc48b-dc30-46f5-98aa-f495ef74f7e8",
+					"ContractObjectiveGuid": "73275787-720a-4c33-9f20-953b1bbf48bd",
+					"Title": "[Optional] Retake the Defense Grid Control",
+					"Priority": 18,
+					"IsPrimaryObjective": false,
+					"RegionGuid": "e81ad3e2-98ee-4e18-8e59-6587e8c39429",
+					"LanceToUseRegionGuid": "76b654a6-4f2c-4a6f-86e6-d4cf868335fe",
+					"DisplayToUser": true,
+					"ProgressFormat": "with [unitsOccupyingSoFar]/1 Friendly Unit for [durationRemaining] [pluralDurationType]",
+					"Description": "",
+					"RequiredTagsOnUnit": ["Player_1"],
+					"NumberOfUnitsToOccupy": 1,
+					"DurationToOccupy": 2,
+					"DurationType": "Rounds"
+				}
+			]
+		},
+		{
+			"Name": "Chunk_Dummy_Countdown_01",
+			"Type": "Chunk",
+			"SubType": "Container",
+			"Guid": "3e13691e-34bb-41de-a718-196d906f891a",
+			"StartingStatus": "Active",
+			"ControlledByContract": false,
+			"OnActiveExecute": [],
+			"Children": [
+				{
+					"Name": "Region_Dummy_Countdown_01",
+					"Type": "Region",
+					"SubType": "Normal",
+					"Guid": "ac4648d2-2743-4d97-bee7-83a40bbedb58",
+					"RegionDefId": "regionDef_Positive",
+					"Position": {"Type": "World", "Value": { "x": -196.00, "y": 247.15, "z": 145.49 } },
+  					"Rotation": {"Type": "World", "Value": { "x": 0, "y": 0, "z": 0 }},
+  					"Radius": 2000
+				},
+				{
+					"Name": "Objective_Occupy_Dummy_Countdown_01",
+					"Type": "Objective",
+					"SubType": "OccupyRegion",
+					"Guid": "7c5c1a92-daa3-45bb-bd7a-269fd98e1923",
+					"ContractObjectiveGuid": "73275787-720a-4c33-9f20-953b1bbf48bd",
+					"Title": "Enemy Forces Arrive",
+					"Priority": 17,
+					"IsPrimaryObjective": false,
+					"RegionGuid": "ac4648d2-2743-4d97-bee7-83a40bbedb58",
+					"LanceToUseRegionGuid": "76b654a6-4f2c-4a6f-86e6-d4cf868335fe",
+					"DisplayToUser": false,
+					"ProgressFormat": "in [durationRemaining] [pluralDurationType]",
+					"Description": "",
+					"RequiredTagsOnUnit": ["Player_1"],
+					"NumberOfUnitsToOccupy": 1,
+					"DurationToOccupy": 4,//3-4 rounds player to arrive in DGC
+					"DurationType": "Rounds"
+				}
+			]
+		},
+		{
+			"Name": "Chunk_Dummy_Countdown_02",
+			"Type": "Chunk",
+			"SubType": "Container",
+			"Guid": "964ea63b-96ef-4bd2-9b69-84b179d81f4d",
+			"StartingStatus": "Inactive",
+			"ControlledByContract": false,
+			"OnActiveExecute": [],
+			"Children": [
+				{
+					"Name": "Region_Dummy_Countdown_02",
+					"Type": "Region",
+					"SubType": "Normal",
+					"Guid": "6c72c029-a0ba-47ab-98c5-6570b100f542",
+					"RegionDefId": "regionDef_Positive",
+					"Position": {"Type": "World", "Value": { "x": -196.00, "y": 247.15, "z": 145.49 } },
+  					"Rotation": {"Type": "World", "Value": { "x": 0, "y": 0, "z": 0 }},
+  					"Radius": 2000
+				},
+				{
+					"Name": "Objective_Occupy_Dummy_Countdown_02",
+					"Type": "Objective",
+					"SubType": "OccupyRegion",
+					"Guid": "a034242a-0ba7-4afc-89c3-74ab34d578a5",
+					"ContractObjectiveGuid": "73275787-720a-4c33-9f20-953b1bbf48bd",
+					"Title": "ALERT: Hostile Forces Approaching",
+					"Priority": 16,
+					"IsPrimaryObjective": false,
+					"RegionGuid": "6c72c029-a0ba-47ab-98c5-6570b100f542",
+					"LanceToUseRegionGuid": "76b654a6-4f2c-4a6f-86e6-d4cf868335fe",
+					"DisplayToUser": false,
+					"ProgressFormat": "in [durationRemaining] [pluralDurationType]",
+					"Description": "",
+					"RequiredTagsOnUnit": ["Player_1"],
+					"NumberOfUnitsToOccupy": 1,
+					"DurationToOccupy": 7,//8-9 rounds NW opfor reach Base
+					"DurationType": "Rounds"
+				}
+			]
+		},
+		{
+			"Name": "Chunk_Dummy_Countdown_03",
+			"Type": "Chunk",
+			"SubType": "Container",
+			"Guid": "a1753b07-a6a1-4986-88be-216f60ebfb1d",
+			"StartingStatus": "Inactive",
+			"ControlledByContract": false,
+			"OnActiveExecute": [],
+			"Children": [
+				{
+					"Name": "Region_Dummy_Countdown_03",
+					"Type": "Region",
+					"SubType": "Normal",
+					"Guid": "61307d4d-a32d-4af8-bcb9-bec7dd229c03",
+					"RegionDefId": "regionDef_Positive",
+					"Position": {"Type": "World", "Value": { "x": -196.00, "y": 247.15, "z": 145.49 } },
+  					"Rotation": {"Type": "World", "Value": { "x": 0, "y": 0, "z": 0 }},
+  					"Radius": 2000
+				},
+				{
+					"Name": "Objective_Occupy_Dummy_Countdown_03",
+					"Type": "Objective",
+					"SubType": "OccupyRegion",
+					"Guid": "7d9c3690-23eb-41ca-bc59-80be6d0f28ce",
+					"ContractObjectiveGuid": "73275787-720a-4c33-9f20-953b1bbf48bd",
+					"Title": "Liao Forces Expected",
+					"Priority": 15,
+					"IsPrimaryObjective": false,
+					"RegionGuid": "61307d4d-a32d-4af8-bcb9-bec7dd229c03",
+					"LanceToUseRegionGuid": "76b654a6-4f2c-4a6f-86e6-d4cf868335fe",
+					"DisplayToUser": false,
+					"ProgressFormat": "in [durationRemaining] [pluralDurationType]",
+					"Description": "",
+					"RequiredTagsOnUnit": ["Player_1"],
+					"NumberOfUnitsToOccupy": 1,
+					"DurationToOccupy": 8,//
+					"DurationType": "Rounds"
+				}
+			]
+		},
+		{
+			"Name": "Chunk_Dummy_Countdown_04",
+			"Type": "Chunk",
+			"SubType": "Container",
+			"Guid": "807eb906-ec06-467e-82ac-23d694075c4c",
+			"StartingStatus": "Inactive",
+			"ControlledByContract": false,
+			"OnActiveExecute": [],
+			"Children": [
+				{
+					"Name": "Region_Dummy_Countdown_04",
+					"Type": "Region",
+					"SubType": "Normal",
+					"Guid": "77be1cc6-8de9-49d5-a74a-9591b91c2317",
+					"RegionDefId": "regionDef_Positive",
+					"Position": {"Type": "World", "Value": { "x": -196.00, "y": 247.15, "z": 145.49 } },
+  					"Rotation": {"Type": "World", "Value": { "x": 0, "y": 0, "z": 0 }},
+  					"Radius": 2000
+				},
+				{
+					"Name": "Objective_Occupy_Dummy_Countdown_04",
+					"Type": "Objective",
+					"SubType": "OccupyRegion",
+					"Guid": "f714b61b-dd8c-4460-8d4c-e2432a9fc39d",
+					"ContractObjectiveGuid": "73275787-720a-4c33-9f20-953b1bbf48bd",
+					"Title": "WARNING: Liao Assault Imminent",
+					"Priority": 14,
+					"IsPrimaryObjective": false,
+					"RegionGuid": "77be1cc6-8de9-49d5-a74a-9591b91c2317",
+					"LanceToUseRegionGuid": "76b654a6-4f2c-4a6f-86e6-d4cf868335fe",
+					"DisplayToUser": false,
+					"ProgressFormat": "in [durationRemaining] [pluralDurationType]",
+					"Description": "",
+					"RequiredTagsOnUnit": ["Player_1"],
+					"NumberOfUnitsToOccupy": 1,
+					"DurationToOccupy": 2,
+					"DurationType": "Rounds"
+				}
+			]
+		},
+		{
+			"Name": "Chunk_Dialogues",
+			"Type": "Chunk",
+			"SubType": "Dialogue",
+			"Children": [
+				{
+					"Name": "Dialogue_Intro_Bark_Target_Lance_03",
+					"Type": "Dialogue", "SubType": "Simple", "Description": "", "ShowGizmoHint": false,
+					"Guid": "e2e6c650-b7bd-48ad-b9e0-fc50cd0fec52"
+				},
+				{
+					"Name": "Dialogue_Intro_Bark_Target_Lance_04",
+					"Type": "Dialogue", "SubType": "Simple", "Description": "", "ShowGizmoHint": false,
+					"Guid": "b354e296-dcde-475d-bb49-d9b2217e5fa2"
+				},
+				{
+					"Name": "Dialogue_Intro_Bark_Target_Lance_05",
+					"Type": "Dialogue", "SubType": "Simple", "Description": "", "ShowGizmoHint": false,
+					"Guid": "78c675c1-da93-48a7-82bc-fb2b1c0d3ed3"
+				},
+				{
+					"Name": "Dialogue_Intro_Bark_Target_Lance_06",
+					"Type": "Dialogue", "SubType": "Simple", "Description": "", "ShowGizmoHint": false,
+					"Guid": "290a185d-ba8b-43cb-97ce-55f8b381867d"
+				},
+				{
+					"Name": "Dialogue_Occupy_DefenseGridControl_01",
+					"Type": "Dialogue", "SubType": "Simple", "Description": "", "ShowGizmoHint": false,
+					"Guid": "16acda6d-83b5-4b69-b53d-40b8eb89d0bb"
+				},
+				{
+					"Name": "Dialogue_Occupy_DefenseGridControl_02",
+					"Type": "Dialogue", "SubType": "Simple", "Description": "", "ShowGizmoHint": false,
+					"Guid": "0c577a8e-6723-4931-b81f-22352e86138b"
+				},
+				{
+					"Name": "Dialogue_Defeat_All_PrimaryOpfors",
+					"Type": "Dialogue", "SubType": "Simple", "Description": "", "ShowGizmoHint": false,
+					"Guid": "be674031-252d-47d2-a8b4-0f0ea209a0b0"
+				}
+			]
+		},
+		{
+			"Name": "Chunk_EncounterBoundary",
+			"Type": "Chunk",
+			"SubType": "EncounterBoundary",
+			"Children": [
+				{
+					"Name": "EncounterBoundaryRect",
+					"Type": "Region",
+					"SubType": "Boundary",
+					"Description": "",
+					"Position": { "Type": "World", "Value": { "x": 0.0, "y": 0.0, "z": 0.0 } },
+					"Width": 2000, "Length": 2000
+				}
+			]
+		}
+	],
+	"Triggers": [
+		{
+			"Name": "Trigger_Tag_BaseAries",
+			"TriggerOn": "OnPlayerLanceSpawned",
+			"Description": "",
+			"Conditionals": [{"Type": "AlwaysTrueConditional"}],
+			"Results": [
+				{
+					"Name": "Tag_Alpha_Base",
+					"Type": "SetUnitsInRegionToBeTaggedObjectiveTargets",
+					"Description": "",
+					"RegionGuid": "15965b3d-2396-4212-a5c2-bc243b3b2810",
+					"Team": "Employer", "UnitType": "Building",
+					"NumberOfUnits": 4, "IsObjectiveTarget": true,
+					"Tags": ["BaseAries"]
+				}
+			]
+		},
+		{
+			"Name": "Trigger_Occupy_DefenseGridControl_01",
+			"TriggerOn": "OnObjectiveUpdated",
+			"Description": "",
+			"Conditionals": [
+				{
+					"Type": "ObjectiveStatusConditional",
+					"Guid": "0ae86b4f-0444-44d2-b254-e6235dc039de",
+					"Status": "Success"
+				}
+			],
+			"Results": [
+				{//activate Occupy2
+					"Name": "", "Description": "",
+					"Type": "SetStatus", "State": "Active",
+					"EncounterGuid": "e626b194-b478-47d5-b067-d4ce6cad7e38"
+				},
+				//{//activate DGC_W_Turrets
+				//	"Name": "", "Description": "",
+				//	"Type": "SetStatus", "State": "Active",
+				//	"EncounterGuid": "018985a4-6162-4a6f-991a-afad1cbed4a6"
+				//},
+				//{//activate DGC_NE_Turrets
+				//	"Name": "", "Description": "",
+				//	"Type": "SetStatus", "State": "Active",
+				//	"EncounterGuid": "896cb43c-93b6-41e7-b1f4-65fb032bd2f6"
+				//},
+				//{//activate DGC_SE_Turrets
+				//	"Name": "", "Description": "",
+				//	"Type": "SetStatus", "State": "Active",
+				//	"EncounterGuid": "a2e0e0eb-15b5-4aca-9434-ecc80666d433"
+				//},
+				{"Type": "Dialogue", "DialogueGuid": "16acda6d-83b5-4b69-b53d-40b8eb89d0bb", "IsInterrupt": false}
+			]
+		},
+		{
+			"Name": "Trigger_Occupy_DefenseGridControl_02",
+			"TriggerOn": "OnObjectiveUpdated",
+			"Description": "",
+			"Conditionals": [
+				{
+					"Type": "ObjectiveStatusConditional",
+					"Guid": "866cc48b-dc30-46f5-98aa-f495ef74f7e8",
+					"Status": "Success"
+				}
+			],
+			"Results": [
+				{//swap DGC_NW_Turrets to Ally
+					"Type": "SetTeamByLanceSpawnerGuid",
+					"Team": "Employer", "AlertLance": true,
+					"LanceSpawnerGuid": "d99c0cf7-23e1-426d-a2bd-c9dce9cf7d91"
+				},
+				{//swap DGC_W_Turrets to Ally
+					"Type": "SetTeamByLanceSpawnerGuid",
+					"Team": "Employer", "AlertLance": true,
+					"LanceSpawnerGuid": "223fd528-c333-4367-883c-a817acf24360"
+				},
+				{//swap DGC_NE_Turrets to Ally
+					"Type": "SetTeamByLanceSpawnerGuid",
+					"Team": "Employer", "AlertLance": true,
+					"LanceSpawnerGuid": "332c97dd-ca1d-4bb5-8e5d-f84dfbdb0201"
+				},
+				{//swap DGC_SE_Turrets to Ally
+					"Type": "SetTeamByLanceSpawnerGuid",
+					"Team": "Employer", "AlertLance": true,
+					"LanceSpawnerGuid": "56e7ff5a-3be5-4670-94f4-efe25eadae0e"
+				},
+				{"Type": "Dialogue", "DialogueGuid": "0c577a8e-6723-4931-b81f-22352e86138b"},
+				{
+					"Type": "IgnoreChunks",
+					"EncounterGuids": [
+						"12472df6-1007-446d-ae7e-b5b86e98d391",
+						"e626b194-b478-47d5-b067-d4ce6cad7e38"
+					]
+				}
+			]
+		},
+		{
+			"Name": "Trigger_Spawn_Target_Lance_03",
+			"TriggerOn": "OnObjectiveUpdated",
+			"Description": "",
+			"Conditionals": [
+				{
+					"Type": "ObjectiveStatusConditional",
+					"Guid": "7c5c1a92-daa3-45bb-bd7a-269fd98e1923",
+					"Status": "Success"
+				}
+			],
+			"Results": [
+				{//activate Target_Lance_03
+					"Name": "", "Description": "",
+					"Type": "SetStatus", "State": "Active",
+					"EncounterGuid": "bf776b5b-1215-40b5-853f-4023793cdae3"
+				},
+				{//activate Dummy_Countdown_02
+					"Name": "", "Description": "",
+					"Type": "SetStatus", "State": "Active",
+					"EncounterGuid": "964ea63b-96ef-4bd2-9b69-84b179d81f4d"
+				},
+				{"Type": "Dialogue", "DialogueGuid": "e2e6c650-b7bd-48ad-b9e0-fc50cd0fec52"},
+				{"Type": "IgnoreChunks", "EncounterGuids": ["3e13691e-34bb-41de-a718-196d906f891a"]}
+			]
+		},
+		{
+			"Name": "Trigger_Spawn_Target_Lance_04",
+			"TriggerOn": "OnObjectiveUpdated",
+			"Description": "",
+			"Conditionals": [
+				{
+					"Type": "ObjectiveStatusConditional",
+					"Guid": "a034242a-0ba7-4afc-89c3-74ab34d578a5",
+					"Status": "Success"
+				}
+			],
+			"Results": [
+				{//activate Target_Lance_04
+					"Name": "", "Description": "",
+					"Type": "SetStatus", "State": "Active",
+					"EncounterGuid": "96baf0af-9aac-4962-ada0-50c95809c9a6"
+				},
+				{//activate Dummy_Countdown_03
+					"Name": "", "Description": "",
+					"Type": "SetStatus", "State": "Active",
+					"EncounterGuid": "a1753b07-a6a1-4986-88be-216f60ebfb1d"
+				},
+				{"Type": "Dialogue", "DialogueGuid": "b354e296-dcde-475d-bb49-d9b2217e5fa2"},
+				{"Type": "IgnoreChunks", "EncounterGuids": ["964ea63b-96ef-4bd2-9b69-84b179d81f4d"]}
+			]
+		},
+		{
+			"Name": "Trigger_Spawn_Target_Lance_05",
+			"TriggerOn": "OnObjectiveUpdated",
+			"Description": "",
+			"Conditionals": [
+				{
+					"Type": "ObjectiveStatusConditional",
+					"Guid": "7d9c3690-23eb-41ca-bc59-80be6d0f28ce",
+					"Status": "Success"
+				}
+			],
+			"Results": [
+				{//activate Target_Lance_05
+					"Name": "", "Description": "",
+					"Type": "SetStatus", "State": "Active",
+					"EncounterGuid": "ca19cb2c-07e1-43a0-9b73-ed387ba0de5a"
+				},
+				{//activate Dummy_Countdown_04
+					"Name": "", "Description": "",
+					"Type": "SetStatus", "State": "Active",
+					"EncounterGuid": "807eb906-ec06-467e-82ac-23d694075c4c"
+				},
+				{"Type": "Dialogue", "DialogueGuid": "78c675c1-da93-48a7-82bc-fb2b1c0d3ed3"},
+				{"Type": "IgnoreChunks", "EncounterGuids": ["a1753b07-a6a1-4986-88be-216f60ebfb1d"]}
+			]
+		},
+		{
+			"Name": "Trigger_Spawn_Target_Lance_06",
+			"TriggerOn": "OnObjectiveUpdated",
+			"Description": "",
+			"Conditionals": [
+				{
+					"Type": "ObjectiveStatusConditional",
+					"Guid": "f714b61b-dd8c-4460-8d4c-e2432a9fc39d",
+					"Status": "Success"
+				}
+			],
+			"Results": [
+				{//activate Target_Lance_05
+					"Name": "", "Description": "",
+					"Type": "SetStatus", "State": "Active",
+					"EncounterGuid": "99999853-b45f-4f30-85c3-3febcbdd7521"
+				},
+				{"Type": "Dialogue", "DialogueGuid": "290a185d-ba8b-43cb-97ce-55f8b381867d"},
+				{"Type": "IgnoreChunks", "EncounterGuids": ["807eb906-ec06-467e-82ac-23d694075c4c"]}
+			]
+		},
+		{
+			"Name": "Trigger_Defeat_All_PrimaryOpfors",
+			"TriggerOn": "OnObjectiveUpdated",
+			"Description": "",
+			"Conditionals": [
+				{
+					"Type": "ObjectiveStatusesConditional",
+					"Statuses": [
+						{
+							"Guid": "c2b71e9d-6d6a-4c51-b317-79a53a556858",
+							"Status": "Success"
+						},
+						{
+							"Guid": "0093c92b-8b4e-413f-ab83-e90080bdbe44",
+							"Status": "Success"
+						},
+						{
+							"Guid": "7b4e9d84-4d93-43bb-a42f-1647ab66d17c",
+							"Status": "Success"
+						},
+						{
+							"Guid": "5816098c-fe5e-43ad-ab68-bde0f8d0dfd1",
+							"Status": "Success"
+						}
+					]
+				}
+			],
+			"Results": [
+				{"Type": "CompleteObjective", "ObjectiveGuid": "11c09aa2-9855-476e-bd60-5d621f45db9d"},
+				{"Type": "Dialogue", "DialogueGuid": "be674031-252d-47d2-a8b4-0f0ea209a0b0"},				
+				{
+					"Type": "IgnoreChunks", "EncounterGuids": [
+						"12472df6-1007-446d-ae7e-b5b86e98d391",
+						"e626b194-b478-47d5-b067-d4ce6cad7e38"
+					]
+				}
+			]
+		}
+	]
+}
