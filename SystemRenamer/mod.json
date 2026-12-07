@@ -13,6 +13,14 @@
 			"pirate_lord": {
 				"TargetSystem": "starsystemdef_RezaksHole",
 				"RenamerName": "{Commander.Callsign}'s Hole"
+			},
+			"MC2_pre": {
+				"TargetSystem": "starsystemdef_Carver(Liberty3063+)",
+				"RenamerName": "Carver V"
+			},
+			"MC2_post": {
+				"TargetSystem": "starsystemdef_Carver(Liberty3063+)",
+				"RenamerName": "Liberty"
 			}
 		}
 	},
