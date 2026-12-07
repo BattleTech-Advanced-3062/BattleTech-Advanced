@@ -1,0 +1,60 @@
+{
+    "Description": {
+        "Id": "pilot_kos_Claymore",
+        "Name": "Claymore",
+        "FirstName": "Claymore",
+        "LastName": "NONE",
+        "Callsign": "Claymore",
+        "Gender": "Male",
+        "factionID": "Steiner",
+        "Age": 35,
+        "Details": "Claymore was a veteran Lyran MechWarrior assigned to Task Force Sig-9, serving with distinction until a disastrous engagement against bandit forces left his unit destroyed and him stranded.  Despite overwhelming odds, he survived by shutting down his Atlas and waiting for an opportunity to escape.  With the assistance of mercenary forces, he eventually completed his mission and abandoned what remained of his former military career.\n\r\nHaving lost his comrades and his place in the Lyran military, he turned to mercenary service to continue fighting.  Pragmatic, disciplined, and fiercely protective of his BattleMech, Claymore values survival and loyalty over glory.  To him, the Atlas is more than a weapon—it is the last surviving piece of the life he once knew.",
+        "Icon": "pilot_MC2_Claymore"
+    },
+	"BaseGunnery": "6",
+	"BonusGunnery": 0,
+	"BasePiloting": "6",
+	"BonusPiloting": 0,
+	"BaseGuts": "6",
+	"BonusGuts": 0,
+	"BaseTactics": "6",
+	"BonusTactics": 0,
+	"ExperienceUnspent": 0,
+	"ExperienceSpent": 0,
+	"Injuries": 0,
+	"Health": 3,
+	"LethalInjury": false,
+	"Incapacitated": false,
+	"Morale": 0,
+    "Voice": "m_pro05_rick",
+	"abilityDefNames": [
+		"TraitDefJamReduceOne",
+		"TraitDefGunneryStabBonus1",
+		"TraitDefRefireReduceOne",
+		"TraitDefGunneryHeatBonus1",
+		"TraitDefSprintIncrease10",
+		"TraitDefFlankIncrease20",
+		"TraitDefEvasiveChargeAddOne",
+		"TraitDefHealthAddOne",
+		"TraitDefDoublePunch",
+		"TraitDefOverheatAddFifteen",
+		"TraitDefIndirectReduceOne",
+		"TraitDefMinRangeReduce45",
+		"TraitDefCalledShotImprove",
+		"AbilityDefT5Aa",
+		"AbilityDefGu5"
+	],
+	"AIPersonality": "Undefined",
+    "AIPersonality": "Undefined",
+    "PilotTags": {
+        "items": [
+			"pilot_mechwarrior",
+			"pilot_command",
+			"pilot_athletic",
+			"name_Claymore",
+			"BLACKLISTED"
+        ],
+        "tagSetSourceFile": ""
+    },
+    "PilotCost": 0
+}
