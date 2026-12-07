@@ -1,0 +1,80 @@
+{
+    "EventType": "UNSELECTABLE",
+    "Description": {
+        "Id": "kos_event_co_MC2_Intro",
+        "Name": "MercNews Broadcast",
+        "Details": "[[DM.SystemDefs[starsystemdef_Carver(Liberty3063+)],Carver V]], a [[DM.Factions[faction_Cameron],Terran Hegemony]] world, has fallen into a state of unrest, forcing Terra to grant limited military access to the forces of [[DM.Factions[faction_Liao],Liao]], [[DM.Factions[faction_Steiner],Steiner]], and [[DM.Factions[faction_Davion],Davion]].  Each House has been assigned regions to secure under Hegemony authority, while mercenary commands are being hired to reinforce their operations and fight on their behalf.",
+        "Icon": "uixTxrSpot_ComputerScreen.png"
+    },
+    "Scope": "Company",
+    "Weight": 0,
+    "Options": [
+        {
+            "Description": {
+                "Id": "outcome_0",
+                "Name": "Let's go.  <color=#99ebff>(Begin the Carving Liberty campaign)</color>"
+            },
+            "ResultSets": [
+                {
+                    "Description": {
+                        "Id": "outcome_0_0",
+                        "Name": "Accepted",
+                        "Details": "What was intended as a temporary security measure has quickly become a tense proxy war, with the Houses competing for influence while keeping their own forces at arm’s length.\n\r\nYour unit has been contracted to join the growing conflict, tasked with securing objectives and advancing your employer’s interests."
+                    },
+                    "Weight": 100,
+                    "Results": [
+                        {
+                            "Scope": "Company",
+                            "AddedTags": {
+                                "items": [
+									"WIIC_give_starsystemdef_Carver(Liberty3063+)_to_Cameron",
+                                    "WIIC_begin_campaign Carving Liberty",
+									"Start_MC2_Steiner",
+									"MC2_pre"
+                                ]
+                            },
+                            "RemovedTags": {
+                            },
+                            "Actions": [
+                                {
+                                    "Type": "System_PlayVideo",
+                                    "value": "MC2_Vid001.bk2",
+                                    "valueConstant": null,
+                                    "additionalValues": null
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "Description": {
+                "Id": "outcome_1",
+                "Name": "No thank you.  (Pass on the campaign)"
+            },
+            "ResultSets": [
+                {
+                    "Description": {
+                        "Id": "outcome_1_0",
+                        "Name": "MercNews Broadcast",
+                        "Details": "<b><u>Breaking News:</u></b>\nPresent alternate history, either another mercenary command takes the place of the player's or another \"grim\" one that may be ahook for a continuation of the campaign, probably on the \"why Cameron allowed this in the first place?\""
+                    },
+                    "Weight": 100,
+                    "Results": [
+                        {
+                            "Scope": "Company",
+                            "AddedTags": {
+                                "items": [
+									"Decline_MC2_Steiner"
+                                ]
+                            },
+                            "RemovedTags": {
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

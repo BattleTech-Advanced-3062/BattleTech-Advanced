@@ -1,10 +1,10 @@
 {
-    "Name": "_BTA_Campaigns",
+    "Name": "BT Advanced Campaigns",
     "Enabled": true,
     "Hidden": true,
-    "Version": "1.0.1",
+    "Version": "1.2.7",
     "Author": "KOS",
-    "Description": "Operation Stilleto",
+    "Description": "Operation Stilleto and Carving Liberty (Mech Commander 2)",
     "DependsOn": [
         "Timeline",
         "WarTechIIC",
@@ -56,13 +56,9 @@
             "Type": "SimGameEventDef",
             "Path": "events"
         },
-		{
-			"Type": "TurretChassisDef",
-			"Path": "Units/turretChassisDef"
-		},
-		{
-			"Type": "TurretDef",
-			"Path": "Units/turretDef"
-		}
+        {
+            "Type": "Video",
+            "Path": "video"
+        }
     ]
 }

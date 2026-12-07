@@ -1,0 +1,90 @@
+{
+    "EventType": "UNSELECTABLE",
+    "Description": {
+        "Id": "kos_event_co_MC2_09_Post",
+        "Name": "The Offer",
+        "Details": "You've received a transmission from Claymore, contacting the command ship from planetside.\n\r\n\"Been a long time since I've had people I could trust watching my back,\" Claymore admits.  \"{COMPANY.CompanyName} reminds me of the old days.\"\n\r\nGrateful for being rescued and given a second chance, he wishes to repay the kindness shown to him.  He offers his services, along with his Atlas, hoping to find a permanent place among your ranks.\n\r\n\"I'd be proud to fight under your banner, Commander.  So, what do you say?  Got room for an old MechWarrior and his Atlas?\"",
+        "Icon": "uixTxrSpot_IncomingTransimission.png"
+    },
+    "Scope": "Company",
+    "Weight": 0,
+    "Options": [
+        {
+            "Description": {
+                "Id": "outcome_0",
+                "Name": "Welcome aboard, Claymore!"
+            },
+            "ResultSets": [
+                {
+                    "Description": {
+                        "Id": "outcome_0_0",
+                        "Name": "",
+                        "Details": "\"Welcome to {COMPANY.CompanyName}, Claymore.  You've earned your place here.  Glad to have you aboard.\"\n\r\nClaymore: \"You won't regret it, Commander. Been a long time since I've had a proper outfit to call home.\"\n\r\nClaymore: \"It's good to be back with a team again.  I'll do everything I can to make sure we keep this one standing.\"\n\r\nCommander: \"That's all I ask, Claymore. Welcome home.\"\n\r\nClaymore gives a relieved smile as the Commander accepts his offer, grateful for the chance to belong to an outfit again.  He promises to serve the company faithfully and puts his Atlas under {COMPANY.CompanyName}'s banner.\n\r\nFor Claymore, this is more than just another mercenary contract.  It's a chance to find a new home, fight alongside people he trusts, and make sure he doesn't lose another family."
+                    },
+                    "Weight": 100,
+                    "Results": [
+                        {
+                            "Scope": "Company",
+                            "AddedTags": {
+                                "items": [
+                                    "MC2_Claymore_Hired"
+                                ]
+                            },
+                            "RemovedTags": {
+                            },
+                            "Actions": [
+								{
+									"Type": "MechWarrior_AddRoster",
+									"value": "pilot_kos_Claymore",
+									"valueConstant": null,
+									"additionalValues": null
+								},
+								{
+									"Type": "Mech_AddRoster",
+									"value": "mechdef_atlas_AS7-Claymore",
+									"valueConstant": null,
+									"additionalValues": null
+								}
+							],
+							"ForceEvents": null,
+							"TemporaryResult": false,
+							"ResultDuration": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "Description": {
+                "Id": "outcome_1",
+                "Name": "Sorry, Claymore."
+            },
+            "ResultSets": [
+                {
+                    "Description": {
+                        "Id": "outcome_1_0",
+                        "Name": "",
+                        "Details": "Claymore accepts the Commander's decision, though a hint of disappointment crosses his face.  He thanks {COMPANY.CompanyName} for taking him in, helping him recover, and giving him a chance to fight alongside a proper outfit again.\n\r\nThough he won't be joining the company, he promises not to forget what {COMPANY.CompanyName} has done for him.  With his Atlas still by his side, Claymore prepares to move on and seek his own path.\n\r\nBefore departing, he assures the Commander that {COMPANY.CompanyName} will always have a friend in him should their paths cross again."
+                    },
+                    "Weight": 100,
+                    "Results": [
+                        {
+                            "Scope": "Company",
+                            "AddedTags": {
+                                "items": [
+                                    "MC2_Claymore_NOT_Hired"
+                                ]
+                            },
+                            "RemovedTags": {
+                            },
+                            "Actions": [],
+							"ForceEvents": null,
+							"TemporaryResult": false,
+							"ResultDuration": 0
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

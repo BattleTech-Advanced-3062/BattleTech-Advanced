@@ -1,0 +1,47 @@
+{
+    "EventType": "UNSELECTABLE",
+    "Description": {
+        "Id": "kos_event_co_MC2_01_Post",
+        "Name": "Steiner: Post Briefing",
+        "Details": "<i>Connecting...</i>",
+        "Icon": "uixTxrSpot_IncomingTransimission.png"
+    },
+    "Scope": "Company",
+    "Weight": 0,
+    "Options": [
+        {
+            "Description": {
+                "Id": "outcome_0",
+                "Name": "<i>[Vidcom connection established]</i>"
+            },
+            "ResultSets": [
+                {
+                    "Description": {
+                        "Id": "outcome_0_0",
+                        "Name": "",
+                        "Details": "<i>[Signal disconnected]</i>\n\r\n\r\n\r\n"
+                    },
+                    "Weight": 100,
+                    "Results": [
+                        {
+                            "Scope": "Company",
+                            "AddedTags": {
+                                "items": []
+                            },
+                            "RemovedTags": {
+                            },
+                            "Actions": [
+                                {
+                                    "Type": "System_PlayVideo",
+                                    "value": "MC2_Vid002.bk2",
+                                    "valueConstant": null,
+                                    "additionalValues": null
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

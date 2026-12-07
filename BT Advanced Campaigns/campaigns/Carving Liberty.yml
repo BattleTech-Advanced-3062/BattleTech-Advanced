@@ -1,0 +1,371 @@
+name: Carving Liberty
+beginsAt: starsystemdef_Carver(Liberty3063+)
+nodes:
+  Start:
+    - popup:
+        title: Disclaimer
+        sprite: guiTxrPort_Computer_def_utr
+        message: |
+          Missions, dialogue, videos, and other content adapted from the original MechCommander 2.
+
+          <b>All original content and rights remain with FASA Interactive, MicroProse and Microsoft.</b>
+          This fan-made project is not affiliated with or endorsed by the original developers or rights holders.
+    - popup:
+        title: Caveat
+        sprite: guiTxrPort_Computer_def_utr
+        message: |
+          This campaign features several cinematic videos.  However, HBS Battletech has a rare bug that may cause some videos to play without audio, particularly when multiple missions/contracts are played in one game session.
+
+          To minimize this, it is recommended:
+          - Save your game after each campaign flashpoint
+          - Close and restart the game
+          - Load your save and proceed to the next mission/flashpoint
+    - fakeFlashpoint:
+        name: Carving Liberty
+        employer: Steiner
+        employerPortrait: castDef_kos_David_Renard
+        target: Unknown
+        difficulty: 7
+        at: starsystemdef_Carver(Liberty3063+)
+        image: uixTxrSpot_MC2_000.png
+        description: |
+          Carver V is a Terran Hegemony world caught in a growing crisis, its government struggling to maintain order amid unrest and competing regional interests.  To stabilize the situation, Terra has granted limited military access to the forces of Liao, Steiner, and Davion, each tasked with securing designated regions of the planet.
+          
+          What began as a carefully negotiated arrangement has quickly become a tense contest, with each House pursuing its own interests beneath the banner of Hegemony authority.
+  ### Start of Steiner Campaign
+    - conversation:
+        id: MC2_000
+        header: Command Center
+        subheader: In Orbit - Carver V
+        characters:
+          Darius: true
+          Sumire: true
+          Yang: true
+    - goto: 0100_Island_Patrol
+
+  0100_Island_Patrol:
+    - contract:
+        id: MC2_01_ScoutingPatrol
+        employer: Steiner
+        target: AuriganPirates
+        mapName: mapArena_tideBay_vJung
+        onFailGoto: 0190_Continue_Island_Patrol
+        #immediate: true
+        withinDays: 4
+    - event:
+        id: kos_event_co_MC2_01_Post
+    - goto: 0290_Continue_Reacquisition_Base_Gemini
+  0190_Continue_Island_Patrol:
+    - fakeFlashpoint:
+        name: |
+            Carving Liberty: Island Patrol
+        employer: Steiner
+        employerPortrait: castDef_kos_David_Renard
+        target: Unknown
+        difficulty: 6
+        at: starsystemdef_Carver(Liberty3063+)
+        image: uixTxrSpot_MC2_000.png
+        description: |
+          Continue the <b>Carving Liberty</b> campaign with the <i>Island Patrol</i> contract.
+    - goto: 0100_Island_Patrol
+
+  0200_Reacquisition_Base_Gemini:
+    - contract:
+        id: MC2_02_ReacquisitionBaseGemini
+        employer: Steiner
+        target: AuriganPirates
+        mapName: mapGeneral_riverDelta_vLow
+        onFailGoto: 0290_Continue_Reacquisition_Base_Gemini
+        withinDays: 4
+    - conversation:
+        id: MC2_001
+        header: Command Center
+        subheader: In Orbit - Carver V
+        characters:
+          Darius: true
+          Sumire: true
+          Yang: true
+          Farah: true
+    - event:
+        id: kos_event_co_MC2_02_Post
+    - goto: 0390_Continue_AmbushAndAcquire_MobileHQ
+  0290_Continue_Reacquisition_Base_Gemini:
+    - fakeFlashpoint:
+        name: |
+            Carving Liberty: Reacquisition - Base Gemini
+        employer: Steiner
+        employerPortrait: castDef_kos_David_Renard
+        target: Unknown
+        difficulty: 6
+        at: starsystemdef_Carver(Liberty3063+)
+        image: uixTxrSpot_MC2_000.png
+        description: |
+          Continue the <b>Carving Liberty</b> campaign, with the <i>Reacquisition - Base Gemini</i> contract.
+    - goto: 0200_Reacquisition_Base_Gemini
+  
+  0300_AmbushAndAcquire_MobileHQ:
+    - contract:
+        id: MC2_03_AmbushAndAcquire_MobileHQ
+        employer: Steiner
+        target: AuriganPirates
+        mapName: mapGeneral_highway_vLow
+        onFailGoto: 0390_Continue_AmbushAndAcquire_MobileHQ
+        withinDays: 5
+    - event:
+        id: kos_event_co_MC2_03_Post
+    - conversation:
+        id: MC2_002
+        header: Command Center
+        subheader: In Orbit - Carver V
+        characters:
+          Darius: true
+          Sumire: true
+          Yang: true
+          Farah: true
+    - goto: 0490_Continue_SearchAndDestroy_BanditConvoy
+  0390_Continue_AmbushAndAcquire_MobileHQ:
+    - fakeFlashpoint:
+        name: |
+            Carving Liberty: Ambush & Acquire - Mobile HQ
+        employer: Steiner
+        employerPortrait: castDef_kos_David_Renard
+        target: Unknown
+        difficulty: 6
+        at: starsystemdef_Carver(Liberty3063+)
+        image: uixTxrSpot_MC2_000.png
+        description: |
+          Continue the <b>Carving Liberty</b> campaign, with the <i>Ambush & Acquire - Mobile HQ</i> contract.
+    - goto: 0300_AmbushAndAcquire_MobileHQ
+
+  0400_SearchAndDestroy_BanditConvoy:
+    - contract:
+        id: MC2_04_SearchAndDestroy_BanditConvoy
+        employer: Steiner
+        target: AuriganPirates
+        mapName: mapGeneral_desertDam_aDes
+        onFailGoto: 0490_Continue_SearchAndDestroy_BanditConvoy
+        withinDays: 7
+    - event:
+        id: kos_event_co_MC2_04_Post
+    - conversation:
+        id: MC2_003
+        header: Command Center
+        subheader: In Orbit - Carver V
+        characters:
+          Darius: true
+          Sumire: true
+          Yang: true
+          Farah: true
+    - goto: 0590_Continue_NightOps_Liao_Raid
+  0490_Continue_SearchAndDestroy_BanditConvoy:
+    - fakeFlashpoint:
+        name: |
+            Carving Liberty: Search & Destroy - Bandit Convoy
+        employer: Steiner
+        employerPortrait: castDef_kos_David_Renard
+        target: Unknown
+        difficulty: 6
+        at: starsystemdef_Carver(Liberty3063+)
+        image: uixTxrSpot_MC2_000.png
+        description: |
+          Continue the <b>Carving Liberty</b> campaign, with the <i>Search & Destroy - Bandit Convoy</i> contract.
+    - goto: 0400_SearchAndDestroy_BanditConvoy
+  
+  0500_NightOps_Liao_Raid:
+    - contract:
+        id: MC2_05_NightOps_Liao Raid
+        employer: Steiner
+        target: Liao
+        mapName: mapStory_StoryEncounter1b_vHigh
+        onFailGoto: 0490_Continue_SearchAndDestroy_BanditConvoy
+        withinDays: 7
+    - event:
+        id: kos_event_co_MC2_05_Post
+    - conversation:
+        id: MC2_004
+        header: Command Center
+        subheader: In Orbit - Carver V
+        characters:
+          Darius: true
+          Sumire: true
+          Yang: true
+          Farah: true
+    - goto: 0690_Continue_DefensiveCounter_BaseAries
+  0590_Continue_NightOps_Liao_Raid:
+    - fakeFlashpoint:
+        name: |
+            Carving Liberty: Night Ops - Liao Raid
+        employer: Steiner
+        employerPortrait: castDef_kos_David_Renard
+        target: Unknown
+        difficulty: 6
+        at: starsystemdef_Carver(Liberty3063+)
+        image: uixTxrSpot_MC2_000.png
+        description: |
+          Continue the <b>Carving Liberty</b> campaign, with the <i>Night Ops - Liao Raid</i> contract.
+    - goto: 0500_NightOps_Liao_Raid
+  
+  0600_DefensiveCounter_BaseAries:
+    - contract:
+        id: MC2_06_DefensiveCounter_BaseAries
+        employer: Steiner
+        target: Liao
+        mapName: mapStory_storyEncounter7_vLow
+        onFailGoto: 0690_Continue_DefensiveCounter_BaseAries
+        withinDays: 7
+    - conversation:
+        id: MC2_005
+        header: Command Center
+        subheader: In Orbit - Carver V
+        characters:
+          Darius: true
+          Sumire: true
+          Yang: true
+          Farah: true
+    - goto: 0790_Continue_SectorOccupation_Garrison
+  0690_Continue_DefensiveCounter_BaseAries:
+    - fakeFlashpoint:
+        name: |
+            Carving Liberty: Defensive Counter - Base Aries
+        employer: Steiner
+        employerPortrait: castDef_kos_David_Renard
+        target: Unknown
+        difficulty: 6
+        at: starsystemdef_Carver(Liberty3063+)
+        image: uixTxrSpot_MC2_000.png
+        description: |
+          Continue the <b>Carving Liberty</b> campaign, with the <i>Defensive Counter - Base Aries</i> contract.
+    - goto: 0600_DefensiveCounter_BaseAries
+  
+  0700_SectorOccupation_Garrison:
+    - contract:
+        id: MC2_07_SectorOccupation_Garrison
+        employer: Steiner
+        target: Liao
+        mapName: mapGeneral_toxicMire_aBad
+        onFailGoto: 0790_Continue_SectorOccupation_Garrison
+        withinDays: 7
+    - conversation:
+        id: MC2_006
+        header: Command Center
+        subheader: In Orbit - Carver V
+        characters:
+          Darius: true
+          Sumire: true
+          Yang: true
+          Farah: true
+    - goto: 0890_Continue_CombatRescue_Claymore
+  0790_Continue_SectorOccupation_Garrison:
+    - fakeFlashpoint:
+        name: |
+            Carving Liberty: Sector Occupation - Garrison
+        employer: Steiner
+        employerPortrait: castDef_kos_David_Renard
+        target: Unknown
+        difficulty: 6
+        at: starsystemdef_Carver(Liberty3063+)
+        image: uixTxrSpot_MC2_000.png
+        description: |
+          Continue the <b>Carving Liberty</b> campaign, with the <i>Sector Occupation - Garrison</i> contract.
+    - goto: 0700_SectorOccupation_Garrison
+
+  0800_CombatRescue_Claymore:
+    - contract:
+        id: MC2_08a_CombatRescue_Claymore
+        employer: Steiner
+        target: AuriganPirates
+        mapName: mapGeneral_cragMire_vLow
+        onFailGoto: 0890_Continue_CombatRescue_Claymore
+        withinDays: 4
+    - conversation:
+        id: MC2_007
+        header: Command Center
+        subheader: In Orbit - Carver V
+        characters:
+          Darius: true
+          Sumire: true
+          Yang: true
+          Farah: true
+    - goto: 0820_CombatRescue_Claymore
+  0820_CombatRescue_Claymore:
+    #Can't seem to fnid out why it won't deploy more than 4 units; prolly just disable the add'l opfor chunk
+    - contract:
+        id: MC2_08b_CombatRescue_Claymore
+        employer: Steiner
+        target: AuriganPirates
+        mapName: mapGeneral_boulderField_vLow
+        onFailGoto: 0890_Continue_CombatRescue_Claymore
+        immediate: true
+    - event:
+        id: kos_event_co_MC2_08_Post
+    - conversation:
+        id: MC2_008
+        header: Command Center
+        subheader: In Orbit - Carver V
+        characters:
+          Darius: true
+          Sumire: true
+          Yang: true
+          Farah: true
+    - goto: 0990_Continue_Breach_BanditHeadquarters
+  0890_Continue_CombatRescue_Claymore:
+    - fakeFlashpoint:
+        name: |
+            Carving Liberty: Combat Rescue - Claymore I
+        employer: Steiner
+        employerPortrait: castDef_kos_David_Renard
+        target: Unknown
+        difficulty: 6
+        at: starsystemdef_Carver(Liberty3063+)
+        image: uixTxrSpot_MC2_000.png
+        description: |
+          Continue the <b>Carving Liberty</b> campaign, with the <i>Combat Rescue - Claymore I</i> contract.
+    - goto: 0800_CombatRescue_Claymore
+  
+  0900_Breach_BanditHeadquarters:
+    - contract:
+        id: MC2_09_Breach_BanditHeadquarters
+        employer: Steiner
+        target: AuriganPirates
+        mapName: mapGeneral_jumbledKarst_aDes
+        onFailGoto: 0990_Continue_Breach_BanditHeadquarters
+        withinDays: 7
+    - goto: 0999_Epilogue_Steiner_Campaign
+  0990_Continue_Breach_BanditHeadquarters:
+    - fakeFlashpoint:
+        name: |
+            Carving Liberty: Breach - Bandit Headquarters
+        employer: Steiner
+        employerPortrait: castDef_kos_David_Renard
+        target: Unknown
+        difficulty: 6
+        at: starsystemdef_Carver(Liberty3063+)
+        image: uixTxrSpot_MC2_000.png
+        description: |
+          Continue the <b>Carving Liberty</b> campaign, with the <i>Breach - Bandit Headquarters</i> contract.
+    - goto: 0900_Breach_BanditHeadquarters
+  
+  0999_Epilogue_Steiner_Campaign:
+    - conversation:
+        id: MC2_009
+        header: Command Center
+        subheader: In Orbit - Carver V
+        characters:
+          Darius: true
+          Sumire: true
+          Yang: true
+          Farah: true
+    - event:
+        id: kos_event_co_MC2_09_Post
+    - popup:
+        title: |
+          Carving Liberty: The Renard Gambit [Epilogue]
+        sprite: guiTxrPort_Computer_def_utr  #replace this with more appropriate sprite
+        message: |
+          Steiner campaign concludes.  The Liao and Davion campaigns are coming soon.  Thanks.
+
+          - BTA Team
+    - goto: Exit
+
+  Withdraw_01:
+    - goto: Exit

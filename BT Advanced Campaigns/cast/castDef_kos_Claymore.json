@@ -1,0 +1,21 @@
+{
+	"id": "castDef_kos_Claymore",
+	"internalName": "kos_Claymore",
+	"firstName": "Claymore",
+	"lastName": null,
+	"callsign": null,
+	"rank": "",
+	"gender": "Male",
+	"factionID": "Steiner",
+	"sgCharType": "UNSET",
+	"showRank": false,
+	"showFirstName": true,
+	"showCallsign": false,
+	"showLastName": false,
+	"localizeName": true,
+	"defaultEmotePortrait": {
+		"emote": "Default",
+		"portraitAssetPath": "../../Mods/BT Advanced Campaigns/sprite/pilot_MC2_Claymore.png"
+	},
+	"emotePotraitList": []
+}
