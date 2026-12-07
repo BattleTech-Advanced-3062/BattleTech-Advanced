@@ -156,6 +156,84 @@
 						"StrafeWaves": 3
 					}
 				]
+			},
+			{
+				"ContractBlacklist": [
+					"MC2_03_AmbushAndAcquire_MobileHQ"
+				],
+				"AbilityDefID": "AbilityDefCMD_Strafe",
+				"FactionIDs": [
+					"AuriganPirates"
+				],
+				"AddChance": 0.0,
+				"DiffMod": 0.0,
+				"MaxUsersAddedPerContract": 0,
+				"AvailableBeacons": []
+			},
+			{
+				"ContractBlacklist": [
+					"MC2_03_AmbushAndAcquire_MobileHQ"
+				],
+				"AbilityDefID": "AbilityDefCMD_TonkDrop",
+				"FactionIDs": [
+					"AuriganPirates"
+				],
+				"AddChance": 0.0,
+				"DiffMod": 0.0,
+				"MaxUsersAddedPerContract": 0,
+				"AvailableBeacons": []
+			},
+			{
+				"ContractBlacklist": [
+					"MC2_03_AmbushAndAcquire_MobileHQ"
+				],
+				"AbilityDefID": "AbilityDefCMD_Strafe",
+				"FactionIDs": [
+					"AuriganPirates"
+				],
+				"AddChance": 0.0,
+				"DiffMod": 0.0,
+				"MaxUsersAddedPerContract": 0,
+				"AvailableBeacons": []
+			},
+			{
+				"ContractBlacklist": [
+					"MC2_03_AmbushAndAcquire_MobileHQ"
+				],
+				"AbilityDefID": "AbilityDefCMD_Strafe_AI",
+				"FactionIDs": [
+					"AuriganPirates"
+				],
+				"AddChance": 0.0,
+				"DiffMod": 0.0,
+				"MaxUsersAddedPerContract": 0,
+				"AvailableBeacons": []
+			},
+			{
+				"ContractBlacklist": [
+					"MC2_03_AmbushAndAcquire_MobileHQ"
+				],
+				"AbilityDefID": "AbilityDefCMD_FireBase",
+				"FactionIDs": [
+					"AuriganPirates"
+				],
+				"AddChance": 0.0,
+				"DiffMod": 0.0,
+				"MaxUsersAddedPerContract": 0,
+				"AvailableBeacons": []
+			},
+			{
+				"ContractBlacklist": [
+					"MC2_03_AmbushAndAcquire_MobileHQ"
+				],
+				"AbilityDefID": "AbilityDefCMD_BADrop_Achilles",
+				"FactionIDs": [
+					"AuriganPirates"
+				],
+				"AddChance": 0.0,
+				"DiffMod": 0.0,
+				"MaxUsersAddedPerContract": 0,
+				"AvailableBeacons": []
 			}
 		],
 		"AI_SpawnBehavior": [
