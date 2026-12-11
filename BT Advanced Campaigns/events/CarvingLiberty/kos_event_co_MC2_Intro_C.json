@@ -1,0 +1,65 @@
+{
+    "EventType": "UNSELECTABLE",
+    "Description": {
+        "Id": "kos_event_co_MC2_Intro_C",
+        "Name": "MercNews Broadcast",
+        "Details": "News on what's happening at Carver V continues...",
+        "Icon": "uixTxrSpot_ComputerScreen.png"
+    },
+    "Scope": "Company",
+    "Requirements": {
+        "Scope": "Company",
+        "RequirementTags": {
+            "tagSetSourceFile": "",
+            "items": [
+                "Start_MC2_Steiner"
+            ]
+        },
+        "ExclusionTags": {
+            "tagSetSourceFile": "Tags/CompanyTags",
+            "items": [
+                "Decline_MC2_Steiner"
+            ]
+        },
+        "RequirementComparisons": [
+        ]
+    },
+    "Weight": 0,
+    "Options": [
+        {
+            "Description": {
+                "Id": "outcome_0",
+                "Name": "<color=#99ebff>[Continue broadcast...]</color>"
+            },
+            "ResultSets": [
+                {
+                    "Description": {
+                        "Id": "outcome_0_0",
+                        "Name": "Accepted",
+                        "Details": "\"Looks like we’re already famous, Commander,\" Darius quips."
+                    },
+                    "Weight": 100,
+                    "Results": [
+                        {
+                            "Scope": "Company",
+                            "AddedTags": {
+                                "items": [
+                                ]
+                            },
+                            "RemovedTags": {
+                            },
+                            "Actions": [
+                                {
+                                    "Type": "System_PlayVideo",
+                                    "value": "MC2_Vid001b.bk2",
+                                    "valueConstant": null,
+                                    "additionalValues": null
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

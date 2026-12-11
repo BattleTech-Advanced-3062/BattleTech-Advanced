@@ -33,6 +33,10 @@ nodes:
           
           What began as a carefully negotiated arrangement has quickly become a tense contest, with each House pursuing its own interests beneath the banner of Hegemony authority.
   ### Start of Steiner Campaign
+    - event:
+        id: kos_event_co_MC2_Intro_B
+    - event:
+        id: kos_event_co_MC2_Intro_C
     - conversation:
         id: MC2_000
         header: Command Center

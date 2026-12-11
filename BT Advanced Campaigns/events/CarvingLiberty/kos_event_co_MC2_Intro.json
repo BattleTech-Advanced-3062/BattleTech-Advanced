@@ -3,7 +3,7 @@
     "Description": {
         "Id": "kos_event_co_MC2_Intro",
         "Name": "MercNews Broadcast",
-        "Details": "[[DM.SystemDefs[starsystemdef_Carver(Liberty3063+)],Carver V]], a [[DM.Factions[faction_Cameron],Terran Hegemony]] world, has fallen into a state of unrest, forcing Terra to grant limited military access to the forces of [[DM.Factions[faction_Liao],Liao]], [[DM.Factions[faction_Steiner],Steiner]], and [[DM.Factions[faction_Davion],Davion]].  Each House has been assigned regions to secure under Hegemony authority, while mercenary commands are being hired to reinforce their operations and fight on their behalf.",
+        "Details": "Carver V, a [[DM.Factions[faction_Cameron],Terran Hegemony]] world, has fallen into a state of unrest, forcing Terra to grant limited military access to the forces of [[DM.Factions[faction_Liao],Liao]], [[DM.Factions[faction_Steiner],Steiner]], and [[DM.Factions[faction_Davion],Davion]].  Each House has been assigned regions to secure under Hegemony authority, while mercenary commands are being hired to reinforce their operations and fight on their behalf.",
         "Icon": "uixTxrSpot_ComputerScreen.png"
     },
     "Scope": "Company",
@@ -27,22 +27,13 @@
                             "Scope": "Company",
                             "AddedTags": {
                                 "items": [
-									"WIIC_give_starsystemdef_Carver(Liberty3063+)_to_Cameron",
                                     "WIIC_begin_campaign Carving Liberty",
-									"Start_MC2_Steiner",
-									"MC2_pre"
+									"Start_MC2_Steiner"
                                 ]
                             },
                             "RemovedTags": {
                             },
-                            "Actions": [
-                                {
-                                    "Type": "System_PlayVideo",
-                                    "value": "MC2_Vid001.bk2",
-                                    "valueConstant": null,
-                                    "additionalValues": null
-                                }
-                            ]
+                            "Actions": []
                         }
                     ]
                 }
