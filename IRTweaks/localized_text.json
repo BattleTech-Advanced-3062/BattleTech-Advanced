@@ -1,4 +1,9 @@
 {
+	"MeleeToolTip": {
+		"CG_Title_WeakMelee,": "WEAK AGAINST MELEE",
+		"CG_Text_WeakMeleeVehicles": "Melee attacks do {0}% damage to vehicles.",
+		"CG_Text_WeakMeleeTurrets": "Melee attacks do {0}% damage to turrets."
+	},
 	"Dialog": {
 		"SCRAP_ALL_TITLE": "SCRAP ALL IN STORAGE",
 		"SCRAP_ALL_ASSAULT": "SCRAP ASSAULTS IN STORAGE",
