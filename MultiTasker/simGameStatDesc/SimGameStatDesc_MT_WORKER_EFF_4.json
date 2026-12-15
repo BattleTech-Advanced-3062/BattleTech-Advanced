@@ -1,0 +1,22 @@
+{
+    "Description" : {
+        "Id" : "SimGameStatDesc_MT_WORKER_EFF_4",
+        "Name" : "MultiTasker Worker Efficiency 4",
+        "Details" : "Determines how fast work queue position 4 is worked.",
+        "Icon" : null
+    },
+    "setResult" : "[[DM.SimGameStatDescDefs[SimGameStatDesc_MT_WORKER_EFF_4], Worker 4 Efficiency]] is set to {RES_VALUE.ToString}",
+    "positiveResult" : "+{RES_VALUE.ToString} permanent change to [[DM.SimGameStatDescDefs[SimGameStatDesc_MT_WORKER_EFF_4], Worker 4 Efficiency]]",
+    "negativeResult" : "-{RES_VALUE.ToString} permanent change to [[DM.SimGameStatDescDefs[SimGameStatDesc_MT_WORKER_EFF_4], Worker 4 Efficiency]]",
+
+    "temporalSetResult" : "[[DM.SimGameStatDescDefs[SimGameStatDesc_MT_WORKER_EFF_4], Worker 4 Efficiency]] is set to {RES_VALUE.ToString} for {RES_DURATION.ToString} days",
+    "temporalPositiveResult" : "The company gains a +{RES_VALUE.ToString} [[DM.SimGameStatDescDefs[SimGameStatDesc_MT_WORKER_EFF_4], Worker 4 Efficiency]] boost for {RES_DURATION.ToString} days",
+    "temporalNegativeResult" : "The company suffers a -{RES_VALUE.ToString} [[DM.SimGameStatDescDefs[SimGameStatDesc_MT_WORKER_EFF_4], Worker 4 Efficiency]] penalty for {RES_DURATION.ToString} days",
+
+	"temporalPositiveResultEnd" : "The +{RES_VALUE.ToString} [[DM.SimGameStatDescDefs[SimGameStatDesc_MT_WORKER_EFF_4], Worker 4 Efficiency]] boost has expired",
+    "temporalNegativeResultEnd" : "The -{RES_VALUE.ToString} [[DM.SimGameStatDescDefs[SimGameStatDesc_MT_WORKER_EFF_4], Worker 4 Efficiency]] penalty has expired",
+
+    "infinitiveSetResult" : "[[DM.SimGameStatDescDefs[SimGameStatDesc_MT_WORKER_EFF_4], Worker 4 Efficiency]] is set to {RES_VALUE.ToString}",
+    "infinitivePositiveResult" : "+{RES_VALUE.ToString} [[DM.SimGameStatDescDefs[SimGameStatDesc_MT_WORKER_EFF_4], Worker 4 Efficiency]]",
+    "infinitiveNegativeResult" : "-{RES_VALUE.ToString} [[DM.SimGameStatDescDefs[SimGameStatDesc_MT_WORKER_EFF_4], Worker 4 Efficiency]]"
+}
