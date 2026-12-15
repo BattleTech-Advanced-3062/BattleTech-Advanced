@@ -2,7 +2,7 @@
 	"Name": "ConcreteJungle",
 	"Enabled": true,
 	"Hidden": true,
-	"Version": "2.0.0.0",
+	"Version": "2.5.0",
 	"Description": "Provides fun surprises on urban maps.",
 	"Author": "IceRaptor",
 	"Website": "https://github.com/IceRaptor/ConcreteJungle",
@@ -19,5 +19,12 @@
 			"Path": "weapon",
 			"AddToDB": true
 		}
-	]
+	],
+	"Logs": {
+		"ConcreteJungle.log": {
+			"Include": [
+				"ConcreteJungle"
+			]
+		}
+	}
 }

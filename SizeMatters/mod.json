@@ -1,14 +1,25 @@
 {
-    "Name": "SizeMatters",
-    "Enabled": true,
-    "Hidden": true,
-    "Version": "0.2.2.1",
-    "Description": "Provides attack modifiers based upon difference in unit sizes",
-    "Author": "IceRaptor",
-    "Website": "https://github.com/BattletechModders/SizeMatters",
-    "Contact": "",
-    "DLL": "SizeMatters.dll",
-    "DLLEntryPoint" : "SizeMatters.Mod.Init",
-    "DependsOn" : [ "IRBTModUtils" ],
-    "OptionallyDependsOn" :  [ "Custom Ammo Categories" ]
+	"Name": "SizeMatters",
+	"Enabled": true,
+	"Hidden": true,
+	"Version": "2.3.0",
+	"Description": "Provides attack modifiers based upon difference in unit sizes",
+	"Author": "IceRaptor",
+	"Website": "https://github.com/BattletechModders/SizeMatters",
+	"Contact": "",
+	"DLL": "SizeMatters.dll",
+	"DLLEntryPoint": "SizeMatters.Mod.Init",
+	"DependsOn": [
+		"IRBTModUtils"
+	],
+	"OptionallyDependsOn": [
+		"Custom Ammo Categories"
+	],
+	"Logs": {
+		"SizeMatters.log": {
+			"Include": [
+				"SizeMatters"
+			]
+		}
+	}
 }
