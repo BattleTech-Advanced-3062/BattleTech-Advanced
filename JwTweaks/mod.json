@@ -12,5 +12,16 @@
 	"ConflictsWith": [],
 	"Manifest": [
 
-	]
+	],
+	"Settings": {
+		"Debug" : true,
+		"ShowTooltips" : false,
+		"ImprovedSaveSerialization" : true,
+		"FixTravelContracts" : true,
+		"CustomSaveBlocks" : true,
+		"SaveBlockSettings" : {
+			"throwOnMissingSaveBlock" : true,
+			"persistMissingSaveBlocks" : false
+		}
+	}
 }
