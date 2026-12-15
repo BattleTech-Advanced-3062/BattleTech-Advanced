@@ -1,0 +1,17 @@
+{
+  "Labels": {
+    "ARMOR_DAMAGE": "<color=#FF0000>ARMOR DAMAGE</color>\n",
+    "STRUCT_DAMAGE": "<color=#FF0000>STRUCTURE DAMAGE</color>\n",
+    "COMP_DAMAGE": "<color=#FF0000>COMPONENT DAMAGE</color>\n",
+    "PILOT_DAMAGE": "<color=#FF0000>HEALTH DAMAGE</color>\n",
+    "SKILL_DAMAGE": "<color=#FF0000>SKILL PENALTY</color>\n",
+
+    "SKILL_GUNNERY": " - Gunnery: -{0}\n",
+    "SKILL_GUTS": " - Guts: -{0}\n",
+    "SKILL_PILOTING": " - Piloting: -{0}\n",
+    "SKILL_TACTICS": " - Tactics: -{0}\n",
+
+    "PILOT_HEALTH": " - Health: -{0}\n",
+    "PILOT_BONUS_HEALTH": " - Bonus Health: -{0}\n"
+  }
+}
