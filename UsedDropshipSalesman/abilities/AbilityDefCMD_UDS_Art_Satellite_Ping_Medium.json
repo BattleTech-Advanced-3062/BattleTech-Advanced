@@ -1,0 +1,22 @@
+{
+	"Description" : {
+		"Id" : "AbilityDefCMD_UDS_Art_Satellite_Ping_Medium",
+		"Name" : "SATELLITE PING: VISION",
+		"Details" : "Observe an area of the battlefield through the fog of war thanks to your DropShip in orbit.",
+		"Icon" : "radar-sweep"
+	},
+	"ActivationTime" : "NotSet",
+	"Resource" : "NotSet",
+	"ActivationCooldown" : 2,
+	"ActivationETA" : 0,
+	"SpecialRules" : "Artillery",
+	"Targeting" : "CommandTargetSinglePoint",
+	"FloatParam1" : 200.0,
+	"IntParam1" : 1,
+	"IntParam2": 600,
+	"NumberOfUses" : 4,
+    "ActorResource" : "",
+	"WeaponResource" : "",
+    "StringParam1" : "UDS_ACTION_SATELLITE_VIEW_SEQUENCE",
+    "StringParam2" : "udsSatelliteViewEffects"
+}

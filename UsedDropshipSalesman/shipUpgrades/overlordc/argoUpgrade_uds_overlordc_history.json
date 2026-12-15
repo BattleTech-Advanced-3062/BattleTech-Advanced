@@ -1,0 +1,30 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_overlordc_history",
+        "Name" : "Overlord-C History",
+        "Details" : "This \"upgrade\" simply details the fictional history of this specific <i>Overlord-C</i>. It has no mechanical effect and is purely for player enjoyment.\r\n\r\n<b><color=#F79232>Original Ship Name:</color></b> <i>Descending Storm</i>\r\n\r\n<b><color=#F79232>Original Ship Introduction Date:</color></b> 2891\r\n\r\n<b><color=#F79232>First Conflict:</color></b> Hellgate Trial (2897).\r\n\r\n<b><color=#F79232>Most Recent Prior Owner:</color></b> Clan Smoke Jaguar.\r\n\r\n<b><color=#F79232>Biographical Information:</color></b> The <i>Descending Storm</i> is an <i>Overlord-C</i> class DropShip. It was first commissioned by Clan Snow Raven as a refit of an existing SLDF <i>Overlord</i> left over from the Exodus and was used in the trials between Clan Snow Raven and Clan Steel Viper for control over Hellgate in 2897, a trial that Snow Raven lost along with the <i>Descending Storm</i>. The vessel stayed in the Clan Steel Viper <i>touman</i> for over a century until it was lost to Clan Smoke Jaguar in time for the Clan Invasion of the Inner Sphere. After Smoke Jaguar's eventual destruction at the hands of Task Force Serpent in 3060 the ship was taken by other Clan forces, where it was eventually sold to the Commander for their mercenary company.",
+        "Icon" : "uixSvgIcon_shipUpgrade_library"
+    },
+    "Illustration" : "uixTxrSpot_ComputerScreen",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_bloodydoves",
+    "AssignedCastDescription": "I hope you enjoy this brief look at your <i>Hamilcar</i>'s fictional history!",
+    "RequiredModules" : {
+        "items" : [],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [],
+    "TechCost" : 0,
+    "PurchaseCost" : 0,
+    "AdditionalCost" : 0,
+    "Tags" : {
+        "items" : [],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : []
+}

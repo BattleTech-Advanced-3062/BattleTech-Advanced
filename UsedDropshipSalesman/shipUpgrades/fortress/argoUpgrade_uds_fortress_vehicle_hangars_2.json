@@ -1,0 +1,44 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_fortress_vehicle_hangars_2",
+        "Name" : "Vehicle Cubicles 2",
+        "Details" : "Well, we've still got some spare space in here for combat vehicles, we might as well squeezse a couple more in for good measure.",
+        "Icon" : "vee-a4"
+    },
+    "Illustration" : "uixTxrSpot_MechBay",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "Yuck, tanks. Not my favorite, I much prefer 'Mechs, but at least they're compact and don't take much maintenance time or space. Small mercies, right?",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_fortress_structure_2",
+            "argoUpgrade_uds_fortress_power_2",
+            "argoUpgrade_uds_fortress_vehicle_hangars_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+
+    ],
+    "TechCost" : 13,
+    "PurchaseCost" : 350000,
+    "AdditionalCost" : 350,
+    "Tags" : {
+        "items" : [
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "UDS_ADDITIONAL_HANGARS_vehicle_bays",
+			"value" : 2,
+			"valueConstant" : ""
+		}
+    ]
+}

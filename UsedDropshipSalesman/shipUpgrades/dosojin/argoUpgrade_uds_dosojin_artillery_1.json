@@ -1,0 +1,51 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_dosojin_artillery_1",
+        "Name" : "Pod 4 - Sniper Artillery",
+        "Details" : "The <i>Dosojin</i> has enough space in Modular Pod 4 to mount an artillery piece. That's right, an artillery piece, a Sniper specifically. This would take up all of Pod 4 but it would provide immense ground support possibilities for our forces in combat.\r\n\r\n<b><color=#F79232>Enables an artillery strike on missions, activatable in combat via a command card at the top of the screen. You can call in two strikes per mission. The strike has a 3 turn cooldown before it is able to be called in again and the strike takes 2 initiative phases to land.</color></b>\n\n<b><color=#e51717>This upgrade is exclusionary with Pod 4 - Lounge, you can only have one or the other.</color></b>",
+        "Icon" : "Art-illery"
+    },
+    "Illustration" : "uixTxrSpot_UnidentifiedObject",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "Boss, this ship is not rated for this wepaon's recoil, the entire crew will rattle every time it fires, but my boys are up to the task of retrofitting the gun onto the ship if you want it done.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_dosojin_structure_2",
+            "argoUpgrade_uds_dosojin_power_2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        {
+            "ExclusionTags" : {
+                "items" : [
+                    "uds_dosojin_pod4_purchased"
+                ]
+            }
+        }
+    ],
+    "TechCost" : 16,
+    "PurchaseCost" : 850000,
+    "AdditionalCost" : 2000,
+    "Tags" : {
+        "items" : [
+            "uds_dosojin_artillery_1",
+            "uds_dosojin_pod4_purchased"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.String",
+			"name" : "UDS_COMBAT_BTN_2_ABILITYDEF_ID",
+			"value" : "AbilityDefCMD_UDS_Art_HE_Sniper",
+			"valueConstant" : ""
+		}
+    ]
+}

@@ -1,0 +1,39 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_overlordc_structure_3",
+        "Name" : "Preventative Frame Maintenance",
+        "Details" : "With the interior walls and exterior hull both tightened up, it's time to look at the <i>Overlord-C</i>'s remaining internal frame. Again, it's not in bad shape per say but it's definitely not factory-fresh. We can do better.",
+        "Icon" : "uixSvgIcon_shipUpgrade_structure2"
+    },
+    "Illustration" : "uixTxrSpot_ArgoStructure2",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "STRUCTURE",
+    "AssignedCastDefId": "castDef_FarahDefault",
+    "AssignedCastDescription": "This should be the last upgrade the ship's structure really ends up needing, there's nothing else left to upgrade after this is complete.",
+    "RequiredModules" : {
+        "items" : [
+			"argoUpgrade_uds_overlordc_structure_2"
+		],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+    ],
+    "TechCost" : 18,
+    "PurchaseCost" : 675000,
+    "AdditionalCost" : 670,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_structure3"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+        
+    ],
+	"Actions" : [
+	]
+}

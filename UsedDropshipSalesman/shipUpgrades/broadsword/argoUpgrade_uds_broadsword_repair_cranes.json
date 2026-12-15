@@ -1,0 +1,41 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_broadsword_repair_cranes",
+        "Name" : "6 Axis Crane System",
+        "Details" : "There's a refit option for the <i>Broadsword</i> that adds powered crane supports to each `Mechbay. That would be a huge time saver, boss.",
+        "Icon" : "uixSvgIcon_shipUpgrade_repairscaffold"
+    },
+    "Illustration" : "uixTxrSpot_YangWorking",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "Cables and pulleys can get you so far, but if you want to rotate something without much effort at all, an internal crane system is the way to go.",
+    "RequiredModules" : {
+        "items" : [
+                "argoUpgrade_uds_broadsword_power_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [],
+    "TechCost" : 12,
+    "PurchaseCost" : 125000,
+    "AdditionalCost" : 700,
+    "Tags" : {
+        "items" : [
+            "uds_broadsword_repair_cranes"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+ 		{
+			"typeString" : "System.Int32",
+			"name" : "MechTechSkill",
+			"value" : 2,
+			"valueConstant" : ""
+		}
+    ]
+}

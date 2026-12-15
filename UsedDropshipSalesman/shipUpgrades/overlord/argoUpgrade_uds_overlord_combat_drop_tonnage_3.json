@@ -1,0 +1,44 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_overlord_combat_drop_tonnage_3",
+        "Name" : "Superior Drop Calculator",
+        "Details" : "The <i>OVerlord</i> can only drop so much at once. We currently use an advanced calculator to manage our drop tonnages but if we got an improved calculator we'd be able to drop more weight.",
+        "Icon" : "weight"
+    },
+    "Illustration" : "uixTxrSpot_YangWorking",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "Seems like a good idea to me, chief, let's get more tonnage in the mix.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_overlord_structure_3",
+		    "argoUpgrade_uds_overlord_power_3",
+            "argoUpgrade_uds_overlord_combat_drop_tonnage_2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+
+    ],
+    "TechCost" : 24,
+    "PurchaseCost" : 65000,
+    "AdditionalCost" : 700,
+    "Tags" : {
+        "items" : [
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "UDS_ADDTIONAL_DROP_TONNAGE",
+			"value" : 200,
+			"valueConstant" : ""
+		}
+    ]
+}

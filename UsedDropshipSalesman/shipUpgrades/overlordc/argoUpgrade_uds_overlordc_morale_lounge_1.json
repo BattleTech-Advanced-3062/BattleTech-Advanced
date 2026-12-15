@@ -1,0 +1,44 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_overlordc_morale_lounge_1",
+        "Name" : "Lounge",
+        "Details" : "We've got MechWarriors hanging out wherever they can find a spare place to stand or sit and it's causing problems for productivity. Let's get a lounge set up to give off-duty crew somewhere to go that isn't Yang's hangars.",
+        "Icon" : "uixSvgIcon_shipUpgrade_lounge"
+    },
+    "Illustration" : "uixTxrSpot_Lounge",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "Boss, if I have to chase any more MechWarriors playing cards out of my workshops I'm gonna snap. You gotta give 'em somewhere to go!",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_overlordc_structure_1",
+		    "argoUpgrade_uds_overlordc_power_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 14,
+    "PurchaseCost" : 350000,
+    "AdditionalCost" : 350,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_lounge1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "Morale",
+			"value" : 2,
+			"valueConstant" : ""
+		}        
+    ]
+}

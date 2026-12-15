@@ -1,0 +1,53 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_fortress_thrust_1",
+        "Name" : "Hot-Swapped Drives",
+        "Details" : "The <i>Fortress</i> has functional, if aged, drives but we've got a line on someone who can sell us more modern replacements. They're no the best engines in the Inner Sphere but they're better than what we've got already so they'll have to do for now.",
+        "Icon" : "uixSvgIcon_shipUpgrade_drive0"
+    },
+    "Illustration" : "uixTxrSpot_EngineeringInnards",
+    "Location" : "ENGINEERING",
+    "shipUpgradeCategoryID" : "DRIVE_SYSTEM",
+    "AssignedCastDefId": "castDef_FarahDefault",
+    "AssignedCastDescription": "These drives are better thant he ones we've got right now, but not that much better. They do have a lot more potential for upgrades though, we should be able to get a lot more out of them with time.",
+    "RequiredModules" : {
+        "items" : [
+		],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 11,
+    "PurchaseCost" : 200000,
+    "AdditionalCost" : 350,
+    "Tags" : {
+        "items" : [
+            "uds_fortress_thrust_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Single",
+			"name" : "DriveTravelMultiplier",
+			"value" : 0.95,
+			"set" : true,
+			"valueConstant" : ""
+		},
+		{
+			"typeString" : "System.Single",
+			"name" : "DriveTravelMultiplier_Display",
+			"value" : 10,
+			"set" : true,
+			"valueConstant" : ""
+		} 		
+    ],
+	"Actions" : [
+
+	]
+}

@@ -1,0 +1,45 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_vengeance_combat_drop_tonnage_2",
+        "Name" : "Drop Thruster Improvement",
+        "Details" : "The <i>Vengeance</i>'s drop thrusters, which hold the hsip in place while deploments take place, are functional but somewhat unsteady, making Sumire's life harder. We can do better and so improve our deployment abilities.",
+        "Icon" : "weight"
+    },
+    "Illustration" : "uixTxrSpot_YangWorking",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "It's a simple upgrade, boss, but it's an impactful one.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_vengeance_power_2",
+            "argoUpgrade_uds_vengeance_structure_2",
+            "argoUpgrade_uds_vengeance_combat_drop_tonnage_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+
+    ],
+    "TechCost" : 20,
+    "PurchaseCost" : 700000,
+    "AdditionalCost" : 600,
+    "Tags" : {
+        "items" : [
+            "uds_vengeance_combat_drop_tonnage_2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "UDS_ADDTIONAL_DROP_TONNAGE",
+			"value" : 300,
+			"valueConstant" : ""
+		}
+    ]
+}

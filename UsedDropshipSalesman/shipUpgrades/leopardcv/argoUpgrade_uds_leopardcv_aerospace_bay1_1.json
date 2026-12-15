@@ -1,0 +1,35 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_leopardcv_aerospace_bay1_1",
+        "Name" : "Aerospace Bay",
+        "Details" : "The <i>Leoparc CV</i> was designed to deploy a wing of Aerospace Fighters. It has capacity for a singular aerospace fighter bay. Once this is opened up and put into operation, we can fill it with some fighters and get some aerospace fighter support in combat.",
+        "Icon" : "aerospace-pilot"
+    },
+    "Illustration" : "uixTxrSpot_UnidentifiedObject",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_SumireDefault",
+    "AssignedCastDescription": "The bay is in working order, we just need to clean it up and get it ready to receive some fighters, Commander.",
+    "RequiredModules" : {
+        "items" : [	
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 8,
+    "PurchaseCost" : 75000,
+    "AdditionalCost" : 100,
+    "Tags" : {
+        "items" : [
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+    ]
+}

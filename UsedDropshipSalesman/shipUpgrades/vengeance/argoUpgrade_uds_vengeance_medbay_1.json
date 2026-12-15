@@ -1,0 +1,42 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_vengeance_medbay_1",
+        "Name" : "Re-open Med Bay",
+        "Details" : "There's a functional med bay on this ship but it's been used as storage for what looks like years. We should clean it out and get it running again.",
+        "Icon" : "uixSvgIcon_shipUpgrade_medbay1"
+    },
+    "Illustration" : "uixTxrSpot_MedBay",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "MED_BAY",
+    "AssignedCastDefId": "castDef_FarahDefault",
+    "AssignedCastDescription": "Just getting it up and running, even without dedicated staff, would be a major win for the crew, Commander.",
+    "RequiredModules" : {
+        "items" : [
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 8,
+    "PurchaseCost" : 95000,
+    "AdditionalCost" : 150,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_medbay_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "MedTechSkill",
+			"value" : 1,
+			"valueConstant" : ""
+		}
+    ]
+}

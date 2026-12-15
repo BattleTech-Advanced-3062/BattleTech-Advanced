@@ -1,0 +1,22 @@
+{
+	"Description" : {
+		"Id" : "AbilityDefCMD_UDS_Strafe_Heavy",
+		"Name" : "STRAFE-H",
+		"Details" : "Calls in a strafing run from a heavy areofighter",
+		"Icon" : "aerospace-pilot"
+	},
+	"ActivationTime" : "NotSet",
+	"Resource" : "NotSet",
+	"ActivationCooldown" : 2,
+	"ActivationETA" : 4,
+	"SpecialRules" : "Strafe",
+	"Targeting" : "CommandTargetTwoPoints",
+	"FloatParam1" : 50.0,
+	"FloatParam2" : 300.0,
+	"IntParam1" : 5,
+	"IntParam2": 600,
+	"NumberOfUses" : 1,
+	"ActorResource" : "vehicledef_EISENSTURM_AERO",
+	"weaponResource" : "pilot_d10_sharpshooter",
+    "StringParam1" : "vfxPrfPrtl_smokeStackPlume_sm_loop"
+}

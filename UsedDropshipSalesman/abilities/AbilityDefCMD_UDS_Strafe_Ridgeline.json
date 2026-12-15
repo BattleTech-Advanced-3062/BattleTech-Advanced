@@ -1,0 +1,22 @@
+{
+	"Description" : {
+		"Id" : "AbilityDefCMD_UDS_Strafe_Ridgeline",
+		"Name" : "STRAFE-RIDGELINE",
+		"Details" : "Calls in a strafing run from Ridgeline in his aerospace fighter.",
+		"Icon" : "aerospace-pilot"
+	},
+	"ActivationTime" : "NotSet",
+	"Resource" : "NotSet",
+	"ActivationCooldown" : 4,
+	"ActivationETA" : 4,
+	"SpecialRules" : "Strafe",
+	"Targeting" : "CommandTargetTwoPoints",
+	"FloatParam1" : 50.0,
+	"FloatParam2" : 300.0,
+	"IntParam1" : 5,
+	"IntParam2": 600,
+	"NumberOfUses" : 2,
+	"ActorResource" : "vehicledef_CHIPPEWA_AERO",
+	"weaponResource" : "pilot_d10_sharpshooter",
+    "StringParam1" : "vfxPrfPrtl_smokeStackPlume_sm_loop"
+}

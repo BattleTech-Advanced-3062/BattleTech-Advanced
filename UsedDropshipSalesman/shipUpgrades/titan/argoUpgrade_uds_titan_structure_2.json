@@ -1,0 +1,40 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_titan_structure_2",
+        "Name" : "Re-engineered Internals",
+        "Details" : "WIth the external frame of the <i>Titan</i> reinforced, it's time to look at the internal bulkheads for improvement. They're in decent condition but we could definitely improve them with some more modern engineering techniques.",
+        "Icon" : "uixSvgIcon_shipUpgrade_structure1"
+    },
+    "Illustration" : "uixTxrSpot_ArgoStructure1",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "STRUCTURE",
+    "AssignedCastDefId": "castDef_FarahDefault",
+    "AssignedCastDescription": "Again, the internal bulkheads are actually alright, all things considered, but that doesn't mean they can't be improved with some effort, Commander.",
+    "RequiredModules" : {
+        "items" : [
+			"argoUpgrade_uds_titan_structure_1"
+		],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 16,
+    "PurchaseCost" : 350000,
+    "AdditionalCost" : 450,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_structure2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+        
+    ],
+	"Actions" : [
+	]
+}

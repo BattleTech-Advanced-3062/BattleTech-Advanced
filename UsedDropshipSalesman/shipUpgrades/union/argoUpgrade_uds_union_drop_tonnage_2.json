@@ -1,0 +1,44 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_union_drop_tonnage_2",
+        "Name" : "Improved Actuation Speed",
+        "Details" : "The <i>Union</i>'s doors and ramps are slow and clunky, which prevents us from rapidly deploying as much tonnage as we theoretically could. If we improve their actuators we should be able to deploy much faster and more efficiently in combat.",
+        "Icon" : "weight"
+    },
+    "Illustration" : "uixTxrSpot_YangWorking",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "Now this is my wheelhouse! Door and ramp actuators aren't so different from 'Mech ones, honestly, it's just the range of motion that changes, basic stuff really.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_union_power_1",
+            "argoUpgrade_uds_union_structure_1",
+            "argoUpgrade_uds_union_drop_tonnage_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+
+    ],
+    "TechCost" : 14,
+    "PurchaseCost" : 450000,
+    "AdditionalCost" : 1000,
+    "Tags" : {
+        "items" : [
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "UDS_ADDTIONAL_DROP_TONNAGE",
+			"value" : 200,
+			"valueConstant" : ""
+		}
+    ]
+}

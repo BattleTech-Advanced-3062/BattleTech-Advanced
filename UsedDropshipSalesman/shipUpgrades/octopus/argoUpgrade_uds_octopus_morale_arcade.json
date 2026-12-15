@@ -1,0 +1,44 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_octopus_morale_arcade",
+        "Name" : "Arcade",
+        "Details" : "A few of the crew have been asking for a place to relax and play some games in their off-time and it sounds like a great idea to be honest.",
+        "Icon" : "uixSvgIcon_shipUpgrade_arcade"
+    },
+    "Illustration" : "uixTxrSpot_Arcade",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_SumireDefault",
+    "AssignedCastDescription": "Ok, Commander, hear me out here, there's this great cabinet game called Tech Battles, you take control of a little sci-fi robot and go around fighting other robots, it's great! Seriously, it is!",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_octopus_structure_1",
+            "argoUpgrade_uds_octopus_power_2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 8,
+    "PurchaseCost" : 100000,
+    "AdditionalCost" : 150,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_arcade"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "Morale",
+			"value" : 4,
+			"valueConstant" : ""
+		}        
+    ]
+}

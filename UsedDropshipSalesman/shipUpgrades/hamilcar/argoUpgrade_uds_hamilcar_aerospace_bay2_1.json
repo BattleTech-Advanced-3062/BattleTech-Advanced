@@ -1,0 +1,35 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_hamilcar_aerospace_bay2_1",
+        "Name" : "Aerospace Bay 2",
+        "Details" : "The <i>Hamilcar</i> was designed for combined arms zero-G combat operations between Aerospace Fighter and BattleMech forces. It has capacity for several aerospace fighter bays, of which this is the secondary bay. Once this is opened up and put into operation, we can fill it with some fighters and get some aerospace fighter support in combat.",
+        "Icon" : "aerospace-pilot"
+    },
+    "Illustration" : "uixTxrSpot_UnidentifiedObject",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_SumireDefault",
+    "AssignedCastDescription": "The secondary bay is in working order, we just need to clean it up and get it ready to receive some fighters, Commander.",
+    "RequiredModules" : {
+        "items" : [	
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 8,
+    "PurchaseCost" : 75000,
+    "AdditionalCost" : 100,
+    "Tags" : {
+        "items" : [
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+    ]
+}

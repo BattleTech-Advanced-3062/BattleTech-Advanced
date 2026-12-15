@@ -1,0 +1,42 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_fortress_combat_drop_tonnage_1",
+        "Name" : "Rapid Deployment Protocols",
+        "Details" : "The <i>Fortress</i> is a potent combat ship but doesn't come with particularly fast deployment protocols, instead it takes quite awhile to get our forces moving with the ship's default door and ramp speeds. With some work, we should be able to develop some faster protocols that'll let us more more tonnage faster at the start of a deployment.",
+        "Icon" : "weight"
+    },
+    "Illustration" : "uixTxrSpot_YangWorking",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "It's boring, chief, but this is the sorta thing that wins wars.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_fortress_power_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+
+    ],
+    "TechCost" : 10,
+    "PurchaseCost" : 150000,
+    "AdditionalCost" : 200,
+    "Tags" : {
+        "items" : [
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "UDS_ADDTIONAL_DROP_TONNAGE",
+			"value" : 200,
+			"valueConstant" : ""
+		}
+    ]
+}

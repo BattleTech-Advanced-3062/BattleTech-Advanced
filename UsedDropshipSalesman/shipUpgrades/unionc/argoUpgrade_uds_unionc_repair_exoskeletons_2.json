@@ -1,0 +1,42 @@
+{
+    "Description": {
+        "Cost": 0,
+        "Rarity": 0,
+        "Purchasable": true,
+        "UIName": "",
+        "Id": "argoUpgrade_uds_unionc_repair_exoskeletons_2",
+        "Name": "Industrial Power Armor",
+        "Details": "So, upon further investigating, it turns out that those hook-ups in the Mech Hangar? They can actually support full powered armor frames, basically one step away from combat battle armor! They don't make a mech bay tool better than these, they'd be a huge help in the Hangar!",
+        "Icon": "uixSvgIcon_shipUpgrade_refitharness"
+    },
+    "Illustration": "uixTxrSpot_YangWorking",
+    "Location": "MECH_BAY",
+    "shipUpgradeCategoryID": "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "An upgrade from an industrial exoskeleton, the personal AC and in-built stereo alone motivates our techs to work all that harder!",
+    "RequiredModules": {
+        "items": [
+            "argoUpgrade_uds_unionc_power_3",
+            "argoUpgrade_uds_unionc_repair_exoskeletons_1"
+        ],
+        "tagSetSourceFile": ""
+    },
+    "Requirements": [],
+    "TechCost": 20,
+    "PurchaseCost": 1250000,
+    "AdditionalCost": 2000,
+    "Tags": {
+        "items": [
+            "uds_unionc_repair_exoskeletons_2"
+        ],
+        "tagSetSourceFile": ""
+    },
+    "Stats": [
+        {
+            "typeString": "System.Int32",
+            "name": "MechTechSkill",
+            "value": 2,
+            "valueConstant": ""
+        }
+    ]
+}

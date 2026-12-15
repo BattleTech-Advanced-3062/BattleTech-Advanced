@@ -1,0 +1,42 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_dosojin_combat_drop_tonnage_1",
+        "Name" : "Working Ramps and Doors",
+        "Details" : "The <i>Dosojin</i> was not designed as a combat DropShip. To get it working at all the previous owner cut some holes in the hull and installed flimsy ramps and weak doors, albeit ones with a vacuum seal, and called it a day. We can definitely do better.",
+        "Icon" : "weight"
+    },
+    "Illustration" : "uixTxrSpot_YangWorking",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "Commander, you got no idea how crap these ramps really are. I'm amazed our mechs haven't punched right through them on accident already. We gotta replace this stuff.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_dosojin_structure_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+
+    ],
+    "TechCost" : 5,
+    "PurchaseCost" : 50000,
+    "AdditionalCost" : 200,
+    "Tags" : {
+        "items" : [
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "UDS_ADDTIONAL_DROP_TONNAGE",
+			"value" : 150,
+			"valueConstant" : ""
+		}
+    ]
+}

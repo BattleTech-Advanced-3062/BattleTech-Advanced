@@ -1,0 +1,40 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_union_structure_2",
+        "Name" : "Augmented Hull",
+        "Details" : "Thanks to some modern improvements in DropShip hull construction techniques, the <i>Union</i> could benefit greatly from an augmented hull. That would give the ship a noticeably smoother ride and an easier time getting in and out of atmosphere.",
+        "Icon" : "uixSvgIcon_shipUpgrade_structure1"
+    },
+    "Illustration" : "uixTxrSpot_ArgoStructure1",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "STRUCTURE",
+    "AssignedCastDefId": "castDef_FarahDefault",
+    "AssignedCastDescription": "It's really amazing what they've managed to do in recent decades with DropShip construction. While we can't afford a full hull replacement, we can at least strengthen and augment what we've got.",
+    "RequiredModules" : {
+        "items" : [
+			"argoUpgrade_uds_union_structure_1"
+		],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 16,
+    "PurchaseCost" : 1200000,
+    "AdditionalCost" : 900,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_structure2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+        
+    ],
+	"Actions" : [
+	]
+}

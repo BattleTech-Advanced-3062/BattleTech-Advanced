@@ -1,0 +1,55 @@
+{
+    "FallbackDropship" : "unionBase",
+    "CareerStartDropshipByPlanetName" : {
+        "Ichlangis" : "leopardBase",
+        "Stafford" : "leopardBase",
+        "Lockton" : "leopardBase",
+        "Paran" : "leopardBase",
+        "Altair" : "leopardBase",
+        "Keid" : "leopardBase",
+        "Illiushin" : "leopardBase",
+        "Sevon" : "leopardBase",
+        "Ubangi" : "leopardBase",
+        "Arn" : "leopardTank",
+        "Trondheimal" : "leopardCV",
+        "Diosd" : "broadswordBase",
+        "Syrstart" : "dosojinBase",
+        "Mantharaka" : "dosojinBase",
+        "Astrokaszy" : "dosojinBase",
+        "Tomalov" : "octopusBase",
+        "Winfield" : "octopusBase",
+        "Spencer" : "octopusBase",
+        "Wazan" : "octopusBase",
+        "Zavijava" : "unionBase",
+        "Kaitangata" : "unionBase",
+        "Biuque" : "unionBase",
+        "Loongana" : "unionBase",
+        "Altorra" : "unionBase",
+        "Bicester" : "unionBase",
+        "Denbar" : "unionBase",
+        "Fadiffolu" : "unionBase",
+        "Castor" : "unionBase",
+        "Salford" : "unionBase",
+        "Oliver" : "unionBase",
+        "Kleinwelt" : "unionBase",
+        "Guldra" : "fortressBase"
+    },
+    "PersistentUpgrades" : [
+        "argoUpgrade_uds_persistent_mechtech_crew_1",
+        "argoUpgrade_uds_persistent_mechtech_crew_2",
+        "argoUpgrade_uds_persistent_mechtech_crew_3",
+        "argoUpgrade_uds_persistent_mechtech_crew_4",
+        "argoUpgrade_uds_persistent_medtech_crew_1",
+        "argoUpgrade_uds_persistent_medtech_crew_2",
+        "argoUpgrade_uds_persistent_medtech_crew_3"
+    ],
+    "StrafeAllowedWeaponCategoryIDs" : [ 1, 2, 3, 669, 670 ],
+    "Colors" : {
+        "Upgrades": {
+            "Purchased"             : [ [ 0.253, 1.0, 0.0, 0.5 ],   [ 0.253, 1.0, 0.0, 1.0 ] ],
+            "Available"             : [ [ 1.0, 1.0, 1.0, 0.5 ],     [ 1.0, 1.0, 1.0, 1.0 ] ],
+            "Unavailable"           : [ [ 1.0, 0.235, 0.0, 0.196 ], [ 1.0, 0.235, 0.0, 0.5 ] ],
+            "Innate"                : [ [ 0.0, 0.65, 1.0, 0.5 ],    [ 1.0, 1.0, 1.0, 1.0 ] ]
+        }
+    }
+}

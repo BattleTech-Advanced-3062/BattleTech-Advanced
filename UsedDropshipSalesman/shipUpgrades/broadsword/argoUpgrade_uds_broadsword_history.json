@@ -1,0 +1,30 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_broadsword_history",
+        "Name" : "Broadsword History",
+        "Details" : "This \"upgrade\" simply details the fictional history of this specific <i>Broadsword</i>. It has no mechanical effect and is purely for player enjoyment.\r\n\r\n<b><color=#F79232>Original Ship Name:</color></b> <i>Viper's Fang</i>\r\n\r\n<b><color=#F79232>Original Ship Introduction Date:</color></b> 3001\r\n\r\n<b><color=#F79232>First Conflict:</color></b> Training Mission for Clan Steel Viper.\r\n\r\n<b><color=#F79232>Most Recent Prior Owner:</color></b> 250th Assault Cluster, Clan Steel Viper.\r\n\r\n<b><color=#F79232>Biographical Information:</color></b> The <i>Viper's Fang</i> was originally constructed by Clan Diamond Shark in 3001 and was traded to Clan Steel Viper for territorial concessions It was assigned to the 250th Assault Cluster where it served with the Beta Striker Star for several decades. During the Battle of Tukayyid, the <i>Viper's Fang</i> served ably and helped the Beta Striker Star accomplish their mission. After the battle, the star was assigned a special mission to assassinate descendants of SLDF General Frederick Hallis. While the Beta Striker Star did succeed in doing so, the <i>Viper's Fang</i> was reclaimed from them upon their return to Steel Viper space. The vessel was eventually traded to another Clan, where it came into possession of the Commander for their mercenary unit.",
+        "Icon" : "uixSvgIcon_shipUpgrade_library"
+    },
+    "Illustration" : "uixTxrSpot_ComputerScreen",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_bloodydoves",
+    "AssignedCastDescription": "I hope you enjoy this brief look at your <i>Leopard</i>'s fictional history!",
+    "RequiredModules" : {
+        "items" : [],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [],
+    "TechCost" : 0,
+    "PurchaseCost" : 0,
+    "AdditionalCost" : 0,
+    "Tags" : {
+        "items" : [],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : []
+}

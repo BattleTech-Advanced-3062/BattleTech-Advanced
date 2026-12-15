@@ -1,0 +1,44 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_octopus_mech_hangars_2",
+        "Name" : "Building Mech Cubicle 6",
+        "Details" : "With a bit more creativity and a lot more elbow grease, there should be enough room in the <i>Octopus</i> for one more 'Mech-scale cubicle.",
+        "Icon" : "uixSvgIcon_shipUpgrade_mechbay2"
+    },
+    "Illustration" : "uixTxrSpot_MechBay",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "I know it ain't much but it's about as good a set up as we're gonna get in this ol' bucket, charming as she might be.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_octopus_mech_hangars_1",
+            "argoUpgrade_uds_octopus_structure_2",
+            "argoUpgrade_uds_octopus_power_2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+
+    ],
+    "TechCost" : 16,
+    "PurchaseCost" : 220000,
+    "AdditionalCost" : 300,
+    "Tags" : {
+        "items" : [
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "UDS_ADDITIONAL_HANGARS_BASE_HANGER",
+			"value" : 1,
+			"valueConstant" : ""
+		}
+    ]
+}

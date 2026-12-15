@@ -1,0 +1,30 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_leopardtank_history",
+        "Name" : "Leopard History",
+        "Details" : "This \"upgrade\" simply details the fictional history of this specific <i>Leopard</i>. It has no mechanical effect and is purely for player enjoyment.\r\n\r\n<b><color=#F79232>Original Ship Name:</color></b> Rum-Runner\r\n\r\n<b><color=#F79232>Original Ship Introduction Date:</color></b> 2764\r\n\r\n<b><color=#F79232>First Conflict:</color></b> The Amaris Civil War under SLDF General Aaron DeChavilier's command.\r\n\r\n<b><color=#F79232>Most Recent Prior Owner:</color></b> The Black Roses mercenary command.\r\n\r\n<b><color=#F79232>Biographical Information:</color></b> The Rum-Runner was constructed by the Star League Defense Force with the intent to join in the pacification of the Taurian Concordat in the 2760s. However, with the outbreak of Amaris Civil War, the Rum-Runner joined the Nineteenth Army and went to war where it served without issue or notable distinction. As the Civil War concluded, the Rum-Runner was attached to the 309th Heavy Assault Regiment. When the 309th decided to accompany General Kerensky on the Exodus, the Rum-Runner was decommissioned into a salvage yard and left to rot.\r\n\r\nAfter multiple decades of sitting in the yard, it was eventually recovered by a short-lived mercenary unit that was later destroyed while hunting pirates. The Rum-Runner then passed through dozens of hands over the centuries, eventually leaving the service of the Black Roses mercenary command before coming into the Commander's possession.",
+        "Icon" : "uixSvgIcon_shipUpgrade_library"
+    },
+    "Illustration" : "uixTxrSpot_ComputerScreen",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_bloodydoves",
+    "AssignedCastDescription": "I hope you enjoy this brief look at your <i>Leopard</i>'s fictional history!",
+    "RequiredModules" : {
+        "items" : [],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [],
+    "TechCost" : 0,
+    "PurchaseCost" : 0,
+    "AdditionalCost" : 0,
+    "Tags" : {
+        "items" : [],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : []
+}

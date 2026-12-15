@@ -1,0 +1,43 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_titan_mech_hangars_1",
+        "Name" : "Mech Hangar Expansion",
+        "Details" : "The <i>Titan</i> has space for 10 BattleMechs but it was previously owned by the Clans, who intended it to hold up to a full trinary, which is 15 'Mechs. After it left their possession it seems that five of the cubicles were decommisioned. Well, it's time to bring them back online.",
+        "Icon" : "uixSvgIcon_shipUpgrade_mechbay1"
+    },
+    "Illustration" : "uixTxrSpot_MechBay",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "This isn't much of a 'Mech carrier but we can get more going on than we currently have, that's for sure.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_titan_structure_2",
+		    "argoUpgrade_uds_titan_power_2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 20,
+    "PurchaseCost" : 425000,
+    "AdditionalCost" : 750,
+    "Tags" : {
+        "items" : [
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "UDS_ADDITIONAL_HANGARS_BASE_HANGER",
+			"value" : 5,
+			"valueConstant" : ""
+		}
+    ]
+}

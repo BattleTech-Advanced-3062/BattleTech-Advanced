@@ -1,0 +1,44 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_fortress_repair_automation",
+        "Name" : "Mech Hangar Automation",
+        "Details" : "The <i>Fortress</i> is a purpose built battalion carrier design, meaning heavy and frequent refits were expeceted as part of its combat operations. To assist with those refits, a repair automation system was installed. Currently, the system's offline but if we could bring it back online we could rapidly accelerate our refit and repair times.",
+        "Icon" : "uixSvgIcon_shipUpgrade_automation"
+    },
+    "Illustration" : "uixTxrSpot_YangWorking",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_fortress_structure_2",
+            "argoUpgrade_uds_fortress_power_2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+
+    ],
+    "TechCost" : 20,
+    "PurchaseCost" : 300000,
+    "AdditionalCost" : 2000,
+    "Tags" : {
+        "items" : [
+            "uds_fortress_repair_elevator"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+        {
+            "typeString": "System.Int32",
+            "name": "MechTechSkill",
+            "value": 4,
+            "valueConstant": ""
+        }        
+    ]
+}

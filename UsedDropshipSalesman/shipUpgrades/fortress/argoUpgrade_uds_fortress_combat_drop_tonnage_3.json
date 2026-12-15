@@ -1,0 +1,43 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_fortress_combat_drop_tonnage_3",
+        "Name" : "Combat Thruster Improvement",
+        "Details" : "With the power systems fully online, we can finally perform a proper combat drop. We just need to tune up the landing thrusters to be able to hold the ship steady enough to perform the drop.",
+        "Icon" : "weight"
+    },
+    "Illustration" : "uixTxrSpot_YangWorking",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "This is as much as we can get out of the ol' gal, Commander. She's a heck of a ship though, so we shouldn't have any issues with our drop tonnage from here.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_fortress_power_3",
+            "argoUpgrade_uds_fortress_combat_drop_tonnage_2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+
+    ],
+    "TechCost" : 18,
+    "PurchaseCost" : 750000,
+    "AdditionalCost" : 1000,
+    "Tags" : {
+        "items" : [
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "UDS_ADDTIONAL_DROP_TONNAGE",
+			"value" : 350,
+			"valueConstant" : ""
+		}
+    ]
+}

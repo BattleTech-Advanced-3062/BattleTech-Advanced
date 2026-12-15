@@ -1,0 +1,17 @@
+{
+	"Description": {
+		"Id": "SimGameStatDesc_UDS_CURRENT_DROPSHIP",
+		"Name": "Current DropShip",
+		"Details": "The ID of the DropShip you currently have",
+		"Icon": null
+	},
+	"setResult": "[[DM.SimGameStatDescDefs[SimGameStatDesc_UDS_CURRENT_DROPSHIP], Current DropShip]] is set to {RES_VALUE.ToString}",
+	"positiveResult": "",
+	"negativeResult": "",
+	"temporalSetResult": "",
+	"temporalPositiveResult": "",
+	"temporalNegativeResult": "",
+	"infinitiveSetResult": "",
+	"infinitivePositiveResult": "",
+	"infinitiveNegativeResult": ""
+}

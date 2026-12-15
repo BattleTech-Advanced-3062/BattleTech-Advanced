@@ -1,0 +1,43 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_fortress_combat_drop_tonnage_2",
+        "Name" : "Updated Drop Computers",
+        "Details" : "After we upgraded our drop procedures, it became clear that the <i>Fortress</i>'s drop computers were another weak link in the process. We need to fully update the computers so that we can get our forces moving smoother and faster on deployment.",
+        "Icon" : "weight"
+    },
+    "Illustration" : "uixTxrSpot_YangWorking",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "Again it's not an exciting change, Commander, but it's a critical one to let us get more metal moving faster than before. It'll be worth it, you'll see.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_fortress_power_2",
+            "argoUpgrade_uds_fortress_combat_drop_tonnage_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+
+    ],
+    "TechCost" : 14,
+    "PurchaseCost" : 350000,
+    "AdditionalCost" : 400,
+    "Tags" : {
+        "items" : [
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "UDS_ADDTIONAL_DROP_TONNAGE",
+			"value" : 250,
+			"valueConstant" : ""
+		}
+    ]
+}

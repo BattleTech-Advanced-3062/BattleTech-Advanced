@@ -1,0 +1,30 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_leopardcv_history",
+        "Name" : "Leopard CV History",
+        "Details" : "This \"upgrade\" simply details the fictional history of this specific <i>Leopard CV</i>. It has no mechanical effect and is purely for player enjoyment.\r\n\r\n<b><color=#F79232>Original Ship Name:</color></b> <i>Jeanne D'Arc</i>\r\n\r\n<b><color=#F79232>Original Ship Introduction Date:</color></b> Unknown, but believed to date to the First Star League.\r\n\r\n<b><color=#F79232>First Conflict:</color></b> Unknown, but believed to be the Liberation of the ComStar Protectorate shortly after the fall of the Star League.\r\n\r\n<b><color=#F79232>Most Recent Prior Owner:</color></b> 201st Division, Terran Defense Force, Com Guards, under the direct command of Precentor Bruce Tjulander.\r\n\r\n<b><color=#F79232>Biographical Information:</color></b> The <i>Jeanne D'Arc</i> is a <i>Leopard CV</i>-class DropShip and is believed to date to the First Star League. It served most of its service career with the Com Guards in the ComStar Protectorate and later the Terran Hegemony, where it served with honor if not distinction. The vessel saw its last combat for the Com Guards at the Battle of Tukayyid, where the Terran Defense Force was mobilized to support Hegemony and Com Guard forces in their operations against the Clans. The <i>Jeanne D'Arc</i> specifically saw limited deployment against Clan Diamond Shark where it helped decimate the Diamond Shark's minimal forces. After the Battle of Tukayyid and the Word of Blake Schism, the Terran Defense Force was decommissioned, most of it rolled into the Terran Hegemony Navy forces protecting Terra. However, the <i>Jeanne D'Arc</i> was fully decommissioned and sold to a scrapyard where it sat for a time before being purchased by the Commander for use in their mercenary unit.",
+        "Icon" : "uixSvgIcon_shipUpgrade_library"
+    },
+    "Illustration" : "uixTxrSpot_ComputerScreen",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_bloodydoves",
+    "AssignedCastDescription": "I hope you enjoy this brief look at your <i>Leopard CV</i>'s fictional history!",
+    "RequiredModules" : {
+        "items" : [],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [],
+    "TechCost" : 0,
+    "PurchaseCost" : 0,
+    "AdditionalCost" : 0,
+    "Tags" : {
+        "items" : [],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : []
+}

@@ -1,0 +1,41 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_leopard_crew_berths_2",
+        "Name" : "Crew Quarters Maximization",
+        "Details" : "With a little elbow grease and 'creative' thinking, the life support systems might be able to be rerouted in the crew quarters such that we could squeeze in just a few more double bunks for new crew.",
+        "Icon" : "uixSvgIcon_shipUpgrade_podBeta"
+    },
+    "Illustration" : "uixTxrSpot_Barracks",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_DariusDefault",
+    "AssignedCastDescription": "This is as many people as we can cram into the crew quarters, Commander, doesn't get any bigger than this until we upgrade out of this ship.",
+    "RequiredModules" : {
+        "items" : [
+                "argoUpgrade_uds_leopard_crew_berths_1",
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [],
+    "TechCost" : 6,
+    "PurchaseCost" : 50000,
+    "AdditionalCost" : 250,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_crewquarters2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "UDS_ADDITIONAL_BERTHS",
+			"value" : 4,
+			"valueConstant" : ""
+		}
+    ]
+}

@@ -1,0 +1,256 @@
+{
+  "Description": {
+    "Id": "argo",
+    "Name": "Argo",
+    "LongDescription": "The Argo is a Star League-era colony vessel designed for extended journies into the depths of space where its crew could establish new colonies thanks to the Argo's extensive array of on-board support facilities. The Argo is enormous and is capable of carrying its own secondary support vessel, normally a Leopard, should the need arise for it. Argos are highly rare ships, with only a handful of known examples being produced and even fewer surviving until the modern day."
+  },
+  "Visuals": {
+    "assetBundleId": "HBS_ARGO"
+  },
+  "Costs": {
+    "purchase": 999999999,
+    "upkeep": 245000,
+    "drop": 0
+  },
+  "Berths" : {
+    "BasePilots" : 12,
+    "MaxPilots" : 36
+  },
+  "Requirements": {
+    "eventTag": "uds_require_dropship_argo",
+    "factionReputation": 100,
+    "mustBeAllied": false,
+    "planetTags": [ "planet_industry_electronics", "planet_pop_large" ]
+  },
+  "HangarBays": [
+    { "bayId" : "BASE_HANGER", "baseBays": 18, "maxBays": 54 },
+    { "bayId" : "vehicle_bays", "baseBays": 18, "maxBays" : 18 },
+    { "bayId" : "battle_armor_bays", "baseBays": 0, "maxBays" : 0 }
+  ],
+  "DropBays": {
+    "labels": [ "Force Alpha", "Force Beta", "Lance Gamma" ],
+    "baseTonnage": 1000,
+    "maxTonnage": 1600,
+    "slots": [
+      [ "default_mech_tank_slot", "default_mech_tank_slot", "default_mech_tank_slot", "default_mech_tank_slot", "default_mech_tank_slot", "default_mech_tank_slot" ],
+      [ "default_mech_tank_slot", "default_mech_tank_slot", "default_mech_tank_slot", "default_mech_tank_slot", "default_mech_tank_slot", "default_mech_tank_slot" ],
+      [ "default_tank_slot", "default_tank_slot", "default_tank_slot", "default_tank_slot" ]
+    ]
+  },
+  "Upgrades": [
+    {
+      "categoryId": "information",
+      "headerText": "Ship Information",
+      "icon": "scroll-unfurled",
+      "systems": [
+        {
+          "systemId": "ship_info",
+          "headerText": "Ship History",
+          "innateUpgrades": [
+            "argoUpgrade_uds_argo_history"
+          ],
+          "optionalUpgrades": []
+        }
+      ]
+    },
+    {
+      "categoryId": "core_systems",
+      "headerText": "Core Systems",
+      "icon": "lv_brass-eye",
+      "systems": [
+        {
+          "systemId": "core_structure",
+          "headerText": "Infrastructure",
+          "innateUpgrades": [
+            "argoUpgrade_structure0"
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_structure1",
+            "argoUpgrade_structure2"
+          ]
+        },
+        {
+          "systemId": "main_engine",
+          "headerText": "Main Engines",
+          "innateUpgrades": [
+            "argoUpgrade_drive0"
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_drive1",
+            "argoUpgrade_drive2"
+          ]
+        },
+        {
+          "systemId": "maneuver_jets",
+          "headerText": "Maneuvering",
+          "innateUpgrades": [
+            "argoUpgrade_power1"
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_power2",
+            "argoUpgrade_power3"
+          ]
+        }
+      ]
+    },
+    {
+      "categoryId": "combat",
+      "headerText": "Combat Systems",
+      "icon": "uixSvgIcon_shipUpgrade_typeCombat",
+      "systems": [
+        {
+          "systemId": "drop_tonnage",
+          "headerText": "Drop Tonnage",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_argo_combat_drop_tonnage_1",
+            "argoUpgrade_uds_argo_combat_drop_tonnage_2",
+            "argoUpgrade_uds_argo_combat_drop_tonnage_3"
+          ]
+        },
+        {
+          "systemId": "aerospace_bay",
+          "headerText": "Aerospace Bay",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_argo_aerospace_bay1_1",
+            "argoUpgrade_uds_argo_aerospace_bay1_2",
+            "argoUpgrade_uds_argo_aerospace_bay1_3"
+          ]
+        },
+        {
+          "systemId": "satellite",
+          "headerText": "Recon",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_argo_satellite_1",
+            "argoUpgrade_uds_argo_satellite_2"
+          ]
+        }
+      ]
+    },
+    {
+      "categoryId": "maintenance",
+      "headerText": "Maintenance Systems",
+      "icon": "uixSvgIcon_shipUpgrade_typeSystemSupport",
+      "systems": [
+        {
+          "systemId": "mech_bays",
+          "headerText": "Mech Bays",
+          "innateUpgrades": [
+            "argoUpgrade_mechHangar1"
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_mechHangar2",
+            "argoUpgrade_mechHangar3"
+          ]
+        },
+        {
+          "systemId": "repair_support",
+          "headerText": "Repair Support",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_mechBay_automation1",
+            "argoUpgrade_mechBay_automation2",
+            "argoUpgrade_mechBay_machineShop",
+            "argoUpgrade_mechBay_refitHarness",
+            "argoUpgrade_mechBay_scaffolding"
+          ]
+        },
+        {
+          "systemId": "mechtech_crews",
+          "headerText": "Tech Crews",
+          "innateUpgrades": [
+            "argoUpgrade_uds_persistent_mechtech_crew_1"
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_persistent_mechtech_crew_2",
+            "argoUpgrade_uds_persistent_mechtech_crew_3",
+            "argoUpgrade_uds_persistent_mechtech_crew_4"
+          ]
+        }
+      ]
+    },
+    {
+      "categoryId": "personnel",
+      "headerText": "Personnel Upgrades",
+      "icon": "uixSvgIcon_shipUpgrade_typePersonnel",
+      "systems": [
+        {
+          "systemId": "pods",
+          "headerText": "Pods",
+          "innateUpgrades": [
+            "argoUpgrade_pod1"
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_pod2",
+            "argoUpgrade_pod3"
+          ]
+        },
+        {
+          "systemId": "med_bays",
+          "headerText": "Med Bays",
+          "innateUpgrades": [
+            "argoUpgrade_medBay1"
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_medBay2",
+            "argoUpgrade_medBay3",
+            "argoUpgrade_medBay_hospital"
+          ]
+        },
+        {
+          "systemId": "medtech_crews",
+          "headerText": "Med Crews",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_persistent_medtech_crew_1",
+            "argoUpgrade_uds_persistent_medtech_crew_2",
+            "argoUpgrade_uds_persistent_medtech_crew_3"
+          ]
+        },
+        {
+          "systemId": "training",
+          "headerText": "Training",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_trainingModule1",
+            "argoUpgrade_trainingModule2",
+            "argoUpgrade_trainingModule3"
+          ]
+        }
+      ]
+    },
+    {
+      "categoryId": "recreation",
+      "headerText": "Recreation Upgrades",
+      "icon": "uixSvgIcon_shipUpgrade_typePersonnel",
+      "systems": [
+        {
+          "systemId": "recreation",
+          "headerText": "Recreation",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_rec_arcade",
+            "argoUpgrade_rec_gym",
+            "argoUpgrade_rec_hydroponics",
+            "argoUpgrade_rec_library1",
+            "argoUpgrade_rec_library2",
+            "argoUpgrade_rec_lounge1",
+            "argoUpgrade_rec_lounge2",
+            "argoUpgrade_rec_pool"
+          ]
+        }
+      ]
+    },
+  ]
+
+
+}

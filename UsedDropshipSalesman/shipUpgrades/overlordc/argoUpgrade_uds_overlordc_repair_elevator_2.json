@@ -1,0 +1,45 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_overlordc_repair_elevator_2",
+        "Name" : "Restore Crew Elevators",
+        "Details" : "The crew are tired of having to use the internal stairs in the hangar. Can we get the crew elevators back into action? It'd be a real upgrade for our refit times.",
+        "Icon" : "uixSvgIcon_shipUpgrade_automation"
+    },
+    "Illustration" : "uixTxrSpot_YangWorking",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "Yeah yeah, I know, \"stairs are a good workout\" and all that jazz but it'd genuinely speed up our repair times if every time my techs had to change 'Mechs they could just take the elevator instead of 8 flights of stairs.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_overlordc_structure_3",
+		    "argoUpgrade_uds_overlordc_power_2",
+            "argoUpgrade_uds_overlordc_repair_elevator_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+
+    ],
+    "TechCost" : 22,
+    "PurchaseCost" : 620000,
+    "AdditionalCost" : 800,
+    "Tags" : {
+        "items" : [
+            "uds_overlordc_repair_elevator_2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+        {
+            "typeString": "System.Int32",
+            "name": "MechTechSkill",
+            "value": 3,
+            "valueConstant": ""
+        }        
+    ]
+}

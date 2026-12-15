@@ -1,0 +1,40 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_overlord_power_1",
+        "Name" : "Improved Couplings",
+        "Details" : "The <i>Overlord</i>'s power core is more than functional, it's surprisingly solid for a ship with its colorful history. That said, the connections <i>to</i> the core are not particularly high quality. We could fix those up easily though and improve the ship's power flow considerably.",
+        "Icon" : "uixSvgIcon_shipUpgrade_power0"
+    },
+    "Illustration" : "uixTxrSpot_EngineeringInnards",
+    "Location" : "ENGINEERING",
+    "shipUpgradeCategoryID" : "POWER_SYSTEM",
+    "AssignedCastDefId": "castDef_FarahDefault",
+    "AssignedCastDescription": "The core's in great shape actually, Commander. Shouldn't have too much trouble with it at all.",
+    "RequiredModules" : {
+        "items" : [
+		],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 9,
+    "PurchaseCost" : 120000,
+    "AdditionalCost" : 240,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_power1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+        
+    ],
+	"Actions" : [
+
+	]
+}

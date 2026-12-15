@@ -1,0 +1,44 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_hamilcar_repair_cranes",
+        "Name" : "Multi-Crane System",
+        "Details" : "There's a set of hook-ups in the <i>Hamilcar</i>'s mech hangar that adds a set of powered cranes to each cubicle. Those would be a big help if we could get them set up.",
+        "Icon" : "uixSvgIcon_shipUpgrade_repairscaffold"
+    },
+    "Illustration" : "uixTxrSpot_YangWorking",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "This crane system is a work of art, boss, there's multiple cranes for each cubicle and we can even move parts from one crane to another as needed! Fantastic stuff!",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_hamilcar_power_1",
+            "argoUpgrade_uds_hamilcar_structure_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+
+    ],
+    "TechCost" : 14,
+    "PurchaseCost" : 330000,
+    "AdditionalCost" : 400,
+    "Tags" : {
+        "items" : [
+            "uds_hamilcar_repair_cranes"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+ 		{
+			"typeString" : "System.Int32",
+			"name" : "MechTechSkill",
+			"value" : 2,
+			"valueConstant" : ""
+		}
+    ]
+}

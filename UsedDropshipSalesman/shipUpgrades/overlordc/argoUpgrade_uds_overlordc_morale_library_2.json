@@ -1,0 +1,45 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_overlordc_morale_library_2",
+        "Name" : "Upgraded Library",
+        "Details" : "Having the library up and running is well and good but e-readers are only so nice to use. We could use some actual proper books and maybe an actual librarian to manage the collection.",
+        "Icon" : "uixSvgIcon_shipUpgrade_libraryUpgrade"
+    },
+    "Illustration" : "uixTxrSpot_Library",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_SumireDefault",
+    "AssignedCastDescription": "I know that hiring a librarian seems a little wasteful but trust me Commander, having a maintained and curated library will really set us apart from other companies in the Hiring Hall.",
+    "RequiredModules" : {
+        "items" : [	
+            "argoUpgrade_uds_overlordc_structure_2",
+		    "argoUpgrade_uds_overlordc_power_2",
+            "argoUpgrade_uds_overlordc_morale_library_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 15,
+    "PurchaseCost" : 400000,
+    "AdditionalCost" : 400,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_library2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "Morale",
+			"value" : 3,
+			"valueConstant" : ""
+		}        
+    ]
+}

@@ -1,0 +1,32 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_argo_history",
+        "Name" : "Argo History",
+        "Details" : "This \"upgrade\" simply details the fictional history of this specific DropShip. It has no mechanical effect and is purely for player enjoyment.\r\n\r\n<b><color=#F79232>Original Ship Name:</color></b> <i>Argo</i>\r\n\r\n<b><color=#F79232>Original Ship Introduction Date:</color></b> 2762\r\n\r\n<b><color=#F79232>First Conflict:</color></b> None.\r\n\r\n<b><color=#F79232>Most Recent Prior Owner:</color></b> The Aurigan Reach.\r\n\r\n<b><color=#F79232>Biographical Information:</color></b> The <i>Argo</i> was developed by Boeing International in 2762 as a compromise between a DropShip and JumpShip, prioritizing long-term missions over everything else. The ship was sent on a shakedown cruise to the Rimward Periphery but dropped out of contact and was presumed destroyed in the New Vandenburg Uprising. However, the ship in truth simply crashed on a minor moon in the Coromodir system where it lay undiscovered for centuries. Eventually, the government of the Aurigan Reach discovered the ship in the late 3050s and began recovery operations with the assistance of the Magistracy of Canopus. When the Aurigan Civil War broke out, the <i>Argo</i> was in a Canopian drydock for refitting and repairs. Once the Civil War ended in Lady Arano's favor, she decided to gift the <i>Argo</i> to the mercenary commander who won the war for her.",
+        "Icon" : "uixSvgIcon_shipUpgrade_library"
+    },
+    "Illustration" : "uixTxrSpot_ComputerScreen",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_bloodydoves",
+    "AssignedCastDescription": "I hope you enjoy this brief look at your <i>Fortress</i>'s fictional history!",
+    "RequiredModules" : {
+        "items" : [],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [],
+    "TechCost" : 0,
+    "PurchaseCost" : 0,
+    "AdditionalCost" : 0,
+    "Tags" : {
+        "items" : [
+            "uds_secondary_ship"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : []
+}

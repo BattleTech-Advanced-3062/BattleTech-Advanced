@@ -1,0 +1,35 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_overlord_aerospace_bay1_1",
+        "Name" : "Aerospace Bay",
+        "Details" : "The <i>Overlord</i> has capacity for a single aerospace fighter bay. Once this is opened up and put into operation, we can fill it with some fighters and get some aerospace fighter support in combat.",
+        "Icon" : "aerospace-pilot"
+    },
+    "Illustration" : "uixTxrSpot_UnidentifiedObject",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_SumireDefault",
+    "AssignedCastDescription": "The bay is in working order, we just need to clean it up and get it ready to receive some fighters, Commander",
+    "RequiredModules" : {
+        "items" : [	
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 10,
+    "PurchaseCost" : 75000,
+    "AdditionalCost" : 150,
+    "Tags" : {
+        "items" : [
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+    ]
+}

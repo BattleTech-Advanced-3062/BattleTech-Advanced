@@ -1,0 +1,43 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_hamilcar_morale_library",
+        "Name" : "Library",
+        "Details" : "We work in a high stress, high intensity career. Having a quiet place to let some of that stress and intensity fade away would be a big help for the crew's mental states and a library would be the perfect option.",
+        "Icon" : "uixSvgIcon_shipUpgrade_library"
+    },
+    "Illustration" : "uixTxrSpot_Library",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_SumireDefault",
+    "AssignedCastDescription": "It's not much and not everyone likes to read but enough of us do that it'd be a big win for ship morale.",
+    "RequiredModules" : {
+        "items" : [	
+            "argoUpgrade_uds_hamilcar_power_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 11,
+    "PurchaseCost" : 200000,
+    "AdditionalCost" : 250,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_library1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "Morale",
+			"value" : 2,
+			"valueConstant" : ""
+		}        
+    ]
+}

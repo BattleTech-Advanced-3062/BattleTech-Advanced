@@ -1,0 +1,266 @@
+{
+  "Description": {
+    "Id": "vengeanceBase",
+    "Name": "Vengeance",
+    "LongDescription": "The Vengeance is the largest dedicated fighter carrier in common use in the Inner Sphere, capable of transporting up to four full wings of fighters each in individual fighter bays. Because the vessel is so valuable, Vengeances are often escorted by several well-armed assault DropShips to their objectives. However, on rare occasion, a mercenary command with a particular bent towards aerospace combat acquires a Vengeance and makes use of the ship's cavernous fighter bays."
+  },
+  "Visuals": {
+    "assetBundleId": "chrprfvhcl_uds_vengeance",
+    "prefabPath": "assets/character/vehicle/prefabs/vengeance/chrprfvhcl_uds_vengeance.prefab",
+    "attachEngineGlow": "ap_engine_lights_1",
+    "attachDecal": "ap_decal",
+    "attachesEngines": [ "ap_engine_jets_1", "ap_engine_jets_2", "ap_engine_jets_3", "ap_engine_jets_4" ],
+    "CombatVisuals" :
+    {
+      "VerticalLanding": false,
+      "LocalPosition" : [ 0.0, 0.0, 0.0 ],
+      "LocalScale" : [ 1.0, 1.0, 1.0 ],
+      "LocalRotationEuler" : [ 0.0, 0.0, 0.0 ]
+    }
+  },
+  "Costs": {
+    "purchase": 9000000,
+    "upkeep": 175000,
+    "drop": 0
+  },
+  "Berths" : {
+    "BasePilots" : 10,
+    "MaxPilots" : 20
+  },
+  "Requirements": {
+    "eventTag": "uds_require_dropship_vengeance",
+    "factionReputation": 100,
+    "mustBeAllied": false,
+    "planetTags": [ "planet_industry_electronics", "planet_pop_large" ]
+  },
+  "HangarBays": [
+    { "bayId" : "BASE_HANGER", "baseBays": 4, "maxBays": 8 },
+    { "bayId" : "vehicle_bays", "baseBays": 4, "maxBays" : 4 },
+    { "bayId" : "battle_armor_bays", "baseBays": 0, "maxBays" : 0 }
+  ],
+  "DropBays": {
+    "labels": [ "Lance Alpha", "Lance Beta" ],
+    "baseTonnage": 600,
+    "maxTonnage": 1200,
+    "slots": [
+      [ "default_mech_tank_slot", "default_mech_tank_slot", "default_mech_tank_slot", "default_mech_tank_slot" ],
+      [ "default_mech_tank_slot", "default_mech_tank_slot", "default_mech_tank_slot", "default_mech_tank_slot" ]
+    ]
+  },
+  "Upgrades": [
+    {
+      "categoryId": "information",
+      "headerText": "Ship Information",
+      "icon": "scroll-unfurled",
+      "systems": [
+        {
+          "systemId": "ship_info",
+          "headerText": "Ship History",
+          "innateUpgrades": [
+            "argoUpgrade_uds_vengeance_history"
+          ],
+          "optionalUpgrades": []
+        }
+      ]
+    },
+    {
+      "categoryId": "core_systems",
+      "headerText": "Core Systems",
+      "icon": "lv_brass-eye",
+      "systems": [
+        {
+          "systemId": "structure",
+          "headerText": "Dropship Structure",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_vengeance_structure_1",
+            "argoUpgrade_uds_vengeance_structure_2"
+          ]
+        },
+        {
+          "systemId": "main_engine",
+          "headerText": "Main Engines",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_vengeance_thrust_1",
+            "argoUpgrade_uds_vengeance_thrust_2",
+            "argoUpgrade_uds_vengeance_thrust_3"
+          ]
+        },
+        {
+          "systemId": "power_plant",
+          "headerText": "Power Plant",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_vengeance_power_1",
+            "argoUpgrade_uds_vengeance_power_2"
+          ]
+        }
+      ]
+    }, 
+    {
+      "categoryId": "combat",
+      "headerText": "Combat Systems 1",
+      "icon": "uixSvgIcon_shipUpgrade_typeCombat",
+      "systems": [
+        {
+          "systemId": "drop_tonnage",
+          "headerText": "Drop Tonnage",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_vengeance_combat_drop_tonnage_1",
+            "argoUpgrade_uds_vengeance_combat_drop_tonnage_2"
+          ]
+        },
+        {
+          "systemId": "aerospace_bay_1",
+          "headerText": "Aerospace Bay 1",
+          "innateUpgrades": [
+            "argoUpgrade_uds_vengeance_aerospace_bay1_1"
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_vengeance_aerospace_bay1_2",
+            "argoUpgrade_uds_vengeance_aerospace_bay1_3",
+            "argoUpgrade_uds_vengeance_aerospace_bay1_4"
+          ]
+        },
+        {
+          "systemId": "aerospace_bay_2",
+          "headerText": "Aerospace Bay 2",
+          "innateUpgrades": [
+            "argoUpgrade_uds_vengeance_aerospace_bay2_1"
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_vengeance_aerospace_bay2_2",
+            "argoUpgrade_uds_vengeance_aerospace_bay2_3",
+            "argoUpgrade_uds_vengeance_aerospace_bay2_4"
+          ]
+        }
+      ]
+    },
+    {
+      "categoryId": "combat_2",
+      "headerText": "Combat Systems 2",
+      "icon": "uixSvgIcon_shipUpgrade_typeCombat",
+      "systems": [
+        {
+          "systemId": "aerospace_bay_3",
+          "headerText": "Aerospace Bay 3",
+          "innateUpgrades": [
+            "argoUpgrade_uds_vengeance_aerospace_bay3_1"
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_vengeance_aerospace_bay3_2",
+            "argoUpgrade_uds_vengeance_aerospace_bay3_3",
+            "argoUpgrade_uds_vengeance_aerospace_bay3_4"
+          ]
+        },
+        {
+          "systemId": "aerospace_bay_4",
+          "headerText": "Aerospace Bay 4",
+          "innateUpgrades": [
+            "argoUpgrade_uds_vengeance_aerospace_bay4_1"
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_vengeance_aerospace_bay4_2",
+            "argoUpgrade_uds_vengeance_aerospace_bay4_3",
+            "argoUpgrade_uds_vengeance_aerospace_bay4_4"
+          ]
+        }
+      ]
+    },
+    {
+      "categoryId": "maintenance",
+      "headerText": "Maintenance Systems",
+      "icon": "uixSvgIcon_shipUpgrade_typeSystemSupport",
+      "systems": [
+        {
+          "systemId": "maintenance_hangars",
+          "headerText": "Mech Hangar",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_vengeance_mech_hangars_1"
+          ]
+        },
+        {
+          "systemId": "mechtech_crews",
+          "headerText": "Tech Crews",
+          "innateUpgrades": [
+            "argoUpgrade_uds_persistent_mechtech_crew_1"
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_persistent_mechtech_crew_2",
+            "argoUpgrade_uds_persistent_mechtech_crew_3"
+          ]
+        },
+        {
+          "systemId": "maintenance_repair",
+          "headerText": "Unit Repair",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_vengeance_repair_cranes",
+            "argoUpgrade_uds_vengeance_repair_elevator"
+          ]
+        }
+      ]
+    },
+    {
+      "categoryId": "personnel",
+      "headerText": "Personnel Upgrades",
+      "icon": "uixSvgIcon_shipUpgrade_typePersonnel",
+      "systems": [
+        {
+          "systemId": "personnel_crew_berths",
+          "headerText": "Crew Berths",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_vengeance_crew_berths_1",
+            "argoUpgrade_uds_vengeance_crew_berths_2"
+          ]
+        },
+        {
+          "systemId": "med_bays",
+          "headerText": "Med Bays",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_vengeance_medbay_1",
+            "argoUpgrade_uds_vengeance_medbay_2",
+            "argoUpgrade_uds_vengeance_medbay_3"
+          ]
+        },
+        {
+          "systemId": "medtech_crews",
+          "headerText": "Med Crews",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_persistent_medtech_crew_1",
+            "argoUpgrade_uds_persistent_medtech_crew_2",
+            "argoUpgrade_uds_persistent_medtech_crew_3"
+          ]
+        },
+        {
+          "systemId": "recreation",
+          "headerText": "Recreation",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_vengeance_morale_gym",
+            "argoUpgrade_uds_vengeance_morale_library",
+            "argoUpgrade_uds_vengeance_morale_lounge"
+          ]
+        }
+      ]
+    }
+  ]
+
+
+}

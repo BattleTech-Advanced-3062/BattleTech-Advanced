@@ -1,0 +1,44 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_overlordc_combat_drop_tonnage_2",
+        "Name" : "Increased Ramp Tolerances",
+        "Details" : "The deployment ramps are limited in their tolerances. The engineers who built this ship cheaped out a little on the ramps and they're starting to sag a bit with age. Replacing them would improve their weight tolerances and get us more tonnage in the fight.",
+        "Icon" : "weight"
+    },
+    "Illustration" : "uixTxrSpot_YangWorking",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "The ramps were good for a long time but by the time the ship came to us they've been weakened by years of use and abuse. Time to replace 'em, boss.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_overlordc_structure_2",
+		    "argoUpgrade_uds_overlordc_power_2",
+            "argoUpgrade_uds_overlordc_combat_drop_tonnage_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+
+    ],
+    "TechCost" : 18,
+    "PurchaseCost" : 375000,
+    "AdditionalCost" : 400,
+    "Tags" : {
+        "items" : [
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "UDS_ADDTIONAL_DROP_TONNAGE",
+			"value" : 300,
+			"valueConstant" : ""
+		}
+    ]
+}

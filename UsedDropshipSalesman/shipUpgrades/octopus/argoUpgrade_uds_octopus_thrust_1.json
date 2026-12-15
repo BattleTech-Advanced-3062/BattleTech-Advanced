@@ -1,0 +1,53 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_octopus_thrust_1",
+        "Name" : "New-to-Us Drives",
+        "Details" : "The drives inside their housings are basically garbage, barely functional and leaking radiation. We've got a source on \"new-to-us\" drives that we can swap out, which should get us a bit more thrust durign transits.",
+        "Icon" : "uixSvgIcon_shipUpgrade_drive0"
+    },
+    "Illustration" : "uixTxrSpot_EngineeringInnards",
+    "Location" : "ENGINEERING",
+    "shipUpgradeCategoryID" : "DRIVE_SYSTEM",
+    "AssignedCastDefId": "castDef_FarahDefault",
+    "AssignedCastDescription": "I didn't ask where these new drives came from. I think we're better off not knowing, just in case someone shows up asking for them back.",
+    "RequiredModules" : {
+        "items" : [
+		],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 10,
+    "PurchaseCost" : 100000,
+    "AdditionalCost" : 300,
+    "Tags" : {
+        "items" : [
+            "uds_octopus_thrust_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Single",
+			"name" : "DriveTravelMultiplier",
+			"value" : 0.95,
+			"set" : true,
+			"valueConstant" : ""
+		},
+		{
+			"typeString" : "System.Single",
+			"name" : "DriveTravelMultiplier_Display",
+			"value" : 10,
+			"set" : true,
+			"valueConstant" : ""
+		} 		
+    ],
+	"Actions" : [
+
+	]
+}

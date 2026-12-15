@@ -1,0 +1,59 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_mechHangar3",
+        "Name" : "Mech Hangar 3",
+        "Details" : "Increases the company's ability to store mechs by enabling the Mech Hangar 3 tab to actually store mechs.\r\n\r\n <b><color=#e93a2d>WITHOUT THIS UPGRADE, MECH HANGAR 3 DOES NOT HOLD MECHS EVEN THOUGH YOU CAN LOOK AT MECH HANGAR 3. YOU REQUIRE THIS UPGRADE FOR MECH HANGAR 3 TO FUNCTION!!</color></b>",
+        "Icon" : "uixSvgIcon_shipUpgrade_mechbay3"
+    },
+    "Illustration" : "uixTxrSpot_MechBay",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "MECH_BAY",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "We've got even more space hiding in the back of the mech lab! Gimme the word and I'll get it configured for use, Commander!",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_mechHangar2",
+            "argoUpgrade_power3",
+			"argoUpgrade_structure2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 55,
+    "PurchaseCost" : 7250000,
+    "AdditionalCost" : 150000,
+    "Tags" : {
+        "items" : [
+            "argo_mechHangar3"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString": "System.Int32",
+            "name": "MechBayPods",
+            "value": 9,
+            "set": true,
+            "valueConstant": ""
+		},
+		{
+            "typeString": "System.Int32",
+            "name": "MechBayPods_Display",
+            "value": 54,
+            "set": true,
+            "valueConstant": ""
+        },
+ 		{
+			"typeString" : "System.Int32",
+			"name" : "MechTechSkill",
+			"value" : 4,
+			"valueConstant" : ""
+		}
+    ]
+}

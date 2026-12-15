@@ -1,0 +1,45 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_unionc_crew_berths_2",
+        "Name" : "Crew Berths Maximization",
+        "Details" : "We've got more space for MechWarriors than we're using, even now. The new berths might need to squeeze a little to fit but we can absolutely get more people into the <i>Union-C</i>'s quarters than we currently have.",
+        "Icon" : "uixSvgIcon_shipUpgrade_podBeta"
+    },
+    "Illustration" : "uixTxrSpot_Barracks",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_DariusDefault",
+    "AssignedCastDescription": "These new berths are gonna be slightly cramped but it shouldn't be too much of an issue. MechWarriors are used to sharing space.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_unionc_structure_2",
+            "argoUpgrade_uds_unionc_power_2",
+            "argoUpgrade_uds_unionc_crew_berths_1",
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+
+    ],
+    "TechCost" : 12,
+    "PurchaseCost" : 350000,
+    "AdditionalCost" : 500,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_crewquarters2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "UDS_ADDITIONAL_BERTHS",
+			"value" : 6,
+			"valueConstant" : ""
+		}
+    ]
+}

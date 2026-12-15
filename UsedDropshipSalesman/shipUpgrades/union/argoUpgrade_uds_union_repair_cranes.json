@@ -1,0 +1,44 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_union_repair_cranes",
+        "Name" : "6 Axis Crane System",
+        "Details" : "There's a refit option for the <i>Union</i> that adds powered crane supports to the Mech Hangar. It would be a huge time saver if we could get that system back online. It'd be a bit time-consuming to set it up but it would save us so much time in the hangar going forward that it's definitely worth the effort.",
+        "Icon" : "uixSvgIcon_shipUpgrade_repairscaffold"
+    },
+    "Illustration" : "uixTxrSpot_YangWorking",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "Cables and pulleys can get you so far, but if you want to rotate something in zero-g without much effort at all, an internal crane system is the way to go.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_union_power_2",
+            "argoUpgrade_uds_union_structure_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+
+    ],
+    "TechCost" : 12,
+    "PurchaseCost" : 220000,
+    "AdditionalCost" : 400,
+    "Tags" : {
+        "items" : [
+            "uds_union_repair_cranes"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+        {
+            "typeString": "System.Int32",
+            "name": "MechTechSkill",
+            "value": 1,
+            "valueConstant": ""
+        }        
+    ]
+}

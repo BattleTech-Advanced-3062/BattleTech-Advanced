@@ -1,0 +1,44 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_fortress_mech_hangars_3",
+        "Name" : "Mech Cradles 3",
+        "Details" : "The <i>Fortress</i> still has a little room left in the Mech Hangar yet, we can clear it out and reach our maximum capacity. Should be space for plenty of 'Mechs for almost any use.",
+        "Icon" : "uixSvgIcon_shipUpgrade_mechbay3"
+    },
+    "Illustration" : "uixTxrSpot_MechBay",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "There's something about a full Mech Hangar that just makes me smile, Commander. How about you?",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_fortress_structure_3",
+            "argoUpgrade_uds_fortress_power_3",
+            "argoUpgrade_uds_fortress_mech_hangars_2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+
+    ],
+    "TechCost" : 18,
+    "PurchaseCost" : 660000,
+    "AdditionalCost" : 660,
+    "Tags" : {
+        "items" : [
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "UDS_ADDITIONAL_HANGARS_BASE_HANGER",
+			"value" : 4,
+			"valueConstant" : ""
+		}
+    ]
+}

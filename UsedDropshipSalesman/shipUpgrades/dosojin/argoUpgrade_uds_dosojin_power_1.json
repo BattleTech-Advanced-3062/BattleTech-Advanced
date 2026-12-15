@@ -1,0 +1,33 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_dosojin_power_1",
+        "Name" : "Repaired Power Conduits",
+        "Details" : "The power core's conduits are barely functional and could fail at just about any time. They need a full replacement as soon as possible.",
+        "Icon" : "uixSvgIcon_shipUpgrade_power0"
+    },
+    "Illustration" : "uixTxrSpot_EngineeringInnards",
+    "Location" : "ENGINEERING",
+    "shipUpgradeCategoryID" : "POWER_SYSTEM",
+    "AssignedCastDefId": "castDef_FarahDefault",
+    "AssignedCastDescription": "It's not pretty in those conduits, Commander, they're one bad day away from becoming a safety incident.",
+    "RequiredModules" : {
+        "items" : [],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [],
+    "TechCost" : 10,
+    "PurchaseCost" : 95000,
+    "AdditionalCost" : 200,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_power1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [],
+	"Actions" : []
+}

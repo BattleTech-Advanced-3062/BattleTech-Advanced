@@ -1,0 +1,44 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_overlordc_mech_hangars_2",
+        "Name" : "Third Trinary Expansion",
+        "Details" : "We have just enough space for that full third trinary of BattleMechs, we just need to clear out the cubicles and put them back into working order and then we should be good to start filling them with 'Mechs.",
+        "Icon" : "uixSvgIcon_shipUpgrade_mechbay2"
+    },
+    "Illustration" : "uixTxrSpot_MechBay",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "We're getting close to the full complement, captain, it's great to see so many 'Mechs in the hangars.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_overlordc_structure_3",
+		    "argoUpgrade_uds_overlordc_power_2",
+            "argoUpgrade_uds_overlordc_mech_hangars_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+
+    ],
+    "TechCost" : 25,
+    "PurchaseCost" : 850000,
+    "AdditionalCost" : 2000,
+    "Tags" : {
+        "items" : [
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "UDS_ADDITIONAL_HANGARS_BASE_HANGER",
+			"value" : 15,
+			"valueConstant" : ""
+		}
+    ]
+}

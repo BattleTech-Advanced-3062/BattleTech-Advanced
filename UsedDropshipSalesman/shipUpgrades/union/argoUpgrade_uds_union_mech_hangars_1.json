@@ -1,0 +1,43 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_union_mech_hangars_1",
+        "Name" : "Mech Cradles 1",
+        "Details" : "The <i>Union</i> has a decent amouint of possible expansion for our active BattleMech forces. We should be able to open up a few more 'Mech cradles without too much work.",
+        "Icon" : "uixSvgIcon_shipUpgrade_mechbay1"
+    },
+    "Illustration" : "uixTxrSpot_MechBay",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "This is just the beginning, Commander, we've got more room to grow from here!",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_union_power_1",
+            "argoUpgrade_uds_union_structure_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 12,
+    "PurchaseCost" : 250000,
+    "AdditionalCost" : 250,
+    "Tags" : {
+        "items" : [
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "UDS_ADDITIONAL_HANGARS_BASE_HANGER",
+			"value" : 2,
+			"valueConstant" : ""
+		}
+    ]
+}

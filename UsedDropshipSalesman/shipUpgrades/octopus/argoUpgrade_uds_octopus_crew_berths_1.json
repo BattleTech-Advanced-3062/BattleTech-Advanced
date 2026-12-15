@@ -1,0 +1,43 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_octopus_crew_berths_1",
+        "Name" : "Crew Berths Expansion",
+        "Details" : "The <i>Octopus</i> has one major boon over many other ships its size: plentiful crew space. The ship doesn't have a large crew for its primary duties and so everyone gets their own bunk. We can clean up a few of the unused rooms and get some more space for additional MechWarriors.",
+        "Icon" : "uixSvgIcon_shipUpgrade_podAlpha"
+    },
+    "Illustration" : "uixTxrSpot_ArgoPod",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_DariusDefault",
+    "AssignedCastDescription": "Honestly the quarters on this ship are really nice, Commander. I've seen worse bunk situations on much bigger ships than this one.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_octopus_power_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+
+    ],
+    "TechCost" : 5,
+    "PurchaseCost" : 40000,
+    "AdditionalCost" : 100,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_crewquarters1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "UDS_ADDITIONAL_BERTHS",
+			"value" : 4,
+			"valueConstant" : ""
+		}
+    ]
+}

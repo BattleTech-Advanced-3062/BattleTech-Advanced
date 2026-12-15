@@ -1,0 +1,238 @@
+{
+  "Description": {
+    "Id": "unionBase",
+    "Name": "Union",
+    "LongDescription": "The Union is the archetypical DropShip, the yardstick against which all other DropShips are measured. It is widely used in both military and civilian roles and serves as the backbone of most interstellar DropShip fleets. It is the most common DropShip in service to military and mercenary commands across the Inner Sphere and Peripohery and has been in constant production for centuries."
+  },
+  "Visuals": {
+    "assetBundleId": "chrprfvhcl_uds_union",
+    "prefabPath": "assets/character/vehicle/prefabs/uds/chrprfvhcl_uds_union.prefab",
+    "attachEngineGlow": "ap_engine_lights_1",
+    "attachDecal": "ap_decal",
+    "attachesEngines": [ "ap_engine_jets_1", "ap_engine_jets_2", "ap_engine_jets_3", "ap_engine_jets_4" ],
+    "CombatVisuals" :
+    {
+      "VerticalLanding": true,
+      "LocalPosition" : [ 0.0, 0.0, 0.0 ],
+      "LocalScale" : [ 1.5, 1.5, 1.5 ],
+      "LocalRotationEuler" : [ 270.0, 0.0, 0.0 ]
+    }
+  },
+  "Costs": {
+    "purchase": 3250000,
+    "upkeep": 45000,
+    "drop": 0
+  },
+  "Berths" : {
+    "BasePilots" : 10,
+    "MaxPilots" : 20
+  },
+  "Requirements": {
+    "eventTag": "uds_require_dropship_union",
+    "factionReputation": 100,
+    "mustBeAllied": false,
+    "planetTags": [ "planet_industry_electronics", "planet_pop_large" ]
+  },
+  "HangarBays": [
+    { "bayId" : "BASE_HANGER", "baseBays": 6, "maxBays": 12 },
+    { "bayId" : "vehicle_bays", "baseBays": 2, "maxBays" : 6 },
+    { "bayId" : "battle_armor_bays", "baseBays": 0, "maxBays" : 0 }
+  ],
+  "DropBays": {
+    "labels": [ "Lance Alpha", "Lance Beta", "Lance Gamma" ],
+    "baseTonnage": 400,
+    "maxTonnage": 1000,
+    "slots": [
+      [ "default_mech_tank_slot", "default_mech_tank_slot", "default_mech_tank_slot", "default_mech_tank_slot" ],
+      [ "default_mech_tank_slot", "default_mech_tank_slot", "default_mech_tank_slot", "default_mech_tank_slot" ],
+      [ "default_mech_tank_slot", "default_mech_tank_slot", "default_mech_tank_slot", "default_mech_tank_slot" ]
+    ]
+  },
+  "Upgrades": [
+    {
+      "categoryId": "information",
+      "headerText": "Ship Information",
+      "icon": "scroll-unfurled",
+      "systems": [
+        {
+          "systemId": "ship_info",
+          "headerText": "Ship History",
+          "innateUpgrades": [
+            "argoUpgrade_uds_union_history"
+          ],
+          "optionalUpgrades": []
+        }
+      ]
+    },
+    {
+      "categoryId": "core_systems",
+      "headerText": "Core Systems",
+      "icon": "lv_brass-eye",
+      "systems": [
+        {
+          "systemId": "structure",
+          "headerText": "Dropship Structure",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_union_structure_1",
+            "argoUpgrade_uds_union_structure_2"
+          ]
+        },
+        {
+          "systemId": "main_engine",
+          "headerText": "Main Engines",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_union_thrust_1",
+            "argoUpgrade_uds_union_thrust_2",
+            "argoUpgrade_uds_union_thrust_3"
+          ]
+        },
+        {
+          "systemId": "power_plant",
+          "headerText": "Power Plant",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_union_power_1",
+            "argoUpgrade_uds_union_power_2",
+            "argoUpgrade_uds_union_power_3"
+          ]
+        }
+      ]
+    }, 
+    {
+      "categoryId": "combat",
+      "headerText": "Combat Systems",
+      "icon": "uixSvgIcon_shipUpgrade_typeCombat",
+      "systems": [
+        {
+          "systemId": "drop_tonnage",
+          "headerText": "Drop Tonnage",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_union_drop_tonnage_1",
+            "argoUpgrade_uds_union_drop_tonnage_2",
+            "argoUpgrade_uds_union_drop_tonnage_3"
+          ]
+        },
+        {
+          "systemId": "satellite",
+          "headerText": "Recon",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_union_satellite_1",
+            "argoUpgrade_uds_union_satellite_2"
+          ]
+        }
+      ]
+    },
+    {
+      "categoryId": "maintenance",
+      "headerText": "Maintenance Systems",
+      "icon": "uixSvgIcon_shipUpgrade_typeSystemSupport",
+      "systems": [
+        {
+          "systemId": "maintenance_hangars",
+          "headerText": "Mech Hangar Expansion",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_union_mech_hangars_1",
+            "argoUpgrade_uds_union_mech_hangars_2",
+            "argoUpgrade_uds_union_mech_hangars_3"
+          ]
+        },
+        {
+          "systemId": "vehicle_hangars",
+          "headerText": "Vehicle Hangar Expansion",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_union_tank_hangars_1",
+            "argoUpgrade_uds_union_tank_hangars_2"
+          ]
+        },
+        {
+          "systemId": "maintenance_repair",
+          "headerText": "Unit Repair",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_union_repair_cranes",
+            "argoUpgrade_uds_union_repair_elevator",
+            "argoUpgrade_uds_union_repair_exoskeletons_1",
+            "argoUpgrade_uds_union_repair_exoskeletons_2"
+          ]
+        },
+        {
+          "systemId": "mechtech_crews",
+          "headerText": "Tech Crews",
+          "innateUpgrades": [
+            "argoUpgrade_uds_persistent_mechtech_crew_1"
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_persistent_mechtech_crew_2",
+            "argoUpgrade_uds_persistent_mechtech_crew_3"
+          ]
+        }
+      ]
+    },
+    {
+      "categoryId": "personnel",
+      "headerText": "Personnel Upgrades",
+      "icon": "uixSvgIcon_shipUpgrade_typePersonnel",
+      "systems": [
+        {
+          "systemId": "personnel_crew_berths",
+          "headerText": "Crew Berths",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_union_crew_berths_1",
+            "argoUpgrade_uds_union_crew_berths_2"
+          ]
+        },
+        {
+          "systemId": "med_bays",
+          "headerText": "Med Bays",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_union_medbay_1",
+            "argoUpgrade_uds_union_medbay_2",
+            "argoUpgrade_uds_union_medbay_3"
+          ]
+        },
+        {
+          "systemId": "medtech_crews",
+          "headerText": "Med Crews",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_persistent_medtech_crew_1",
+            "argoUpgrade_uds_persistent_medtech_crew_2"
+          ]
+        },
+        {
+          "systemId": "recreation",
+          "headerText": "Recreation",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_union_morale_gym",
+            "argoUpgrade_uds_union_morale_library",
+            "argoUpgrade_uds_union_morale_lounge",
+            "argoUpgrade_uds_union_morale_kitchen"
+          ]
+        }
+      ]
+    }
+  ]
+
+
+}

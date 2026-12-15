@@ -1,0 +1,39 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_fortress_structure_1",
+        "Name" : "Reinforced Structure",
+        "Details" : "This <i>Fortress</i> has been heavily used and the frame's showing its apparent age. The structure of the ship needs some shoring up before we can make any more serious upgrades.",
+        "Icon" : "uixSvgIcon_shipUpgrade_structure0"
+    },
+    "Illustration" : "uixTxrSpot_ArgoStructure0",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "STRUCTURE",
+    "AssignedCastDefId": "castDef_FarahDefault",
+    "AssignedCastDescription": "While the history on this ship isn't clear, what is clear is that the ship's seen a lot of action over the decades. We've got our work cut out for us on this one.",
+    "RequiredModules" : {
+        "items" : [
+		],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 8,
+    "PurchaseCost" : 95000,
+    "AdditionalCost" : 150,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_structure1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+        
+    ],
+	"Actions" : [
+	]
+}

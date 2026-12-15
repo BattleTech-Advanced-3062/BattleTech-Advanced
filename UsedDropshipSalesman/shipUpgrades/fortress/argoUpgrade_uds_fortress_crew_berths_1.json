@@ -1,0 +1,43 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_fortress_crew_berths_1",
+        "Name" : "Crew Berths Improvement",
+        "Details" : "As a battalion carrier, the <i>Fortress</i> has plenty of space for crew berths. Most of the MechWarriors even get their own, albeit small, rooms. Everyone wins here, Commander.",
+        "Icon" : "uixSvgIcon_shipUpgrade_podAlpha"
+    },
+    "Illustration" : "uixTxrSpot_Barracks",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_DariusDefault",
+    "AssignedCastDescription": "Genuinely the quarters are good on this ship for the rank-and-file MechWarriors and crew. It's a pretty nice situation, all told.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_fortress_structure_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+
+    ],
+    "TechCost" : 8,
+    "PurchaseCost" : 150000,
+    "AdditionalCost" : 150,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_crewquarters1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "UDS_ADDITIONAL_BERTHS",
+			"value" : 5,
+			"valueConstant" : ""
+		}
+    ]
+}

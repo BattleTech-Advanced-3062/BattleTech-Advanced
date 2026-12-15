@@ -1,0 +1,38 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_octopus_arms_2",
+        "Name" : "Salvage Arm Reactivation",
+        "Details" : "Now that the arms are restored to factory condition, it's time to put them back into operation. With them fully online, we should be able to pick up some tug and salvage work while orbiting planets or going to and from JumpShips. This money will go straight into the ship's maintenance costs and should heavily reduce them, making the <i>Octopus</i> much more viable as a long-term vessel for our use. <b><color=#F79232>Reduces Octopus maintenance costs by 10,000 c-bills.</color></b>",
+        "Icon" : "uixSvgIcon_shipUpgrade_refitharness"
+    },
+    "Illustration" : "uixTxrSpot_EngineeringInnards",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "STRUCTURE",
+    "AssignedCastDefId": "castDef_FarahDefault",
+    "AssignedCastDescription": "Being completely honest, Commander, bringing these online is more a treat for me and the crew than it is for the balance sheet. You don't realize how intricate and complex these arms actually are when you get into their internals, it's a joy to get to work on them.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_octopus_arms_1",
+            "argoUpgrade_uds_octopus_structure_2",
+            "argoUpgrade_uds_octopus_power_3"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+
+    ],
+    "TechCost" : 22,
+    "PurchaseCost" : 400000,
+    "AdditionalCost" : -10000,
+    "Tags" : {
+        "items" : [
+            "uds_octopus_arms_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : []
+}
