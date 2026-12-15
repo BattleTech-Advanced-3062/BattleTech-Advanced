@@ -27,8 +27,9 @@
 			"planet_other_hub",
 			"planet_other_blackmarket",
 			"planet_factory",
+			"planet_staryard",
 			"planet_faction_liao"
-		]
+		],
 	},
 	"SupportedBiomes": [
 		"jungleTropical",
@@ -36,10 +37,10 @@
 		"desertParched"
 	],
 	"MapRequiredTags": {
-		"items": []
+		"items": [],
 	},
 	"MapExcludedTags": {
-		"items": []
+		"items": [],
 	},
 	"FuelingStation": true,
 	"JumpDistance": 3,

@@ -27,8 +27,9 @@
 			"planet_other_comstar",
 			"planet_other_hub",
 			"planet_factory",
+			"planet_staryard",
 			"planet_faction_kurita"
-		]
+		],
 	},
 	"SupportedBiomes": [
 		"martianVacuum",
@@ -41,10 +42,10 @@
 		"jungleTropical"
 	],
 	"MapRequiredTags": {
-		"items": []
+		"items": [],
 	},
 	"MapExcludedTags": {
-		"items": []
+		"items": [],
 	},
 	"FuelingStation": true,
 	"JumpDistance": 22,

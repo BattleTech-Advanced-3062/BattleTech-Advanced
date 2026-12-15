@@ -30,9 +30,10 @@
 			"planet_other_starleague",
 			"planet_other_hub",
 			"planet_factory_restricted",
+			"planet_staryard",
 			"planet_faction_cameron",
 			"WIICDoNotAttack"
-		]
+		],
 	},
 	"SupportedBiomes": [
 		"highlandsSpring",
@@ -45,10 +46,10 @@
 		"urbanHighTech"
 	],
 	"MapRequiredTags": {
-		"items": []
+		"items": [],
 	},
 	"MapExcludedTags": {
-		"items": []
+		"items": [],
 	},
 	"FuelingStation": true,
 	"JumpDistance": 9,
