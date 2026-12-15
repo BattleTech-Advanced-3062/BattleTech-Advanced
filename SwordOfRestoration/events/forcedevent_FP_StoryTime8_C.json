@@ -58,6 +58,25 @@
 							"ForceEvents": null,
 							"TemporaryResult": false,
 							"ResultDuration": 0
+						},
+						{
+							"Scope": "Company",
+							"Requirements": null,
+							"AddedTags": [],
+							"RemovedTags": [],
+							"Stats": [],
+							"Actions": [],
+							"ForceEvents": [
+								{
+									"Scope": "Company",
+									"EventID": "forcedevent_Argo_Conversation",
+									"MinDaysWait": 3,
+									"MaxDaysWait": 3,
+									"Probability": 100
+								}
+							],
+							"TemporaryResult": false,
+							"ResultDuration": 0
 						}
 					]
 				}
