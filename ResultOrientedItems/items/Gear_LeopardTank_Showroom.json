@@ -1,0 +1,40 @@
+{
+	"Custom": {
+		"Category": {
+			"CategoryID": "notused"
+		},
+		"BonusDescriptions": [
+			"WordsWords: Allows you to inspect a Vehicle Leopard-class DropShip for potential purchase. Will fire off an event in one day about inspecting the DropShip where you will get the chance to purchase it."
+		]
+	},
+	"StatName": null,
+	"RelativeModifier": 0,
+	"AbsoluteModifier": 0,
+	"Description": {
+		"Cost": 25000,
+		"Rarity": 4,
+		"Purchasable": true,
+		"Manufacturer": "DropShip Staryard",
+		"Model": "Showroom Visit",
+		"UIName": "Visit the Vehicle Leopard-Class Showroom",
+		"Id": "Gear_LeopardTank_Showroom",
+		"Name": "Visit the Vehicle Leopard-Class Showroom",
+		"Details": "Welcome to the Staryard Showroom, Commander. Take a seat, a sales representative will be with you shortly to discuss our Vehicle Leopard-class DropShip with you!",
+		"Icon": "rocket-flight"
+	},
+	"BonusValueA": "",
+	"BonusValueB": "",
+	"ComponentType": "Upgrade",
+	"ComponentSubType": "NotSet",
+	"PrefabIdentifier": "",
+	"BattleValue": 0,
+	"InventorySize": 1,
+	"Tonnage": 0,
+	"AllowedLocations": "None",
+	"DisallowedLocations": "All",
+	"CriticalComponent": false,
+	"statusEffects": null,
+	"ComponentTags": {
+		"items": [],
+	}
+}

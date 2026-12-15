@@ -1,0 +1,26 @@
+{
+	"Item": "Gear_LeopardCV_Showroom",
+	"AllowInInventory": false,
+	"Requirements": [],
+	"Results": [
+		{
+			"Scope": "Company",
+			"Requirements": null,
+			"AddedTags": [],
+			"RemovedTags": [],
+			"Stats": [],
+			"Actions": [],
+			"ForceEvents": [
+				{
+					"Scope": "Company",
+					"EventID": "forcedevent_LeopardCV_Showroom",
+					"MinDaysWait": 1,
+					"MaxDaysWait": 1,
+					"Probability": 100
+				}
+			],
+			"TemporaryResult": false,
+			"ResultDuration": 0
+		}
+	]
+}
