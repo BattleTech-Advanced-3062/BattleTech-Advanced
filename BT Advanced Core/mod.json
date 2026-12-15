@@ -9,9 +9,9 @@
 			"path": "AmmoCategory.json"
 		},
 		{
-            "name": "BattleTech.ContractTypeEnumeration",
-            "path": "ContractType.json"
-        },
+			"name": "BattleTech.ContractTypeEnumeration",
+			"path": "ContractType.json"
+		},
 		{
 			"name": "BattleTech.WeaponCategoryEnumeration",
 			"path": "WeaponCategory.json"
@@ -111,7 +111,9 @@
 		"SwordOfRestoration",
 		"HeraldryPicker",
 		"BT_SpendThatXp",
-		"OmniArmorLock"
+		"OmniArmorLock",
+		"FreeMechbayPatch",
+		"MultiTasker"
 	],
 	"OptionallyDependsOn": [
 		"FlashpointEnabler"
@@ -172,7 +174,10 @@
 		"MASH",
 		"ContractSort",
 		"DontShootTheDead",
-		"BT_Extended"
+		"BT_Extended",
+		"ContractTime",
+		"Repair Bays",
+		"BiggerDrops"
 	],
 	"Manifest": [
 		{
@@ -229,14 +234,14 @@
 			"Type": "PilotDef",
 			"Path": "pilot"
 		},
-        {
-            "Type": "CCHardpoints",
-            "Path": "settings/hardpoints"
-        },
-        {
-            "Type": "CCUnitTypes",
-            "Path": "settings/unitTypes",
-            "ShouldMergeJSON": false
-        }
+		{
+			"Type": "CCHardpoints",
+			"Path": "settings/hardpoints"
+		},
+		{
+			"Type": "CCUnitTypes",
+			"Path": "settings/unitTypes",
+			"ShouldMergeJSON": false
+		}
 	]
 }

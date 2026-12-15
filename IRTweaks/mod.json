@@ -1,18 +1,30 @@
 {
-  "Name": "IRTweaks",
-  "Enabled": true,
-  "Hidden": true,
-  "Version": "2.4.1",
-  "Description": "Miscellaneous Tweaks and Fixes",
-  "Author": "IceRaptor, T-Bone, and many others",
-  "Website": "https://github.com/BattletechModders/IRTweaks",
-  "Contact": "",
-  "DLL": "IRTweaks.dll",
-  "DependsOn": [
-    "IRBTModUtils",
-    "Custom Ammo Categories",
-    "CBTBehaviorsEnhanced"
-  ],
-  "Manifest": [
-  ]
+	"Name": "IRTweaks",
+	"Enabled": true,
+	"Hidden": true,
+	"Version": "2.4.1",
+	"Description": "Miscellaneous Tweaks and Fixes",
+	"Author": "IceRaptor, T-Bone, and many others",
+	"Website": "https://github.com/BattletechModders/IRTweaks",
+	"Contact": "",
+	"DLL": "IRTweaks.dll",
+	"DependsOn": [
+		"IRBTModUtils",
+		"Custom Ammo Categories",
+		"CBTBehaviorsEnhanced"
+	],
+	"Manifest": [
+		{
+			"Type": "SimGameStatDescDef",
+			"Path": "simGameStatDesc",
+			"AddToDB": true
+		}
+	],
+	"Logs": {
+		"IRTweaks.log": {
+			"Include": [
+				"IRTweaks"
+			]
+		}
+	}
 }

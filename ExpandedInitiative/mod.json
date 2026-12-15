@@ -15,5 +15,12 @@
 	],
 	"ConflictsWith": [
 		"SkillBasedInit"
-	]
+	],
+	"Logs": {
+		"ExpandedInitiative.log": {
+			"Include": [
+				"ExpandedInitiative"
+			]
+		}
+	}
 }
