@@ -40,13 +40,5 @@
 			"Type": "MovementCapabilitiesDef",
 			"Path": "movedef"
 		}
-	],
-	"Settings": {
-		"Debug": true,
-		"Trace": false,
-		"DeveloperOptions": {
-			"EnableFootprintVis": false,
-			"DebugDamageLocationKillsLinkedTurrets": true
-		}
-	}
+	]
 }
