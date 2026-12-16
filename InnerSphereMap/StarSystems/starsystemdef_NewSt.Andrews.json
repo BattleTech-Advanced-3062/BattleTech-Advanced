@@ -22,20 +22,17 @@
 			"planet_industry_manufacturing",
 			"planet_faction_locals",
 			"planet_circinus_raids"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"SupportedBiomes": [
 		"highlandsSpring",
 		"highlandsFall"
 	],
 	"MapRequiredTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MapExcludedTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"FuelingStation": false,
 	"JumpDistance": 16,

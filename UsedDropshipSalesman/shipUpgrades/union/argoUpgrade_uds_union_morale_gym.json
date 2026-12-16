@@ -1,0 +1,44 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_union_morale_gym",
+        "Name" : "Gymnasium",
+        "Details" : "There's a spare supply room we could make into a gym to help the combat crew keep up their physical training. It won't be fancy but it'll get the job done.",
+        "Icon" : "uixSvgIcon_shipUpgrade_gym"
+    },
+    "Illustration" : "uixTxrSpot_Gym",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_DariusDefault",
+    "AssignedCastDescription": "Frankly, these lazybones need the gym to keep in good shape. If I catch another MechWarrior laying in their bunk eating snacks instead of doing something useful around the ship, I'm gonna snap.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_union_structure_1",
+            "argoUpgrade_uds_union_power_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 12,
+    "PurchaseCost" : 250000,
+    "AdditionalCost" : 350,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_gym"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "Morale",
+			"value" : 1,
+			"valueConstant" : ""
+		}        
+    ]
+}

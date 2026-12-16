@@ -24,8 +24,7 @@
 			"planet_industry_aquaculture",
 			"planet_industry_manufacturing",
 			"planet_faction_liao"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"SupportedBiomes": [
 		"lunarVacuum",
@@ -34,12 +33,10 @@
 		"urbanHighTech"
 	],
 	"MapRequiredTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MapExcludedTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"FuelingStation": false,
 	"JumpDistance": 8,

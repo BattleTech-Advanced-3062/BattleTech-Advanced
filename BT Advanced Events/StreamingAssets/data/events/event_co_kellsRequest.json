@@ -10,16 +10,13 @@
 	"Requirements": {
 		"Scope": "Company",
 		"RequirementTags": {
-			"tagSetSourceFile": "Tags/CompanyTags",
 			"items": []
 		},
 		"ExclusionTags": {
-			"tagSetSourceFile": "Tags/CompanyTags",
 			"items": [
 				"event_kellsrequest_complete1",
 				"event_kellsrequest_complete2",
-				"event_kellsrequest_complete3",
-				"MODIFIED_STAT_MechTechSkill"
+				"event_kellsrequest_complete3"
 			]
 		},
 		"RequirementComparisons": [
@@ -43,22 +40,7 @@
 			}
 		]
 	},
-	"AdditionalRequirements": [
-		{
-			"Scope": "StarSystem",
-			"RequirementTags": {
-				"tagSetSourceFile": "Tags/PlanetTags",
-				"items": [
-					"planet_industry_manufacturing"
-				]
-			},
-			"ExclusionTags": {
-				"tagSetSourceFile": "",
-				"items": []
-			},
-			"RequirementComparisons": []
-		}
-	],
+	"AdditionalRequirements": [],
 	"AdditionalObjects": [],
 	"Options": [
 		{
@@ -72,11 +54,9 @@
 				{
 					"Scope": "Company",
 					"RequirementTags": {
-						"tagSetSourceFile": "",
 						"items": []
 					},
 					"ExclusionTags": {
-						"tagSetSourceFile": "",
 						"items": []
 					},
 					"RequirementComparisons": [
@@ -103,20 +83,18 @@
 							"Scope": "Company",
 							"Requirements": null,
 							"AddedTags": {
-								"tagSetSourceFile": "",
 								"items": [
 									"event_kellsrequest_complete1"
 								]
 							},
 							"RemovedTags": {
-								"tagSetSourceFile": "",
 								"items": []
 							},
 							"Stats": [
 								{
 									"typeString": "System.Int32",
-									"name": "Item.HeatSinkDef.emod_kit_dhs",
-									"value": "2",
+									"name": "Item.UpgradeDef.Gear_ChameleonLightPolarizationShield",
+									"value": "1",
 									"set": false,
 									"valueConstant": null
 								},
@@ -137,11 +115,9 @@
 							"Scope": "Company",
 							"Requirements": null,
 							"AddedTags": {
-								"tagSetSourceFile": "",
 								"items": []
 							},
 							"RemovedTags": {
-								"tagSetSourceFile": "",
 								"items": []
 							},
 							"Stats": [
@@ -173,13 +149,11 @@
 							"Scope": "Company",
 							"Requirements": null,
 							"AddedTags": {
-								"tagSetSourceFile": "",
 								"items": [
 									"event_kellsrequest_complete2"
 								]
 							},
 							"RemovedTags": {
-								"tagSetSourceFile": "",
 								"items": []
 							},
 							"Stats": [
@@ -207,11 +181,9 @@
 							"Scope": "Company",
 							"Requirements": null,
 							"AddedTags": {
-								"tagSetSourceFile": "",
 								"items": []
 							},
 							"RemovedTags": {
-								"tagSetSourceFile": "",
 								"items": []
 							},
 							"Stats": [
@@ -234,11 +206,9 @@
 			"Requirements": {
 				"Scope": "Company",
 				"RequirementTags": {
-					"tagSetSourceFile": "",
 					"items": []
 				},
 				"ExclusionTags": {
-					"tagSetSourceFile": "",
 					"items": []
 				},
 				"RequirementComparisons": []
@@ -255,11 +225,9 @@
 				{
 					"Scope": "Company",
 					"RequirementTags": {
-						"tagSetSourceFile": "",
 						"items": []
 					},
 					"ExclusionTags": {
-						"tagSetSourceFile": "",
 						"items": []
 					},
 					"RequirementComparisons": [
@@ -286,13 +254,11 @@
 							"Scope": "Company",
 							"Requirements": null,
 							"AddedTags": {
-								"tagSetSourceFile": "",
 								"items": [
 									"event_kellsrequest_complete1"
 								]
 							},
 							"RemovedTags": {
-								"tagSetSourceFile": "",
 								"items": []
 							},
 							"Stats": [
@@ -320,11 +286,9 @@
 							"Scope": "Company",
 							"Requirements": null,
 							"AddedTags": {
-								"tagSetSourceFile": "",
 								"items": []
 							},
 							"RemovedTags": {
-								"tagSetSourceFile": "",
 								"items": []
 							},
 							"Stats": [
@@ -356,20 +320,18 @@
 							"Scope": "Company",
 							"Requirements": null,
 							"AddedTags": {
-								"tagSetSourceFile": "",
 								"items": [
 									"event_kellsrequest_complete2"
 								]
 							},
 							"RemovedTags": {
-								"tagSetSourceFile": "",
 								"items": []
 							},
 							"Stats": [
 								{
 									"typeString": "System.Int32",
 									"name": "Item.UpgradeDef.emod_armorslots_ferrosfibrous",
-									"value": "1",
+									"value": "2",
 									"set": false,
 									"valueConstant": null
 								},
@@ -390,11 +352,9 @@
 							"Scope": "Company",
 							"Requirements": null,
 							"AddedTags": {
-								"tagSetSourceFile": "",
 								"items": []
 							},
 							"RemovedTags": {
-								"tagSetSourceFile": "",
 								"items": []
 							},
 							"Stats": [
@@ -417,11 +377,9 @@
 			"Requirements": {
 				"Scope": "Company",
 				"RequirementTags": {
-					"tagSetSourceFile": "",
 					"items": []
 				},
 				"ExclusionTags": {
-					"tagSetSourceFile": "",
 					"items": []
 				},
 				"RequirementComparisons": []
@@ -449,20 +407,18 @@
 							"Scope": "Company",
 							"Requirements": null,
 							"AddedTags": {
-								"tagSetSourceFile": "",
 								"items": [
 									"event_kellsrequest_complete2"
 								]
 							},
 							"RemovedTags": {
-								"tagSetSourceFile": "",
 								"items": []
 							},
 							"Stats": [
 								{
 									"typeString": "System.Int32",
 									"name": "Item.HeatSinkDef.Gear_HeatSink_Generic_Double",
-									"value": "1",
+									"value": "5",
 									"set": false,
 									"valueConstant": null
 								}
@@ -487,20 +443,18 @@
 							"Scope": "Company",
 							"Requirements": null,
 							"AddedTags": {
-								"tagSetSourceFile": "",
 								"items": [
 									"event_kellsrequest_complete2"
 								]
 							},
 							"RemovedTags": {
-								"tagSetSourceFile": "",
 								"items": []
 							},
 							"Stats": [
 								{
 									"typeString": "System.Int32",
 									"name": "Item.UpgradeDef.emod_case",
-									"value": "1",
+									"value": "3",
 									"set": false,
 									"valueConstant": null
 								}
@@ -516,11 +470,9 @@
 			"Requirements": {
 				"Scope": "Company",
 				"RequirementTags": {
-					"tagSetSourceFile": "",
 					"items": []
 				},
 				"ExclusionTags": {
-					"tagSetSourceFile": "",
 					"items": []
 				},
 				"RequirementComparisons": []
@@ -548,13 +500,11 @@
 							"Scope": "Company",
 							"Requirements": null,
 							"AddedTags": {
-								"tagSetSourceFile": "",
 								"items": [
 									"event_kellsrequest_complete3"
 								]
 							},
 							"RemovedTags": {
-								"tagSetSourceFile": "",
 								"items": []
 							},
 							"Stats": null,
@@ -569,11 +519,9 @@
 			"Requirements": {
 				"Scope": "Company",
 				"RequirementTags": {
-					"tagSetSourceFile": "",
 					"items": []
 				},
 				"ExclusionTags": {
-					"tagSetSourceFile": "",
 					"items": []
 				},
 				"RequirementComparisons": []

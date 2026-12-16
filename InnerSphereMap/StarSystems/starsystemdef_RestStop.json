@@ -25,20 +25,17 @@
 			"planet_other_blackmarket",
 			"planet_other_pirate",
 			"planet_faction_locals"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"SupportedBiomes": [
 		"lunarVacuum",
 		"martianVacuum"
 	],
 	"MapRequiredTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MapExcludedTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"FuelingStation": true,
 	"JumpDistance": 2,

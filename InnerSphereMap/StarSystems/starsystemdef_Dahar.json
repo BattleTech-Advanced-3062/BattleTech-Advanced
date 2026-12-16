@@ -28,8 +28,7 @@
 			"planet_other_comstar",
 			"planet_other_starleague",
 			"planet_faction_davion"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"SupportedBiomes": [
 		"lunarVacuum",
@@ -37,12 +36,10 @@
 		"urbanHighTech"
 	],
 	"MapRequiredTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MapExcludedTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"FuelingStation": false,
 	"JumpDistance": 2,

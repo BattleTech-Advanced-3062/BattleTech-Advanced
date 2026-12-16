@@ -23,8 +23,7 @@
 			"planet_industry_mining",
 			"planet_industry_agriculture",
 			"planet_faction_davion"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"SupportedBiomes": [
 		"lunarVacuum",
@@ -32,12 +31,10 @@
 		"tundraFrozen"
 	],
 	"MapRequiredTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MapExcludedTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"FuelingStation": false,
 	"JumpDistance": 11,

@@ -16,8 +16,7 @@
 			"5thDonegalGuards",
 			"10thLyranGuards",
 			"unit_legal"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_hauptmann_HA1-OB",
 	"HeraldryID": null,
@@ -34,8 +33,7 @@
 		"Icon": "uixTxrIcon_hauptmann"
 	},
 	"RequiredToSpawnCompanyTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MinAppearanceDate": null,
 	"prefabOverride": null,

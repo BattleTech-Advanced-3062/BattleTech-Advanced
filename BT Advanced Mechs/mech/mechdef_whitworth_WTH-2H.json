@@ -28,8 +28,7 @@
 			"RaventhirsIronHand",
 			"2ndCanopianFusiliers",
 			"unit_legal"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_whitworth_WTH-2H",
 	"HeraldryID": null,
@@ -46,8 +45,7 @@
 		"Icon": "uixTxrIcon_whitworth"
 	},
 	"RequiredToSpawnCompanyTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MinAppearanceDate": null,
 	"prefabOverride": null,

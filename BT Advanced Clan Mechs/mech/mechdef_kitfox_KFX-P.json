@@ -12,8 +12,7 @@
 			"ClanJadeFalcon",
 			"unit_legal",
 			"unit_bracket_low"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_kitfox_KFX-P",
 	"HeraldryID": null,
@@ -30,8 +29,7 @@
 		"Icon": "uixTxrIcon_kitfox"
 	},
 	"RequiredToSpawnCompanyTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MinAppearanceDate": null,
 	"prefabOverride": null,

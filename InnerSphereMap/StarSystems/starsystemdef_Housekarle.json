@@ -23,8 +23,7 @@
 			"planet_other_comstar",
 			"planet_other_hub",
 			"planet_faction_liao"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"SupportedBiomes": [
 		"lunarVacuum",
@@ -32,12 +31,10 @@
 		"desertParched"
 	],
 	"MapRequiredTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MapExcludedTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"FuelingStation": true,
 	"JumpDistance": 7,

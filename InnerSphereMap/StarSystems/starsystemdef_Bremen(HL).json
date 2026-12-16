@@ -26,8 +26,7 @@
 			"planet_industry_research",
 			"planet_industry_manufacturing",
 			"planet_faction_hanse"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"SupportedBiomes": [
 		"polarFrozen",
@@ -35,12 +34,10 @@
 		"urbanHighTech"
 	],
 	"MapRequiredTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MapExcludedTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"FuelingStation": false,
 	"JumpDistance": 9,

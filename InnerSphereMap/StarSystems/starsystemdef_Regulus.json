@@ -32,8 +32,7 @@
 			"planet_other_hub",
 			"planet_factory",
 			"planet_faction_marik"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"SupportedBiomes": [
 		"jungleTropical",
@@ -41,12 +40,10 @@
 		"desertParched"
 	],
 	"MapRequiredTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MapExcludedTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"FuelingStation": true,
 	"JumpDistance": 3,

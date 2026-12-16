@@ -2,7 +2,7 @@
 	"Name": "CleverGirl",
 	"Enabled": true,
 	"Hidden": true,
-	"Version": "2.3.0",
+	"Version": "2.5.0",
 	"Description": "Provides little nudges for the AI",
 	"Author": "IceRaptor",
 	"Website": "https://github.com/IceRaptor/CleverGirl",
@@ -14,19 +14,5 @@
 	"OptionallyDependsOn": [
 		"Custom Ammo Categories",
 		"CustomComponents"
-	],
-	"Settings": {
-		"Debug": true,
-		"Trace": false,
-		"Profile": false,
-		"UseCBTBEMelee": true,
-		"Weights": {
-			"FriendlyDamageMulti": 2.0,
-			"PunchbotDamageMulti": 2.0,
-			"OneShotMinimumToHit": 0.4
-		},
-		"SimplifiedAmmoModeOperationThreshold": 40,
-		"AttemptReducingOverheatSolutions": true,
-		"RestrictFiringModeToFlyingTargets": []
-	}
+	]
 }

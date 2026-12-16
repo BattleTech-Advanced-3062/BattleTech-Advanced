@@ -82,8 +82,9 @@
 			"LaserInsulatorAttachable.{location}",
 			"LaserInsulatorSupported-SingleShot",
 			"LaserFCSSupported-SingleShot",
-			"WebbTCSupported-SingleShot"
-		],
-		"tagSetSourceFile": ""
+			"WebbTCSupported-SingleShot",
+			"QuirkSolitaireSupported-HeavyLargeLaser",
+			"QuirkWarhammerIICSupported-SingleShot"
+		]
 	}
 }

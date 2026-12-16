@@ -22,8 +22,7 @@
 			"planet_civ_periphery",
 			"planet_faction_sanctuaryalliance",
 			"planet_name_Jaivardhan"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"SupportedBiomes": [
 		"polarFrozen",
@@ -35,12 +34,10 @@
 		"lowlandsCoastal"
 	],
 	"MapRequiredTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MapExcludedTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"FuelingStation": false,
 	"JumpDistance": 7,

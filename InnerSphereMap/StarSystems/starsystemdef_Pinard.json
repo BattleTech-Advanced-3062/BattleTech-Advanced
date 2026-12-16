@@ -25,8 +25,7 @@
 			"planet_faction_taurian",
 			"planet_factory",
 			"planet_industry_electronics"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"SupportedBiomes": [
 		"highlandsSpring",
@@ -35,12 +34,10 @@
 		"tundraFrozen"
 	],
 	"MapRequiredTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MapExcludedTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"FuelingStation": true,
 	"JumpDistance": 6,

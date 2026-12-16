@@ -1,0 +1,39 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_union_structure_1",
+        "Name" : "Refreshed Bulkheads",
+        "Details" : "The <i>Union</i> is a surprisingly well-maintained vessel, despite its obvious age. Date stamps indicate this ship dates to the Second Succession War but despite that it's in very good shape. That said, the internal bulkheads definitely need some refreshing: cleaning, reinforcing, that sort of thing. No danger here but it's a good first step towards future upgrades.",
+        "Icon" : "uixSvgIcon_shipUpgrade_structure0"
+    },
+    "Illustration" : "uixTxrSpot_ArgoStructure0",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "STRUCTURE",
+    "AssignedCastDefId": "castDef_FarahDefault",
+    "AssignedCastDescription": "This ship has a lot of history, Commander. Did you know it was involved in Operation KILLING STROKE in the 2950s? Amazing.",
+    "RequiredModules" : {
+        "items" : [
+		],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 8,
+    "PurchaseCost" : 250000,
+    "AdditionalCost" : 350,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_structure1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+        
+    ],
+	"Actions" : [
+	]
+}

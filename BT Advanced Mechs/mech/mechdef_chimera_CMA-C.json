@@ -2,6 +2,7 @@
 	"MechTags": {
 		"items": [
 			"unit_release",
+            "unit_c3slave",
 			"unit_rarity_6",
 			"unit_mech",
 			"unit_innerspheremech",
@@ -25,8 +26,7 @@
 			"3rdNightStalkers",
 			"HouseKhulan",
 			"unit_legal"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_chimera_CMA-C",
 	"HeraldryID": null,
@@ -43,8 +43,7 @@
 		"Icon": "uixTxrIcon_chimera"
 	},
 	"RequiredToSpawnCompanyTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MinAppearanceDate": null,
 	"prefabOverride": null,

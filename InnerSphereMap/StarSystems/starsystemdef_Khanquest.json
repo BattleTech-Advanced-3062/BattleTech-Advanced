@@ -21,8 +21,7 @@
 			"planet_industry_chemicals",
 			"planet_other_newcolony",
 			"planet_faction_clangoliathscorpion"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"SupportedBiomes": [
 		"desertParched",
@@ -32,12 +31,10 @@
 		"jungleTropical"
 	],
 	"MapRequiredTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MapExcludedTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"FuelingStation": false,
 	"JumpDistance": 12,

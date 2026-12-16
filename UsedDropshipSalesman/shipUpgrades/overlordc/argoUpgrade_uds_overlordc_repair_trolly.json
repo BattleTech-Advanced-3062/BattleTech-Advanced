@@ -1,0 +1,44 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_overlordc_repair_trolly",
+        "Name" : "Internal Cargo Hauler",
+        "Details" : "Looks like the cargo movers that the <i>Overlord-C</i> is supposed to come with are just missing in action. Getting some replacements will help us move gear around the hangars much, much easier.",
+        "Icon" : "uixSvgIcon_shipUpgrade_refitharness"
+    },
+    "Illustration" : "uixTxrSpot_YangWorking",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "I promise we won't take the cargo haulers for a joyride. Probably. ...Ok, no promises, boss. I'll keep it to the hangar though.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_overlordc_structure_3",
+		    "argoUpgrade_uds_overlordc_power_3"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+
+    ],
+    "TechCost" : 24,
+    "PurchaseCost" : 800000,
+    "AdditionalCost" : 1000,
+    "Tags" : {
+        "items" : [
+            "uds_union_repair_trolly"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+        {
+            "typeString": "System.Int32",
+            "name": "MechTechSkill",
+            "value": 4,
+            "valueConstant": ""
+        }
+    ]
+}

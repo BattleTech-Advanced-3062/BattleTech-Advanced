@@ -1,0 +1,56 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_octopus_thrust_3",
+        "Name" : "Speed Demon Drives",
+        "Details" : "Yang knows a guy who is connected to the DropShip racing underground circuits. Through his connection we can get access to a set of high-powered drives that will exceed the <i>Octopus</i>'s normal thrust capacity. It's expensive and requires a lot of work to make possible but the speed would be incredible.",
+        "Icon" : "uixSvgIcon_shipUpgrade_drive2"
+    },
+    "Illustration" : "uixTxrSpot_EngineeringInnards",
+    "Location" : "ENGINEERING",
+    "shipUpgradeCategoryID" : "DRIVE_SYSTEM",
+    "AssignedCastDefId": "castDef_FarahDefault",
+    "AssignedCastDescription": "I'll be honest, I'm actually excited about this deal. These engines look like real beauties, better than anything this class of ship normally mounts.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_octopus_power_3",
+            "argoUpgrade_uds_octopus_structure_2",
+            "argoUpgrade_uds_octopus_thrust_2"
+		],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 10,
+    "PurchaseCost" : 300000,
+    "AdditionalCost" : 900,
+    "Tags" : {
+        "items" : [
+            "uds_octopus_thrust_3"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Single",
+			"name" : "DriveTravelMultiplier",
+			"value" : 0.7,
+			"set" : true,
+			"valueConstant" : ""
+		},
+		{
+			"typeString" : "System.Single",
+			"name" : "DriveTravelMultiplier_Display",
+			"value" : 20,
+			"set" : true,
+			"valueConstant" : ""
+		} 		
+    ],
+	"Actions" : [
+
+	]
+}

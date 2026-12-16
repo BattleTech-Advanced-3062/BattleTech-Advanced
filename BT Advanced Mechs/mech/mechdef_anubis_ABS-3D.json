@@ -14,8 +14,7 @@
 			"11thAvalonHussars",
 			"FederatedFreemen",
 			"unit_legal"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_anubis_ABS-3D",
 	"HeraldryID": null,
@@ -32,8 +31,7 @@
 		"Icon": "uixTxrIcon_anubis"
 	},
 	"RequiredToSpawnCompanyTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MinAppearanceDate": null,
 	"prefabOverride": null,

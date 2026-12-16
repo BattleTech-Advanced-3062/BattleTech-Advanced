@@ -30,9 +30,9 @@
 			"planet_other_hub",
 			"planet_other_blackmarket",
 			"planet_factory_restricted",
+			"planet_staryard",
 			"planet_faction_clannovacat"
 		],
-		"tagSetSourceFile": ""
 	},
 	"SupportedBiomes": [
 		"lunarVacuum",
@@ -41,11 +41,9 @@
 	],
 	"MapRequiredTags": {
 		"items": [],
-		"tagSetSourceFile": ""
 	},
 	"MapExcludedTags": {
 		"items": [],
-		"tagSetSourceFile": ""
 	},
 	"FuelingStation": false,
 	"JumpDistance": 6,

@@ -52,8 +52,7 @@
 			"BountyHunterAssociates",
 			"BlackWidowCompany",
 			"unit_legal"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_clint_CLNT-2-4U",
 	"HeraldryID": null,
@@ -70,8 +69,7 @@
 		"Icon": "uixTxrIcon_clint"
 	},
 	"RequiredToSpawnCompanyTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MinAppearanceDate": null,
 	"prefabOverride": null,

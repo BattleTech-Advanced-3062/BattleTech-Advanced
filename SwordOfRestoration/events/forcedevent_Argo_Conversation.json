@@ -1,0 +1,165 @@
+{
+    "Description" : {
+        "Id" : "forcedevent_Argo_Conversation",
+        "Name" : "The Final Prize",
+        "Details" : "\"You asked to speak with me, Lady Arano?\" Kamea's image flickers on the holoscreen but you're sure you can make out a smile. \"That I did, Commander. After all that you have done for me and my realm, it felt only right to reward you with something more than recognition or even BattleMechs. Lady Centrella has made something available to the Aurigan Reach that I felt would be better off in your capable hands. The details should be flowing onto your viewscreen now.\" Indeed, they were. An almost one-of-a-kind DropShip, it seems, the same class as the <i>Scheria</i> that you liberated during the Restoration in fact. This one is called the <i>Argo</i>. \"The Canopians found this vessel drifting in the depths of space in their territory and have been quietly rehabilitating it during the Restoration campaign, intending it to be my flagship. However, I feel I am more suited to governing from Coromodir and so wish to pass this ship on to you. What do you say, Commander {COMMANDER.LastName}?\"
+
+        \r\n\r\n<b><color=#F79232>Initial Mech and Vehicle Storage:</color></b> 18 BattleMechs, 18 Combat Vehicles
+
+        \r\n\r\n<b><color=#F79232>Maximum Mech and Vehicle Storage:</color></b> 54 BattleMechs, 18 Combat Vehicles
+
+        \r\n\r\n<b><color=#F79232>Starting Maximum Deployment Tonnage:</color></b> 1000 tons
+
+        \r\n\r\n<b><color=#F79232>Upgraded Maxium Deployment Tonnage:</color></b> 1600 tons
+
+        \r\n\r\n<b><color=#F79232>Deployment Drop Slots:</color></b> 12 Mech/Tank Slots, divided into two Forces of 6 slots each, and 4 Tank Only slots arranged in a single Lance of 4 slots.
+
+        \r\n\r\n<b><color=#F79232>Initial MechWarrior Berths:</color></b> 12
+
+        \r\n\r\n<b><color=#F79232>Maximum MechWarrior Berths:</color></b> 36
+
+        \r\n\r\n<b><color=#F79232>Base Monthly Upkeep Cost:</color></b> 245,000 C-Bills
+
+        \r\n\r\n<b><color=#F79232>Purchase Price:</color></b> None, the <i>Argo</i> is a gift.
+
+        \r\n\r\nHaving reviewed the <i>Argo</i>'s stats, you raise your head to look Lady Arano in the eye before telling her your decision.",
+        "Icon" : "uixTxrSpot_UnidentifiedObject.png"
+    },
+    "Scope" : "MechWarrior",
+    "Weight" : 0,
+    "Requirements" : {
+        "Scope" : "Company",
+            "RequirementTags" : {
+                "items" : []
+            },
+            "ExclusionTags" : {
+                "items" : []
+            },
+        "RequirementComparisons" : []
+    },
+    "AdditionalRequirements" : [],
+    "AdditionalObjects" : [],
+    "Options" : [
+        {
+            "Description" : {
+                "Id" : "outcome_0",
+                "Name" : "Accept the Argo.",
+                "Details" : "",
+                "Icon" : null
+            },
+            "RequirementList" : [
+                {
+                    "Scope" : "Company",
+                    "RequirementTags" : {
+                        "items" : []
+                    },
+                    "ExclusionTags" : {
+                        "items" : []
+                    },
+                    "RequirementComparisons" : []
+                }
+            ],
+            "ResultSets" : [
+                {
+                    "Description" : {
+                        "Id" : "outcome_0_0",
+                        "Name" : "Gain the dropship.",
+                        "Details" : "It doesn't even take a moment to know what the right move here is. \"Lady Arano, I'd be honored to accept this princely gift. You have my sincerest thanks for your generosity.\" She laughs, a melodious sound that you've very rarely heard in your long campaign together. \"Even after all we've been through, {COMMANDER.FirstName}, you're still treating me like a princess instead of a fellow MechWarrior. I might be the ruler of the Reach once again but I'm still just a MechWarrior at heart.\" You laugh as well, \"Alright, alright, thanks Kamea. It's quite a nice looking ship, it'll make a great home for the crew. They'll miss having you on the ship with them, you know, a few of the MechWarriors might just have had a crush on you.\" The ruler of the Reach smiles and clears the air with a wave of her hand. \"That's just normal MechWarrior behavior whenever nobles are around for too long. It's time we went our separate ways, you and I, but just know that you've got a home here anytime you want to settle down.\" You nod in recognition.
+
+                        \r\n\r\n\"Goodbye, Kamea.\" She smiles, one last time. \"You too, {COMMANDER.FirstName}.\"
+
+                        \r\n\r\n<b><color=#F79232>Your new DropShip will arrive in one day. If you have too many active BattleMechs or Combat Vehicles to fit into the new DropShip's available hangars, you will be prompted to store things every day until your forces can fit into the new ship. This also applies to MechWarriors, if you have too many MecHWarriors to fit into the new Barracks size you will need to fire some until you get to the new Barracks size.</color></b>",
+                        "Icon" : null
+                    },
+                    "Weight" : 100,
+                    "Results" : [
+                        {
+                            "Scope" : "Company",
+                            "Requirements" : null,
+                            "AddedTags" : {
+                                "items" : [],
+                                "tagSetSourceFile" : ""
+                            },
+                            "RemovedTags" : {
+                                "items" : [],
+                                "tagSetSourceFile" : ""
+                            },
+                            "Stats" : [
+                                {
+                                    "typeString" : "System.String",
+                                    "name" : "UDS_CURRENT_DROPSHIP",
+                                    "value" : "argo",
+                                    "set" : true,
+                                    "valueConstant" : null
+                                }
+                            ],
+                            "Actions" : null,
+                            "ForceEvents" : null,
+                            "TemporaryResult" : false,
+                            "ResultDuration" : 0
+                        }
+                    ]
+                }
+            ],
+            "Requirements" : {
+                "Scope" : "Company",
+                "RequirementTags" : {
+                    "items" : []
+                },
+                "ExclusionTags" : {
+                    "items" : []
+                },
+                "RequirementComparisons" : []
+            }
+        },
+        {
+            "Description" : {
+                "Id" : "outcome_1",
+                "Name" : "Politely decline the Argo.",
+                "Details" : "",
+                "Icon" : null
+            },
+            "RequirementList" : [
+                {
+                    "Scope" : "Company",
+                    "RequirementTags" : {
+                        "items" : []
+                    },
+                    "ExclusionTags" : {
+                        "items" : []
+                    },
+                    "RequirementComparisons" : []
+                }
+            ],
+            "ResultSets" : [
+                {
+                    "Description" : {
+                        "Id" : "outcome_1_1",
+                        "Name" : "no acceptance.",
+                        "Details" : "You look Lady Arano in the eye and shake your head. \"I appreciate your offer, Lady Arano, but I can't accept a gift of this magnitude. Besides, the Magistracy intended it as <i>your</i> flagship, not mine, perhaps you'd be better off taking their gift as intended?\" Kamea frowns for a moment but ultimately gains her composure. \"I don't agree with your assessment, Commander, but I'll respect your decision. Best of luck to you out there in the black, I suspect you'll need it in your future endeavors.\" As the comm connection dies, you look out a window at the distant stars and wonder if you've made the right decision.",
+                        "Icon" : null
+                    },
+                    "Weight" : 100,
+                    "Results" : []
+                }
+            ],
+            "Requirements" : {
+                "Scope" : "Company",
+                "RequirementTags" : {
+                    "items" : []
+                },
+                "ExclusionTags" : {
+                    "items" : []
+                },
+                "RequirementComparisons" : []
+            }
+        }
+    ],
+    "PublishState" : "PUBLISHED",
+    "ValidationState" : "UNTESTED",
+    "EventType" : "NORMAL",
+    "OneTimeEvent" : true,
+    "Tags" : {
+        "items" : []
+    }
+}

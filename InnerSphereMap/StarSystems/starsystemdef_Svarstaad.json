@@ -24,8 +24,7 @@
 			"planet_industry_agriculture",
 			"planet_industry_manufacturing",
 			"planet_faction_clanwolf"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"SupportedBiomes": [
 		"lunarVacuum",
@@ -33,12 +32,10 @@
 		"highlandsFall"
 	],
 	"MapRequiredTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MapExcludedTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"FuelingStation": false,
 	"JumpDistance": 9,

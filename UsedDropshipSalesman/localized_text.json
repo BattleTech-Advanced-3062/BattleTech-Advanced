@@ -1,0 +1,41 @@
+{
+    "UI_Elements" : {
+        "COMBAT_COMMAND_BLOCK_LABEL" : "Dropship Command",
+        "WORK_ORDER_ENTRY_DESC" : "{0}",
+        "UPGRADE_BLOCKED_REASON_SHIP_UPGRADE" : "Pending ship upgrade",
+        "UPGRADE_BLOCKED_REASON_HANGAR_LIMIT" : "New dropship hangar {0} limit is {1}, there are {2} units active or readying.",
+        "UPGRADE_BLOCKED_REASON_BERTH_LIMIT" :  "New dropship berth limit is {0}, but there are {1} active pilots.",
+        "UPGRADE_FAILED_PREAMBLE" : "Your dropship cannot be changed until you resolve the following issues:\n",
+        "UPGRADE_FAILED_DESC" : "\n\nCancel active ship upgrades or readying mechs in the timeline view from the main screen. Store active units or cancel reading actions to reduce the hangar count to match the new dropship. Dismiss pilots that exceed the berth limit on the new dropship. \nDo not navigate away from the current star system until you resolve these actions. This dialog will repeat each day until the conditions are cleared.\n<b>You cannot cancel the dropship upgrade.</b>",
+        "UPGRADE_FAILED_LABEL" : "Dropship Upgrade Failed",
+        "AAR_LANDING_FEES_DESC" : "Dropship Landing Fees",
+        "CAPTAINS_QUARTERS_DROPSHIP_OPERATING_COSTS" : "{0} Upkeep Costs",
+        "CAPTAINS_QUARTERS_SHIP_UPGRADE_PREFIX" : "SHIPUPGRADE: {0}"
+    },
+    "UpgradeDescs_Stats" : {
+        "UDS_COMBAT_BTN_1_ABILITYDEF_ID" : "Dropship Command 1",
+        "UDS_COMBAT_BTN_2_ABILITYDEF_ID" : "Dropship Command 2",
+        "UDS_COMBAT_BTN_3_ABILITYDEF_ID" : "Dropship Command 3",
+        "UDS_COMBAT_BTN_4_ABILITYDEF_ID" : "Dropship Command 4"
+    },
+    "UpgradeDescs_Abilities" : {
+        "AbilityDefCMD_UDS_Art_Longtom_AP" : "Grants an artillery strike from a Longtom artillery piece. Each unit in the target area will suffer 3 strikes from an AC/20 to random locations.",
+        "AbilityDefCMD_UDS_Art_Longtom_Cluster" : "Grants an artillery strike from a Longtom artillery piece. Each unit in the target area will suffer 6 strikes from an SRM6 to random locations.",
+        "AbilityDefCMD_UDS_Art_Longtom_HE" : "Grants an artillery strike from a Longtom artillery piece. Each unit in the target area will suffer 5 strikes from an AC/10 to random locations.",
+
+        "AbilityDefCMD_UDS_Art_Sniper_AP" : "Grants an artillery strike from a Sniper artillery piece. Each unit in the target area will suffer 1 strikes from an AC/20 and 2 from an AC/10 to random locations.",
+        "AbilityDefCMD_UDS_Art_Sniper_Cluster" : "Grants an artillery strike from a Sniper artillery piece. Each unit in the target area will suffer 4 strikes from an SRM4 to random locations.",
+        "AbilityDefCMD_UDS_Art_Sniper_HE" : "Grants an artillery strike from a Sniper artillery piece. Each unit in the target area will suffer 5 strikes from an AC/5 to random locations.",
+
+        "AbilityDefCMD_UDS_Art_Thumper_AP" : "Grants an artillery strike from a Thumper artillery piece. Each unit in the target area will suffer 1 strikes from an AC/10 and 2 from an AC/5 to random locations.",
+        "AbilityDefCMD_UDS_Art_Thumper_Cluster" : "Grants an artillery strike from a Thumper artillery piece. Each unit in the target area will suffer 6 strikes from an SRM4 to random locations.",
+        "AbilityDefCMD_UDS_Art_Thumper_HE" : "Grants an artillery strike from a Thumper artillery piece. Each unit in the target area will suffer 5 strikes from an AC/2 to random locations.",
+
+        "AbilityDefCMD_UDS_Strafe_Light" : "Grants a strafing run from a Centurion aerofighter. Will attack each targeted unit with 3 Medium Lasers.",
+        "AbilityDefCMD_UDS_Strafe_Medium" : "Grants a strafing run from a Shilone aerofighter. Will attack each targeted unit with 1 Large Laser, 1 LRM-20, and 2 Medium Lasers.",
+        "AbilityDefCMD_UDS_Strafe_Heavy" : "Grants a strafing run from an Eisensturm aerofighter. Will attack each targeted unit with 2 Gauss Rifles, 2 Large Lasers, and 2 Medium Pulse Lasers.",
+
+        "AbilityDefCMD_UDS_Art_Satellite_Ping_Medium" : "Grants a satellite ping that reveals a 200 meter wide area of the map for one round. Does not reveal the details of any units revealed this way. Using this ability does not end the turn.",
+        "AbilityDefCMD_UDS_Art_Satellite_Ping_Small" : "Grants a satellite ping that reveals a 100 meter wide area of the map for one round. Does not reveal the details of any units revealed this way. Any units revealed this way receive a debuff to their accuracy for the round. Using this ability does not end the turn."
+    }
+}

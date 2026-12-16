@@ -1,0 +1,18 @@
+{
+    "Name": "MultiTasker",
+    "Enabled": true,
+    "Hidden": true,
+    "Version": "1.0.0",
+    "Description": "Allows for various levels of parallel mech repair.",
+    "Author": "LtShade",
+    "Website": "https://github.com/LtShade/MultiTasker",
+    "Contact": "Discord: ltshade",
+    "DLL": "MultiTasker.dll",
+    "DLLEntryPoint" : "MultiTasker.Mod.Init",
+    "DependsOn" : ["JwTweaks" ],
+    "ConflictsWith" : ["RepairBays"],
+    "CustomResourceTypes": [ ],
+    "Manifest" : [ 
+        { "Type": "SimGameStatDescDef", "Path": "simGameStatDesc", "AddToDB": true }
+    ]
+}

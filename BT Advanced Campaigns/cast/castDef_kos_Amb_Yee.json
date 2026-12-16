@@ -1,0 +1,21 @@
+{
+	"id": "castDef_kos_Amb_Yee",
+	"internalName": "kos_Amb_Yee",
+	"firstName": "",
+	"lastName": "Yee",
+	"callsign": "",
+	"rank": "Ambassador",
+	"gender": "Female",
+	"factionID": "Steiner",
+	"sgCharType": "UNSET",
+	"showRank": false,
+	"showFirstName": false,
+	"showCallsign": false,
+	"showLastName": true,
+	"localizeName": true,
+	"defaultEmotePortrait": {
+		"emote": "Default",
+		"portraitAssetPath": "../../Mods/BT Advanced Campaigns/sprite/Amb_Yee.png"
+	},
+	"emotePotraitList": []
+}

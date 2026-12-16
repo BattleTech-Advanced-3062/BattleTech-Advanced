@@ -1,0 +1,51 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_broadsword_thrust_1",
+        "Name" : "Drive Cleanup",
+        "Details" : "The <i>Broadsword</i>'s drive is functional but has seen better days, much like the rest of the old bird. Some basic repairs could help restore some thrust capacity, though it probably won't be the last upgrade we can make to the drive.",
+        "Icon" : "uixSvgIcon_shipUpgrade_drive0"
+    },
+    "Illustration" : "uixTxrSpot_ArgoDrive0",
+    "Location" : "ENGINEERING",
+    "shipUpgradeCategoryID" : "DRIVE_SYSTEM",
+    "AssignedCastDefId": "castDef_FarahDefault",
+    "AssignedCastDescription": "This is really a dedicated deep cleaning more than anything else, Commander, don't expect a miracle.",
+    "RequiredModules" : {
+        "items" : [
+                "argoUpgrade_uds_broadsword_power_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [],
+    "TechCost" : 6,
+    "PurchaseCost" : 45000,
+    "AdditionalCost" : 100,
+    "Tags" : {
+        "items" : [
+            "uds_broadsword_thrust_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+        {
+            "typeString" : "System.Single",
+            "name" : "DriveTravelMultiplier",
+            "value" : 0.9,
+            "set" : true,
+            "valueConstant" : ""
+        },
+        {
+            "typeString" : "System.Single",
+            "name" : "DriveTravelMultiplier_Display",
+            "value" : 5,
+            "set" : true,
+            "valueConstant" : ""
+        }
+    ],
+    "Actions" : [
+    ]
+}

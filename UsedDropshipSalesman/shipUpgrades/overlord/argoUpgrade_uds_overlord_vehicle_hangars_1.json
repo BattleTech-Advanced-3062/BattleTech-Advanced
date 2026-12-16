@@ -1,0 +1,43 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_overlord_vehicle_hangars_1",
+        "Name" : "Vehicle Hangar Expansion",
+        "Details" : "The <i>Overlord</i> was designed as a 'Mech carrier but it's also got some space for combat vehicles. We've got a decent spread of space already but it wouldn't be too hard to open up some more vehicle cubicles.",
+        "Icon" : "vee-a3"
+    },
+    "Illustration" : "uixTxrSpot_MechBay",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "You know me boss, I'd <i>never</i> say tanks are important, but if you want more of 'em then I got space for 'em.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_overlord_structure_2",
+		    "argoUpgrade_uds_overlord_power_2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+
+    ],
+    "TechCost" : 20,
+    "PurchaseCost" : 650000,
+    "AdditionalCost" : 1500,
+    "Tags" : {
+        "items" : [
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "UDS_ADDITIONAL_HANGARS_vehicle_bays",
+			"value" : 6,
+			"valueConstant" : ""
+		}
+    ]
+}

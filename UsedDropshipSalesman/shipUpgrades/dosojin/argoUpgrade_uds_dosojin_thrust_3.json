@@ -1,0 +1,56 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_dosojin_thrust_3",
+        "Name" : "Accelerated Drive Controllers",
+        "Details" : "The drives are doing well so far, but the controllers could use a refresh. Using some of Yang's connections, we can get access to some purpose-built controllers for these specific drive models which should eke out some additional thrust. It won't be much more but it'll be better than what we've currently got.",
+        "Icon" : "uixSvgIcon_shipUpgrade_drive2"
+    },
+    "Illustration" : "uixTxrSpot_EngineeringInnards",
+    "Location" : "ENGINEERING",
+    "shipUpgradeCategoryID" : "DRIVE_SYSTEM",
+    "AssignedCastDefId": "castDef_FarahDefault",
+    "AssignedCastDescription": "It's not every day that you get to have superior drive controllers, I'll relish this chance to upgrade the drives to their limits, Commander.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_dosojin_power_2",
+            "argoUpgrade_uds_dosojin_structure_1",
+            "argoUpgrade_uds_dosojin_thrust_2"
+		],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 10,
+    "PurchaseCost" : 300000,
+    "AdditionalCost" : 900,
+    "Tags" : {
+        "items" : [
+            "uds_dosojin_thrust_3"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Single",
+			"name" : "DriveTravelMultiplier",
+			"value" : 0.75,
+			"set" : true,
+			"valueConstant" : ""
+		},
+		{
+			"typeString" : "System.Single",
+			"name" : "DriveTravelMultiplier_Display",
+			"value" : 25,
+			"set" : true,
+			"valueConstant" : ""
+		} 		
+    ],
+	"Actions" : [
+
+	]
+}

@@ -6,6 +6,7 @@
 			"unit_assault",
 			"unit_indirectFire",
 			"unit_release",
+            "unit_c3master",
 			"unit_rarity_6",
 			"unit_dlc",
 			"unit_role_sniper",
@@ -118,8 +119,7 @@
 			"SelfEmployed",
 			"FlakJackals",
 			"unit_legal"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_cyclops_CP-11-C",
 	"Description": {

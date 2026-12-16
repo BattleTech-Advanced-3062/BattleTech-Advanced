@@ -28,8 +28,7 @@
 			"BountyHunterAssociates",
 			"BlackWidowCompany",
 			"unit_legal"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_victor_VTR-12R",
 	"HeraldryID": null,
@@ -46,8 +45,7 @@
 		"Icon": "uixTxrIcon_victor"
 	},
 	"RequiredToSpawnCompanyTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MinAppearanceDate": null,
 	"prefabOverride": null,

@@ -1,0 +1,30 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_union_history",
+        "Name" : "Union History",
+        "Details" : "This \"upgrade\" simply details the fictional history of this specific <i>Union</i>. It has no mechanical effect and is purely for player enjoyment. \r\n\r\n<b><color=#F79232>Original Ship Name:</color></b> <i>Blackbeard</i>\r\n\r\n<b><color=#F79232>Original Ship Introduction Date:</color></b> 2922\r\n\r\n<b><color=#F79232>First Conflict:</color></b> Operation KILLING STROKE.\r\n\r\n<b><color=#F79232>Most Recent Prior Owner:</color></b> The Carson's Renegades mercenary command.\r\n\r\n<b><color=#F79232>Biographical Information:</color></b> The <i>Blackbeard</i> dates to the early 2900s where it was constructed in the Free Worlds League. Its first notable military service was in Thaddeus Marik's ill-fated Operation KILLING STROKE, which was among the most expensive and simultaneously least effective military operations the FWL ever engaged in. AFter KILLING STROKE, the <i>Blackbeard</i> ended up in the hands of Carson's Renegades, a mercenary unit that was hired for KILLING STROKE. It served in the mercenary command for the following 130 years, where it was eventually sold in 3059 as the Renegades ran low of funds and could no longer operate the vessel. From there, it was eventually purchased by the Commander for their own use.",
+        "Icon" : "uixSvgIcon_shipUpgrade_library"
+    },
+    "Illustration" : "uixTxrSpot_ComputerScreen",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_bloodydoves",
+    "AssignedCastDescription": "I hope you enjoy this brief look at your <i>Leopard</i>'s fictional history!",
+    "RequiredModules" : {
+        "items" : [],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [],
+    "TechCost" : 0,
+    "PurchaseCost" : 0,
+    "AdditionalCost" : 0,
+    "Tags" : {
+        "items" : [],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : []
+}

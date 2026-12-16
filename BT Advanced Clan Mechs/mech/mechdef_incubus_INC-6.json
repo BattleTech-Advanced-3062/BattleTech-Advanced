@@ -11,8 +11,7 @@
 			"CWEpsilonGalaxy",
 			"unit_legal",
 			"unit_role_sniper"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_incubus_INC-6",
 	"HeraldryID": null,
@@ -29,8 +28,7 @@
 		"Icon": "uixTxrIcon_incubus"
 	},
 	"RequiredToSpawnCompanyTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MinAppearanceDate": null,
 	"prefabOverride": null,

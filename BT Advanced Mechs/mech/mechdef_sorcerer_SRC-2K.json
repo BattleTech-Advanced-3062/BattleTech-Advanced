@@ -11,8 +11,7 @@
 			"Kurita",
 			"1stSwordOfLight",
 			"unit_legal"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_sorcerer_SRC-2K",
 	"HeraldryID": null,
@@ -29,8 +28,7 @@
 		"Icon": "uixTxrIcon_sorcerer"
 	},
 	"RequiredToSpawnCompanyTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MinAppearanceDate": null,
 	"prefabOverride": null,

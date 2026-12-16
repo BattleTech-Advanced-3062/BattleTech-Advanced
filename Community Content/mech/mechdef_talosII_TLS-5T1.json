@@ -20,8 +20,7 @@
 			"AuriganRestoration",
 			"MacksMercs",
 			"unit_legal"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_talosII_TLS-5T1",
 	"HeraldryID": null,
@@ -38,8 +37,7 @@
 		"Icon": "uixTxrIcon_talos"
 	},
 	"RequiredToSpawnCompanyTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MinAppearanceDate": null,
 	"prefabOverride": null,

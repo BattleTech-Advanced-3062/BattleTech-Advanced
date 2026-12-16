@@ -14,8 +14,7 @@
 			"unit_gladiator",
 			"SolarisVIIMercLeague",
 			"unit_legal"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_sentinel_STN-SB",
 	"HeraldryID": null,
@@ -32,8 +31,7 @@
 		"Icon": "uixTxrIcon_sentinel"
 	},
 	"RequiredToSpawnCompanyTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MinAppearanceDate": null,
 	"prefabOverride": null,

@@ -1,0 +1,50 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_vengeance_aerospace_bay1_4",
+        "Name" : "ASF Bay 1 - Heavy Aerofighters",
+        "Details" : "We can upgrade ASF Bay 1 with some Heavy Aerospace Fighters, in this case, an Eisensturm.\r\n\r\n<b><color=#F79232>Enables an aerospace strafing run on missions, activatable in combat via a command card at the top of the screen. You can call in 1 strafe per mission. The strike takes 4 initiative phases to land.</color></b>\n\n <b><color=#e51717>This upgrade is exclusionary with ASF Bay 1 - Light Aerofighters and ASF Bay 1 - Medium Aerofighters, you can only have one of these upgrades.</color></b>",
+        "Icon" : "aerospace-pilot"
+    },
+    "Illustration" : "uixTxrSpot_UnidentifiedObject",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_SumireDefault",
+    "AssignedCastDescription": "The Eisensturm is as good as it gets in terms of aerospace fighters we have reasonable access to, Commander. They have incredible firepower and are extremely powerful. They're slow and can't realistically wheel around multiple times per engagement but that one strafe is probably enough to destroy almost anything we'll face.",
+    "RequiredModules" : {
+        "items" : [	
+            "argoUpgrade_uds_vengeance_aerospace_bay1_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        {
+            "ExclusionTags" : {
+                "items" : [
+                    "uds_vengeance_aerospace_purchased_1"
+                ]
+            }
+        }
+    ],
+    "TechCost" : 15,
+    "PurchaseCost" : 1800000,
+    "AdditionalCost" : 15000,
+    "Tags" : {
+        "items" : [
+            "uds_vengeance_aerospace_purchased_1",
+            "uds_aerospace_crew_onboard"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.String",
+			"name" : "UDS_COMBAT_BTN_1_ABILITYDEF_ID",
+			"value" : "AbilityDefCMD_UDS_Strafe_Heavy",
+			"valueConstant" : ""
+		}        
+    ]
+}

@@ -14,8 +14,7 @@
 			"ClanJadeFalcon",
 			"unit_legal",
 			"unit_bracket_med"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_hellbringer_HBR-P",
 	"HeraldryID": null,
@@ -32,8 +31,7 @@
 		"Icon": "uixTxrIcon_hellbringer"
 	},
 	"RequiredToSpawnCompanyTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MinAppearanceDate": null,
 	"prefabOverride": null,

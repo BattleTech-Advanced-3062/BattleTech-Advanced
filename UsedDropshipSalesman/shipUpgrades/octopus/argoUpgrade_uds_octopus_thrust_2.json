@@ -1,0 +1,55 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_octopus_thrust_2",
+        "Name" : "Refurbished Fusion Linkages",
+        "Details" : "The \"new\" drives are working fine, better than expected even, but they're slow at receiving power from the core. We need new linkages to better regulate the power flow, that'd get us back to the <i>Octopus</i>'s original speed profile.",
+        "Icon" : "uixSvgIcon_shipUpgrade_drive1"
+    },
+    "Illustration" : "uixTxrSpot_EngineeringInnards",
+    "Location" : "ENGINEERING",
+    "shipUpgradeCategoryID" : "DRIVE_SYSTEM",
+    "AssignedCastDefId": "castDef_FarahDefault",
+    "AssignedCastDescription": "It's a little unclear on how well this'll work but my simulations indicate that the ship will be back to its original thrust capacity with the new linkages and might even have room to improve further.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_octopus_power_2",
+            "argoUpgrade_uds_octopus_thrust_1"
+		],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 10,
+    "PurchaseCost" : 200000,
+    "AdditionalCost" : 600,
+    "Tags" : {
+        "items" : [
+            "uds_octopus_thrust_2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Single",
+			"name" : "DriveTravelMultiplier",
+			"value" : 0.85,
+			"set" : true,
+			"valueConstant" : ""
+		},
+		{
+			"typeString" : "System.Single",
+			"name" : "DriveTravelMultiplier_Display",
+			"value" : 15,
+			"set" : true,
+			"valueConstant" : ""
+		} 		
+    ],
+	"Actions" : [
+
+	]
+}

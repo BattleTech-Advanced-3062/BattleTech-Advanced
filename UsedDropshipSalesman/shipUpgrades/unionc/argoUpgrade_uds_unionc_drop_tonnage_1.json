@@ -1,0 +1,42 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_unionc_drop_tonnage_1",
+        "Name" : "Drop Computer Upgrade",
+        "Details" : "The <i>Union-C</i>'s drop computer calculation algorithms are fairly limited and are holding our drop potential back. If we can upgrade the computer then we should be able to manage heavier combat drops.",
+        "Icon" : "weight"
+    },
+    "Illustration" : "uixTxrSpot_YangWorking",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "Not what you expected from ol' Yang, huh Commander? That's right, I know my computers too, it's not just Farah who's the code jockey around here! Uh... maybe don't tell her I said that, though.",
+    "RequiredModules" : {
+        "items" : [
+
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+
+    ],
+    "TechCost" : 8,
+    "PurchaseCost" : 175000,
+    "AdditionalCost" : 300,
+    "Tags" : {
+        "items" : [
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "UDS_ADDTIONAL_DROP_TONNAGE",
+			"value" : 200,
+			"valueConstant" : ""
+		}
+    ]
+}

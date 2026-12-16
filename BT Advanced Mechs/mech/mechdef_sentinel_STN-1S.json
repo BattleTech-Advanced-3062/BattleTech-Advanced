@@ -25,8 +25,7 @@
 			"2ndFreeWorldsGuards",
 			"30thMarikMilitia",
 			"unit_legal"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_sentinel_STN-1S",
 	"HeraldryID": null,
@@ -43,8 +42,7 @@
 		"Icon": "uixTxrIcon_sentinel"
 	},
 	"RequiredToSpawnCompanyTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MinAppearanceDate": null,
 	"prefabOverride": null,

@@ -6,6 +6,7 @@
 			"unit_innerspheremech",
 			"unit_assault",
 			"unit_release",
+            "unit_c3master",
 			"unit_rarity_6",
 			"unit_ready",
 			"unit_lance_tank",
@@ -95,8 +96,7 @@
 			"SelfEmployed",
 			"FlakJackals",
 			"unit_legal"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_atlas_AS7-CM",
 	"HeraldryID": null,

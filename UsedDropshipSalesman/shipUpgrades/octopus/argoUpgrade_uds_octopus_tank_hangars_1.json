@@ -1,0 +1,43 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_octopus_tank_hangars_1",
+        "Name" : "Expanding Tank Storage",
+        "Details" : "Ironically, despite being a salvage and tug ship, the <i>Octopus</i> has a decent amount of little crevasses to cram a combat vehicle into. With some clever rerouting we could squeeze a couple more tanks in here somewhere.",
+        "Icon" : "vee-a3"
+    },
+    "Illustration" : "uixTxrSpot_MechBay",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "It's not quite the best I can do, but it's the best I can do for now, Commander.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_octopus_structure_1",
+            "argoUpgrade_uds_octopus_power_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 12,
+    "PurchaseCost" : 185000,
+    "AdditionalCost" : 250,
+    "Tags" : {
+        "items" : [
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "UDS_ADDITIONAL_HANGARS_vehicle_bays",
+			"value" : 2,
+			"valueConstant" : ""
+		}
+    ]
+}

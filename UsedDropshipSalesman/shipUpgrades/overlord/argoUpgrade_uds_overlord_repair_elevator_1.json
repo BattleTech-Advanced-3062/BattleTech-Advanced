@@ -1,0 +1,44 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_overlord_repair_elevator_1",
+        "Name" : "Mech Hangar Elevator",
+        "Details" : "The <i>Overlord</i> has an access elevator in the hangars that would allow for accelerated refit times if we put it back into operation. Just need to get it hooked back up and make sure it's safe and secure.",
+        "Icon" : "uixSvgIcon_shipUpgrade_automation"
+    },
+    "Illustration" : "uixTxrSpot_YangWorking",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "It ain't gonna be a pretty rebuild but getting it into working order would be a great help, boss. Say the word and my team will get to work.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_overlord_structure_2",
+		    "argoUpgrade_uds_overlord_power_2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+
+    ],
+    "TechCost" : 18,
+    "PurchaseCost" : 450000,
+    "AdditionalCost" : 500,
+    "Tags" : {
+        "items" : [
+            "uds_overlord_repair_elevator_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+        {
+            "typeString": "System.Int32",
+            "name": "MechTechSkill",
+            "value": 2,
+            "valueConstant": ""
+        }        
+    ]
+}

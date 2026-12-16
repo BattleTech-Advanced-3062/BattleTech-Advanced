@@ -1,0 +1,43 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_overlordc_mech_hangars_1",
+        "Name" : "Second Trinary Expansion",
+        "Details" : "The <i>Overlord-C</i> was designed as a cluster-scale combat transport ship. This means it has capacity for three full BattleMech trinaries, we just need to open up space for the second trinary and get getting it filled out.",
+        "Icon" : "uixSvgIcon_shipUpgrade_mechbay1"
+    },
+    "Illustration" : "uixTxrSpot_MechBay",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "Opening up the second hangar should get us up to two full trinaries of 'Mechs, boss. Just the idea of getting a full cluster in here is exciting to no end!",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_overlordc_structure_2",
+		    "argoUpgrade_uds_overlordc_power_2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 20,
+    "PurchaseCost" : 425000,
+    "AdditionalCost" : 1000,
+    "Tags" : {
+        "items" : [
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "UDS_ADDITIONAL_HANGARS_BASE_HANGER",
+			"value" : 15,
+			"valueConstant" : ""
+		}
+    ]
+}

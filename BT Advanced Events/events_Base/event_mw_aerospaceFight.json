@@ -1,0 +1,292 @@
+{
+    "Description" : {
+        "Id" : "event_mw_aerospaceFight",
+        "Name" : "Clashing Perspectives",
+        "Details" : "You walk into the mess hall just in time to hear raised voices. It looks like the [[DM.BaseDescriptionDefs[LoreAeroJock],AeroJocks]] and MechWarriors are fighting again, with [[TGT_MW,{TGT_MW.Callsign}]] being barely restrained by [[SCN_MW,{SCN_MW.Callsign}]]. The lead of your aerospace wings, a pilot with the callsign Neutralizer, is standing there with his arms crossed and a smug look on his face \"You god damn aerospace pilots think you're the kings of the battlefield but you're nothing without us,\" yells [[TGT_MW,{TGT_MW.Callsign}]] in Neutralizer's face. \"Fighter planes don't hold ground, they don't rescue hostages, they don't secure bases, they don't do jack shit, so wipe that smug smile off your face or I'll do it for you!\" Neutralizer opens his mouth to respond but one of the other [[DM.BaseDescriptionDefs[LoreAeroJock],AeroJocks]] sees you and taps him on the arm, pointing your presence out to the whole room. Neutralizer looks over at you and says \"Ah, Commander, maybe you could give us your opinion? Who's actually the most important on the modern battlefield? Trundling bumbling 'Mechs or finely piloted AeroSpace Fighters?\"",
+        "Icon" : "uixTxrSpot_Discipline.png"
+    },
+    "Scope" : "MechWarrior",
+    "Weight" : 50,
+    "Requirements" : {
+        "Scope" : "MechWarrior",
+        "RequirementTags" : {
+            "items" : [
+                "pilot_reckless"
+            ],
+        },
+        "ExclusionTags" : {
+            "items" : [
+                "pilot_morale_high",
+                "pilot_morale_low"
+            ],
+        },
+        "RequirementComparisons" : [
+            {
+                "obj" : "Injuries",
+                "op" : "Equal",
+                "val" : 0,
+                "valueConstant" : "0"
+            }
+        ]
+    },
+    "AdditionalRequirements" : [
+        {
+            "Scope" : "Company",
+            "RequirementTags" : {
+                "items" : [
+                    "uds_aerospace_crew_onboard"
+                ],
+            },
+            "ExclusionTags" : {
+                "items" : null,
+            },
+            "RequirementComparisons" : [
+                {
+                    "obj" : "Travel",
+                    "op" : "Equal",
+                    "val" : 0,
+                    "valueConstant" : "0"
+                }
+            ]
+        }
+    ],
+    "AdditionalObjects" : [
+        {
+            "Scope" : "SecondaryMechWarrior",
+            "Requirements" : {
+                "Scope" : "SecondaryMechWarrior",
+                "RequirementTags" : {
+                    "items" : null,
+                },
+                "ExclusionTags" : {
+                    "items" : [
+                        "pilot_bookish",
+                        "pilot_morale_high",
+                        "pilot_morale_low"
+                    ],
+                },
+                "RequirementComparisons" : [
+                    {
+                        "obj" : "Injuries",
+                        "op" : "Equal",
+                        "val" : 0,
+                        "valueConstant" : "0"
+                    }
+                ]
+            }
+        }
+    ],
+    "Options" : [
+        {
+            "Description" : {
+                "Id" : "outcome_0",
+                "Name" : "Don't take sides.",
+                "Details" : "Non-participation option",
+                "Icon" : ""
+            },
+            "RequirementList" : [],
+            "ResultSets" : [
+                {
+                    "Description" : {
+                        "Id" : "outcome_0_0",
+                        "Name" : "Nothing happens",
+                        "Details" : "\"I'm afraid you're both wrong. The most important role on the modern battlefield is the command and control team that is directing their forces for the maximum effect. Now, are we done here?\" Both Neutralizer and [[TGT_MW,{TGT_MW.Callsign}]] look slightly abashed but nod in acknowledgement. \"Yeah, Commander, we're done.\" [[TGT_MW,{TGT_MW.Callsign}]] says before the group breaks up and both sides wander off to, you notice, opposite corners of the mess hall. Maybe AeroJocks and MechWarriors aren't that different after all...",
+                        "Icon" : ""
+                    },
+                    "Weight" : 100,
+                    "Results" : []
+                }
+            ],
+            "Requirements" : {
+                "Scope" : "Company",
+                "RequirementTags" : {
+                    "items" : null,
+                },
+                "ExclusionTags" : {
+                    "items" : null,
+                },
+                "RequirementComparisons" : []
+            }
+        },
+        {
+            "Description" : {
+                "Id" : "outcome_1",
+                "Name" : "Side with your MechWarriors.",
+                "Details" : "",
+                "Icon" : ""
+            },
+            "RequirementList" : [
+                {
+                    "Scope" : "Company",
+                    "RequirementTags" : {
+                        "items" : null,
+                    },
+                    "ExclusionTags" : {
+                        "items" : null,
+                    },
+                    "RequirementComparisons" : []
+                }
+            ],
+            "ResultSets" : [
+                {
+                    "Description" : {
+                        "Id" : "outcome_1_0",
+                        "Name" : "High Spirits",
+                        "Details" : "\"Neutralizer, you should know better than to insult MechWarriors when I myself am one. 'Mechs might be slow and cumbersome but they also take and hold ground in a way that AeroSpace fighters simply can't do. That gives them the edge here.\" [[TGT_MW,{TGT_MW.Callsign}]] laughs and shouts \"I <i>told</i> you!\", a huge grin on {TGT_MW.OBJ} face. Neutralizer clearly wants to argue but realizes at the last second that maybe fighting their own company commander isn't the wisest plan and simply nods. \"Fair enough, Commander.\" As the AeroJock contingent walks away, [[TGT_MW,{TGT_MW.Callsign}]] claps you on the back and says jubilantly, \"I knew you'd have my back, Commander!\" Sometimes it feels good to just be a MechWarrior, even if only for a moment, with the rest of your pilots.",
+                        "Icon" : ""
+                    },
+                    "Weight" : 100,
+                    "Results" : [
+                        {
+                            "Scope" : "MechWarrior",
+                            "Requirements" : null,
+                            "AddedTags" : {
+                                "items" : [
+                                    "pilot_morale_high"
+                                ],
+                            },
+                            "RemovedTags" : {
+                                "items" : null,
+                            },
+                            "Stats" : null,
+                            "Actions" : null,
+                            "ForceEvents" : null,
+                            "TemporaryResult" : true,
+                            "ResultDuration" : 14
+                        },
+                        {
+                            "Scope" : "SecondaryMechWarrior",
+                            "Requirements" : null,
+                            "AddedTags" : {
+                                "items" : [
+                                    "pilot_morale_high"
+                                ],
+                            },
+                            "RemovedTags" : {
+                                "items" : null,
+                            },
+                            "Stats" : null,
+                            "Actions" : null,
+                            "ForceEvents" : null,
+                            "TemporaryResult" : true,
+                            "ResultDuration" : 14
+                        }
+                    ]
+                }
+            ],
+            "Requirements" : {
+                "Scope" : "Company",
+                "RequirementTags" : {
+                    "items" : null,
+                },
+                "ExclusionTags" : {
+                    "items" : null,
+                },
+                "RequirementComparisons" : []
+            }
+        },
+        {
+            "Description" : {
+                "Id" : "outcome_2",
+                "Name" : "Side with the AeroJocks.",
+                "Details" : "",
+                "Icon" : ""
+            },
+            "RequirementList" : [
+                {
+                    "Scope" : "Company",
+                    "RequirementTags" : {
+                        "items" : null,
+                    },
+                    "ExclusionTags" : {
+                        "items" : null,
+                    },
+                    "RequirementComparisons" : []
+                }
+            ],
+            "ResultSets" : [
+                {
+                    "Description" : {
+                        "Id" : "outcome_2_0",
+                        "Name" : "Ship Morale",
+                        "Details" : "\"Just because you don't like him doesn't mean he's wrong, [[TGT_MW,{TGT_MW.Callsign}]]. Aerial dominance wins battles before they even start and our fighter crews have handily won fights that our 'Mechs would have struggled with for hours.\" [[TGT_MW,{TGT_MW.Callsign}]] looks at you with surprise before letting out a defeated sigh and dejectedly turning away along with [[SCN_MW,{SCN_MW.Callsign}]]. As they walk away, Neutralizer turns to you, \"Thanks for that, Commander. Sometimes the MechWarriors forget that without us they'd never even make planetfall. Glad to know you've got our backs when it matters.\" The AeroJocks move off, to an opposite side of the room from the MechWarriors, and while a few people might have hurt feelings over the argument you predict that the good vibes in the AeroSpace crews will radiate out into the rest of the ship with time.",
+                        "Icon" : ""
+                    },
+                    "Weight" : 100,
+                    "Results" : [
+                        {
+                            "Scope" : "Company",
+                            "Requirements" : null,
+                            "AddedTags" : {
+                                "items" : null,
+                            },
+                            "RemovedTags" : {
+                                "items" : null,
+                            },
+                            "Stats" : [
+                                {
+                                    "typeString" : "System.Int32",
+                                    "name" : "Morale",
+                                    "value" : "2",
+                                    "set" : false,
+                                    "valueConstant" : null
+                                }
+                            ],
+                            "Actions" : null,
+                            "ForceEvents" : null,
+                            "TemporaryResult" : false,
+                            "ResultDuration" : 30
+                        },
+                        {
+                            "Scope" : "MechWarrior",
+                            "Requirements" : null,
+                            "AddedTags" : {
+                                "items" : [
+                                    "pilot_morale_low"
+                                ],
+                            },
+                            "RemovedTags" : {
+                                "items" : null,
+                            },
+                            "Stats" : null,
+                            "Actions" : null,
+                            "ForceEvents" : null,
+                            "TemporaryResult" : true,
+                            "ResultDuration" : 7
+                        },
+                        {
+                            "Scope" : "SecondaryMechWarrior",
+                            "Requirements" : null,
+                            "AddedTags" : {
+                                "items" : [
+                                    "pilot_morale_low"
+                                ],
+                            },
+                            "RemovedTags" : {
+                                "items" : null,
+                            },
+                            "Stats" : null,
+                            "Actions" : null,
+                            "ForceEvents" : null,
+                            "TemporaryResult" : true,
+                            "ResultDuration" : 7
+                        }
+                    ]
+                }
+            ],
+            "Requirements" : {
+                "Scope" : "Company",
+                "RequirementTags" : {
+                    "items" : null,
+                },
+                "ExclusionTags" : {
+                    "items" : null,
+                },
+                "RequirementComparisons" : []
+            }
+        }
+    ],
+    "PublishState" : "PUBLISHED",
+    "ValidationState" : "UNTESTED",
+    "EventType" : "NORMAL"
+}

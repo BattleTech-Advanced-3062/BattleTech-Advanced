@@ -1,0 +1,57 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_dosojin_morale_arcade",
+        "Name" : "Pod 4 - Arcade and VR Module",
+        "Details" : "With the lounge up and running it's time for the second part of Modular Pod 4 to come online: the arcade. And not just an arcade but we'll also get a VR training module operational in Pod 4 so that not only will our MechWArriors be the happiest but they'll also be the best trained in the Inner Sphere. We'll be a mobile entertainment center <i>and</i> a training facility all at once!",
+        "Icon" : "uixSvgIcon_shipUpgrade_arcade"
+    },
+    "Illustration" : "uixTxrSpot_Arcade",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_SumireDefault",
+    "AssignedCastDescription": "Not only will we get getting some gaming tournaments going but we'll get some VR training pods online too! It's both fun and educational, you'll see!",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_dosojin_morale_lounge"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 8,
+    "PurchaseCost" : 300000,
+    "AdditionalCost" : 300,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_arcade"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "Morale",
+			"value" : 3,
+			"valueConstant" : ""
+		},
+		{
+			"typeString" : "System.Int32",
+			"name" : "ExperiencePerDay",
+			"value" : 50,
+			"set" : true,
+			"valueConstant" : ""
+		},
+		{
+			"typeString" : "System.Int32",
+			"name" : "ExperiencePerDayCap",
+			"value" : 40000,
+			"set" : true,
+			"valueConstant" : ""
+		}
+    ]
+}

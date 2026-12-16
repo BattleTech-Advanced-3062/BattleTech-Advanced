@@ -1,0 +1,44 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_union_repair_elevator",
+        "Name" : "Repair Mech Hangar Elevators",
+        "Details" : "The <i>Union</i> has an internal elevator system for moving around the Mech Hangar, originally designed to carry components and cargo around swiftly. Getting those back online would accelerate repair and refit times dramatically.",
+        "Icon" : "uixSvgIcon_shipUpgrade_automation"
+    },
+    "Illustration" : "uixTxrSpot_YangWorking",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "Cargo elevators are fairly standard on spheroid DropShips like the <i>Union</i> and getting these ones online would be a big boost to productivity.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_union_power_3",
+            "argoUpgrade_uds_union_structure_2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+
+    ],
+    "TechCost" : 21,
+    "PurchaseCost" : 550000,
+    "AdditionalCost" : 800,
+    "Tags" : {
+        "items" : [
+            "uds_union_repair_elevator"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+        {
+            "typeString": "System.Int32",
+            "name": "MechTechSkill",
+            "value": 2,
+            "valueConstant": ""
+        }        
+    ]
+}

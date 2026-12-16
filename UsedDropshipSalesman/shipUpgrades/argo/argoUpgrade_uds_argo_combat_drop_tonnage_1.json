@@ -1,0 +1,43 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_argo_combat_drop_tonnage_1",
+        "Name" : "Drop Tonnage 1",
+        "Details" : "The <i>Argo</i> is a capable of deploying more drop tonnage than we are currently using, which this upgrade helps unlock. This is the first of three drop tonnage upgrades for the <i>Argo</i>.",
+        "Icon" : "weight"
+    },
+    "Illustration" : "uixTxrSpot_YangWorking",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "It's boring, chief, but this is the sorta thing that wins wars.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_power3",
+			"argoUpgrade_structure3"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+
+    ],
+    "TechCost" : 10,
+	"PurchaseCost": 2000000,
+	"AdditionalCost": 5000,
+    "Tags" : {
+        "items" : [
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "UDS_ADDTIONAL_DROP_TONNAGE",
+			"value" : 200,
+			"valueConstant" : ""
+		}
+    ]
+}

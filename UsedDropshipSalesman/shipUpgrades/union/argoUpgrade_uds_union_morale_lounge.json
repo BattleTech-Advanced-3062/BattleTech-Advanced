@@ -1,0 +1,44 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_union_morale_lounge",
+        "Name" : "Lounge",
+        "Details" : "We've fielded a number of requests for a place for the crew to relax after their shifts are over so lets convert an old storage room into a lounge. A few couches, a couple of tri-vid screens, maybe a sound system, the works.",
+        "Icon" : "uixSvgIcon_shipUpgrade_lounge"
+    },
+    "Illustration" : "uixTxrSpot_Library",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_SumireDefault",
+    "AssignedCastDescription": "Really I just want a place to subject the command staff to a Bad Movie Night, Commander. \"They Came From Canopus\" is a certified camp classic, Commander!",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_union_structure_1",
+            "argoUpgrade_uds_union_power_2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 10,
+    "PurchaseCost" : 350000,
+    "AdditionalCost" : 400,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_lounge1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "Morale",
+			"value" : 2,
+			"valueConstant" : ""
+		}        
+    ]
+}

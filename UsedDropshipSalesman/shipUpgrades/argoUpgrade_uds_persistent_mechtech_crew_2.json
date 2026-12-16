@@ -1,0 +1,57 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_persistent_mechtech_crew_2",
+        "Name" : "Experienced MechTech Crew",
+        "Details" : "We've got the first crew up and running just fine but if we want to run more refits at the same time we'll need a second crew to get the work done. Thankfully, there's always MechTechs in need of work at every port that we can hire on.\n\n<b><color=#F79232>Enables the second repair queue. Is a persistent upgrade and persists across DropShips.</color></b>",
+        "Icon" : "uixSvgIcon_shipUpgrade_refitharness"
+    },
+    "Illustration" : "uixTxrSpot_YangWorking",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "Having some extra hands around to help manage our refit times would be a massive help, let's get these guys hired ASAP.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_persistent_mechtech_crew_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 10,
+    "PurchaseCost" : 250000,
+    "AdditionalCost" : 500,
+    "Tags" : {
+        "items" : [
+            "uds_persistent_mechtech_crew_2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+ 		{
+			"typeString" : "System.Int32",
+			"name" : "MechTechSkill",
+			"value" : 1,
+			"valueConstant" : ""
+		},
+		{
+            "typeString": "System.Float",
+            "name": "MT_WORKER_EFF_1",
+            "value": 1,
+            "set" : true,
+            "valueConstant": ""
+        },
+		{
+            "typeString": "System.Int32",
+            "name": "MT_WORKER_ACTIVE_1",
+            "value": 1,
+            "set" : true,
+            "valueConstant": ""
+        }
+    ]
+}

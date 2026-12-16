@@ -2,6 +2,7 @@
 	"MechTags": {
 		"items": [
 			"unit_release",
+            "unit_c3slave",
 			"unit_mech",
 			"unit_innerspheremech",
 			"unit_heavy",
@@ -90,8 +91,7 @@
 			"Moderbjorn",
 			"BaumannGroup",
 			"unit_legal"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_warhammer_WHM-8D",
 	"HeraldryID": null,

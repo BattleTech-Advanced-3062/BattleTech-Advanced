@@ -2,6 +2,7 @@
 	"MechTags": {
 		"items": [
 			"unit_release",
+            "unit_c3slave",
 			"unit_rarity_5",
 			"unit_mech",
 			"unit_innerspheremech",
@@ -21,8 +22,7 @@
 			"11thAvalonHussars",
 			"FederatedFreemen",
 			"unit_legal"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_javelin_JVN-11D",
 	"HeraldryID": null,

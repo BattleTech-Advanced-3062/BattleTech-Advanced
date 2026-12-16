@@ -1,0 +1,45 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_octopus_medbay_2",
+        "Name" : "Med Bay Modernization",
+        "Details" : "With the Med Bay up and running there's the potential for some serious upgrades. The medical tech in the bay is old and outdated, getting some new scanners and diagnosis machines would be a huge boon to the crew.",
+        "Icon" : "uixSvgIcon_shipUpgrade_medbay2"
+    },
+    "Illustration" : "uixTxrSpot_MedBay",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "MED_BAY",
+    "AssignedCastDefId": "castDef_FarahDefault",
+    "AssignedCastDescription": "While it's nice to have a stocked Med Bay, having proper medical support technology for the doctors would be a big win for everyone, Commander.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_persistent_medtech_crew_1",
+            "argoUpgrade_uds_octopus_medbay_1",
+            "argoUpgrade_uds_octopus_power_2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 9,
+    "PurchaseCost" : 100000,
+    "AdditionalCost" : 200,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_medbay_2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "MedTechSkill",
+			"value" : 4,
+			"valueConstant" : ""
+		}
+    ]
+}

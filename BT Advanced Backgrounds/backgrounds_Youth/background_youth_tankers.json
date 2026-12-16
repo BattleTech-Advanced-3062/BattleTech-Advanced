@@ -13,7 +13,6 @@
 		"Requirements": null,
 		"AddedTags": {
 			"items": [],
-			"tagSetSourceFile": ""
 		},
 		"RemovedTags": null,
 		"Stats": [],
@@ -45,6 +44,12 @@
 			{
 				"Type": "MechWarrior_AddRoster",
 				"value": "pilot_vc_Hestur",
+				"valueConstant": null,
+				"additionalValues": null
+			},
+			{
+				"Type": "MechWarrior_AddRoster",
+				"value": "pilot_crew_cargo",
 				"valueConstant": null,
 				"additionalValues": null
 			},

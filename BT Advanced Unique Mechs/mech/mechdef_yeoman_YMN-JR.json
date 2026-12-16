@@ -11,8 +11,7 @@
 			"unit_role_sniper",
 			"unit_gladiator",
 			"unit_legal"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_yeoman_YMN-JR",
 	"HeraldryID": null,
@@ -29,8 +28,7 @@
 		"Icon": "uixTxrIcon_yeoman"
 	},
 	"RequiredToSpawnCompanyTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MinAppearanceDate": null,
 	"prefabOverride": null,

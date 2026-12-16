@@ -3,6 +3,7 @@
 		"items": [
 			"unit_jumpOK",
 			"unit_release",
+            "unit_c3slave",
 			"unit_rarity_5",
 			"unit_mech",
 			"unit_innerspheremech",
@@ -122,8 +123,7 @@
 			"SelfEmployed",
 			"FlakJackals",
 			"unit_legal"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_firestarter_OD",
 	"HeraldryID": null,

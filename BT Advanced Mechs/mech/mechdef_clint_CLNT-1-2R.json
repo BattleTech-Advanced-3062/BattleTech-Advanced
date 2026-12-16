@@ -23,8 +23,7 @@
 			"TheDark",
 			"GreenGhosts",
 			"unit_legal"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_clint_CLNT-1-2R",
 	"HeraldryID": null,
@@ -41,8 +40,7 @@
 		"Icon": "uixTxrIcon_clint"
 	},
 	"RequiredToSpawnCompanyTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MinAppearanceDate": null,
 	"prefabOverride": null,

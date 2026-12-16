@@ -17,8 +17,7 @@
 			"MallardRepublic",
 			"JacobsonHaven",
 			"unit_legal"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_screecher_SCRE-H9",
 	"HeraldryID": null,
@@ -35,8 +34,7 @@
 		"Icon": "uixTxrIcon_screecher"
 	},
 	"RequiredToSpawnCompanyTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MinAppearanceDate": null,
 	"prefabOverride": null,

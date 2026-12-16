@@ -1,0 +1,44 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_fortress_mech_hangars_2",
+        "Name" : "Mech Cradles 2",
+        "Details" : "This old boat has plenty of space left yet in the hangar, at least another few cradles could be cleared without herculean efforts.",
+        "Icon" : "uixSvgIcon_shipUpgrade_mechbay2"
+    },
+    "Illustration" : "uixTxrSpot_MechBay",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "This is exciting, Commander, we're really getting into some good space here.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_fortress_structure_2",
+            "argoUpgrade_uds_fortress_power_2",
+            "argoUpgrade_uds_fortress_mech_hangars_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+
+    ],
+    "TechCost" : 14,
+    "PurchaseCost" : 440000,
+    "AdditionalCost" : 440,
+    "Tags" : {
+        "items" : [
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "UDS_ADDITIONAL_HANGARS_BASE_HANGER",
+			"value" : 3,
+			"valueConstant" : ""
+		}
+    ]
+}

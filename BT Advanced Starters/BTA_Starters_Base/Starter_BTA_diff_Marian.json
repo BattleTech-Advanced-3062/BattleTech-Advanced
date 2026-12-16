@@ -1,5 +1,7 @@
 {
 	"TargetID": "CareerDifficultySettings",
+	"DropShipName": "Leopard",
+	"DropShipID": "leopardBase",
 	"Instructions": [
 		{
 			"JSONPath": "$.difficultyList[?(@.ID== 'diff_startingplanet')].Options",
@@ -24,7 +26,7 @@
 					{
 						"ConstantType": "CareerMode",
 						"ConstantName": "StartingRandomMechLists",
-						"ConstantValue": "itemCollection_Mechs_Starting_Periphery_General_Medium,itemCollection_Mechs_Starting_Periphery_General_Light,itemCollection_Mechs_Generic_Bug,itemCollection_Mechs_Starting_Marian_Rocket,itemCollection_Mechs_Starting_Generic_Light,itemCollection_Mechs_Generic_Tank_Light"
+						"ConstantValue": "itemCollection_Mechs_Starting_Periphery_General_Light,itemCollection_Mechs_Generic_Bug,itemCollection_Mechs_Starting_Marian_Rocket,itemCollection_Mechs_Starting_Generic_Light,itemCollection_Mechs_Generic_Tank_Light"
 					}
 				]
 			}

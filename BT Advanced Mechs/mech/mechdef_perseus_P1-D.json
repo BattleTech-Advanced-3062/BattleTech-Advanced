@@ -20,8 +20,7 @@
 			"BlackCalderaDefense",
 			"BlackCalderaDefense_Hidden",
 			"unit_legal"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_perseus_P1-D",
 	"HeraldryID": null,
@@ -38,8 +37,7 @@
 		"Icon": "uixTxrIcon_perseus"
 	},
 	"RequiredToSpawnCompanyTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MinAppearanceDate": null,
 	"prefabOverride": null,

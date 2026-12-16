@@ -1,0 +1,37 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_leopardtank_power_1",
+        "Name" : "Repaired Power Core",
+        "Details" : "This <i>Leopard</i>s power core looks to be more than 300 years old, and has been patched so many times we can't do much more with it without heavy repairs. Restoring it to full functionality will take a while but is going to be necessary for almost anything else we want to do on the ship.",
+        "Icon" : "uixSvgIcon_shipUpgrade_power0"
+    },
+    "Illustration" : "uixTxrSpot_EngineeringInnards",
+    "Location" : "ENGINEERING",
+    "shipUpgradeCategoryID" : "POWER_SYSTEM",
+    "AssignedCastDefId": "castDef_FarahDefault",
+    "AssignedCastDescription": "The current power system could leave us stranded at any minute, getting it repaired is critical.",
+    "RequiredModules" : {
+        "items" : [],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [],
+    "TechCost" : 8,
+    "PurchaseCost" : 75000,
+    "AdditionalCost" : 500,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_power1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+        
+    ],
+	"Actions" : [
+
+	]
+}

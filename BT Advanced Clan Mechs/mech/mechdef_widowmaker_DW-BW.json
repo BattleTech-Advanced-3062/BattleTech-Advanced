@@ -8,8 +8,7 @@
 			"ai_dfa_low",
 			"NOSALVAGE",
 			"BLACKLISTED"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_widowmaker_DW-BW",
 	"HeraldryID": null,
@@ -26,8 +25,7 @@
 		"Icon": "uixTxrIcon_direwolf"
 	},
 	"RequiredToSpawnCompanyTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MinAppearanceDate": null,
 	"prefabOverride": null,

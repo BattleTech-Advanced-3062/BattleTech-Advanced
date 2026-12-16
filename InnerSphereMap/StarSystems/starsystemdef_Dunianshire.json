@@ -25,10 +25,10 @@
 			"planet_other_factionhq_magistracyofcanopus",
 			"planet_name_dunianshire",
 			"planet_factory",
+			"planet_staryard",
 			"planet_faction_magistracy",
 			"planet_faction_magistracyofcanopus"
 		],
-		"tagSetSourceFile": ""
 	},
 	"SupportedBiomes": [
 		"martianVacuum",
@@ -39,11 +39,9 @@
 	],
 	"MapRequiredTags": {
 		"items": [],
-		"tagSetSourceFile": ""
 	},
 	"MapExcludedTags": {
 		"items": [],
-		"tagSetSourceFile": ""
 	},
 	"FuelingStation": true,
 	"JumpDistance": 3,

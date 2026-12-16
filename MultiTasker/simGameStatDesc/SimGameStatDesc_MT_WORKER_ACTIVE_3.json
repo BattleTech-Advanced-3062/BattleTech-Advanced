@@ -1,0 +1,22 @@
+{
+    "Description" : {
+        "Id" : "SimGameStatDesc_MT_WORKER_ACTIVE_3",
+        "Name" : "Bay 4 Active",
+        "Details" : "Indicates whether Bay 4 is available to receive work orders.",
+        "Icon" : null
+    },
+    "setResult" : "Repair Bay 4 is now active, allowing repairs in that bay.",
+    "positiveResult" : "",
+    "negativeResult" : "",
+
+    "temporalSetResult" : "",
+    "temporalPositiveResult" : "",
+    "temporalNegativeResult" : "",
+
+	"temporalPositiveResultEnd" : "",
+    "temporalNegativeResultEnd" : "",
+
+    "infinitiveSetResult" : "Repair Bay 4 is now active, allowing repairs in that bay.",
+    "infinitivePositiveResult" : "",
+    "infinitiveNegativeResult" : ""
+}

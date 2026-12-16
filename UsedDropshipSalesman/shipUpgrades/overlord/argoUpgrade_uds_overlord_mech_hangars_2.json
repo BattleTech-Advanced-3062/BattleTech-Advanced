@@ -1,0 +1,44 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_overlord_mech_hangars_2",
+        "Name" : "Mech Hangar 2 Expansion",
+        "Details" : "We should be able to get the second row of cubicles in the second hangar operational with some elbow grease. That'll bring us up to two and a half full companies of 'Mechs in the hangar, which is close to the DropShip's full capacity.",
+        "Icon" : "uixSvgIcon_shipUpgrade_mechbay2"
+    },
+    "Illustration" : "uixTxrSpot_MechBay",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "We're getting close to the full complement, captain, it's great to see so many 'Mechs in the hangars.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_overlord_structure_3",
+		    "argoUpgrade_uds_overlord_power_2",
+            "argoUpgrade_uds_overlord_mech_hangars_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+
+    ],
+    "TechCost" : 25,
+    "PurchaseCost" : 850000,
+    "AdditionalCost" : 2000,
+    "Tags" : {
+        "items" : [
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "UDS_ADDITIONAL_HANGARS_BASE_HANGER",
+			"value" : 6,
+			"valueConstant" : ""
+		}
+    ]
+}

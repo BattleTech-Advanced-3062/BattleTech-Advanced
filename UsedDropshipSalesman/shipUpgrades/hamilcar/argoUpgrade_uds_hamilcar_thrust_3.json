@@ -1,0 +1,54 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_hamilcar_thrust_3",
+        "Name" : "Rebuilt Drive Couplings",
+        "Details" : "The drives, though in very good condition, are not without flaws. It turns out that Irian's engineers, almost certainly without realizing it, used sub-par drive couplings due to a series of micro-fractures in the couplings. They're not an immediate threat but they're keeping the drives from operating at peak efficiency. We should be able to fix that and get to peak output.",
+        "Icon" : "uixSvgIcon_shipUpgrade_drive2"
+    },
+    "Illustration" : "uixTxrSpot_ArgoDrive2",
+    "Location" : "ENGINEERING",
+    "shipUpgradeCategoryID" : "DRIVE_SYSTEM",
+    "AssignedCastDefId": "castDef_FarahDefault",
+    "AssignedCastDescription": "It's a miracle we even spotted these fractures. One of my techs was doing drive tests in their off-time just out of curiosity and realized something was wrong so we went looking for the reason and there the fractures were, plain as day, well, under a microscope at least.",
+    "RequiredModules" : {
+        "items" : [
+             "argoUpgrade_uds_hamilcar_thrust_2",
+             "argoUpgrade_uds_hamilcar_power_2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+
+    ],
+    "TechCost" : 18,
+    "PurchaseCost" : 450000,
+    "AdditionalCost" : 450,
+    "Tags" : {
+        "items" : [
+            "uds_hamilcar_thrust_3"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+        {
+            "typeString" : "System.Single",
+            "name" : "DriveTravelMultiplier",
+            "value" : 0.7,
+            "set" : true,
+            "valueConstant" : ""
+        },
+        {
+            "typeString" : "System.Single",
+            "name" : "DriveTravelMultiplier_Display",
+            "value" : 30,
+            "set" : true,
+            "valueConstant" : ""
+        }
+    ],
+    "Actions" : [
+    ]
+}

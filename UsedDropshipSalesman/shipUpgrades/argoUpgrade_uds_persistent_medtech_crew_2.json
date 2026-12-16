@@ -1,0 +1,43 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_persistent_medtech_crew_2",
+        "Name" : "Advanced MedTech Staff",
+        "Details" : "We've got some MedTech staff now but it'd always be nice to increase that staff count with some specialists. Maybe a mental health therapist, a few physical therapists, and a couple of BattleMech injury specialists?\n\n<b><color=#F79232>Is a persistent upgrade and persists across DropShips.</color></b>",
+        "Icon" : "uixSvgIcon_shipUpgrade_medbay1"
+    },
+    "Illustration" : "uixTxrSpot_MedBay",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "MED_BAY",
+    "AssignedCastDefId": "castDef_FarahDefault",
+    "AssignedCastDescription": "I know we've got competent doctors but they're generalists, with a few dedicated specialists on hand we'll get better recovery times and healthier MechWarriors, it's all upside Commander!",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_persistent_medtech_crew_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 14,
+    "PurchaseCost" : 350000,
+    "AdditionalCost" : 350,
+    "Tags" : {
+        "items" : [
+            "uds_persistent_medtech_crew_2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "MedTechSkill",
+			"value" : 3,
+			"valueConstant" : ""
+		}
+    ]
+}

@@ -1,0 +1,54 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_union_thrust_1",
+        "Name" : "Improved Engine Couplings",
+        "Details" : "The <i>Union</i>'s engines are functional but unimpressive. An easy and quick upgrade would be to replace the engine couplings to get more efficiency out of them.",
+        "Icon" : "uixSvgIcon_shipUpgrade_drive0"
+    },
+    "Illustration" : "uixTxrSpot_EngineeringInnards",
+    "Location" : "ENGINEERING",
+    "shipUpgradeCategoryID" : "DRIVE_SYSTEM",
+    "AssignedCastDefId": "castDef_FarahDefault",
+    "AssignedCastDescription": "The couplings aren't in <i>bad</i> shape, per say, but they could definitely be better.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_union_power_1"
+		],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 7,
+    "PurchaseCost" : 350000,
+    "AdditionalCost" : 450,
+    "Tags" : {
+        "items" : [
+            "uds_leopard_power_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Single",
+			"name" : "DriveTravelMultiplier",
+			"value" : 0.95,
+			"set" : true,
+			"valueConstant" : ""
+		},
+		{
+			"typeString" : "System.Single",
+			"name" : "DriveTravelMultiplier_Display",
+			"value" : 10,
+			"set" : true,
+			"valueConstant" : ""
+		} 		
+    ],
+	"Actions" : [
+
+	]
+}

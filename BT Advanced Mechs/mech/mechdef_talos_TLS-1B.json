@@ -20,8 +20,7 @@
 			"RepublicanGuard",
 			"CalderonsCommandos",
 			"unit_legal"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_talos_TLS-1B",
 	"HeraldryID": null,
@@ -38,8 +37,7 @@
 		"Icon": "uixTxrIcon_talos"
 	},
 	"RequiredToSpawnCompanyTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MinAppearanceDate": null,
 	"prefabOverride": null,

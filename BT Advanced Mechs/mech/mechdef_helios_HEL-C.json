@@ -5,6 +5,7 @@
 			"unit_innerspheremech",
 			"unit_heavy",
 			"unit_release",
+            "unit_c3slave",
 			"unit_rarity_6",
 			"unit_lance_support",
 			"unit_role_sniper",
@@ -94,8 +95,7 @@
 			"SelfEmployed",
 			"FlakJackals",
 			"unit_legal"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_helios_HEL-C",
 	"HeraldryID": null,

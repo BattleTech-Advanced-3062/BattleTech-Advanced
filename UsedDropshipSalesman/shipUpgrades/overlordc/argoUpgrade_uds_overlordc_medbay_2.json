@@ -1,0 +1,44 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_overlordc_medbay_2",
+        "Name" : "Med Bay Modernization",
+        "Details" : "The med bay is actually surprisingly comprehensive in the equipment it has, it even has an x-ray machine for instance, but the tech is dated, to put it politely. We should be able to buy and install upgraded tech without too much trouble.",
+        "Icon" : "uixSvgIcon_shipUpgrade_medbay2"
+    },
+    "Illustration" : "uixTxrSpot_MedBay",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "MED_BAY",
+    "AssignedCastDefId": "castDef_FarahDefault",
+    "AssignedCastDescription": "That x-ray machine really whirs and clicks when it runs, it's like listening to something at a carnival. Let's get it updated.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_persistent_medtech_crew_1",
+            "argoUpgrade_uds_overlordc_medbay_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 12,
+    "PurchaseCost" : 400000,
+    "AdditionalCost" : 400,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_medbay_2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "MedTechSkill",
+			"value" : 2,
+			"valueConstant" : ""
+		}
+    ]
+}

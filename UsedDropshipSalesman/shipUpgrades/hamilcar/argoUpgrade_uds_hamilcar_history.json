@@ -1,0 +1,30 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_hamilcar_history",
+        "Name" : "Hamilcar History",
+        "Details" : "This \"upgrade\" simply details the fictional history of this specific <i>Hamilcar</i>. It has no mechanical effect and is purely for player enjoyment.\r\n\r\n<b><color=#F79232>Original Ship Name:</color></b> <i>Titan of Industry</i>\r\n\r\n<b><color=#F79232>Original Ship Introduction Date:</color></b> 3061 \r\n\r\n<b><color=#F79232>First Conflict:</color></b> None. \r\n\r\n<b><color=#F79232>Most Recent Prior Owner:</color></b> None. \r\n\r\n<b><color=#F79232>Biographical Information:</color></b> The <i>Titan of Industry</i> is a brand new <i>Hamilcar</i>-class DropShip. It has only recently been constructed and the Commander is its first owner. In fact, the entire ship class is brand new (in DropShip terms), having only been first produced in 3054.",
+        "Icon" : "uixSvgIcon_shipUpgrade_library"
+    },
+    "Illustration" : "uixTxrSpot_ComputerScreen",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_bloodydoves",
+    "AssignedCastDescription": "I hope you enjoy this brief look at your <i>Hamilcar</i>'s fictional history!",
+    "RequiredModules" : {
+        "items" : [],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [],
+    "TechCost" : 0,
+    "PurchaseCost" : 0,
+    "AdditionalCost" : 0,
+    "Tags" : {
+        "items" : [],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : []
+}

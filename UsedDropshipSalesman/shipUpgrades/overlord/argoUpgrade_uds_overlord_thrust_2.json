@@ -1,0 +1,56 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_overlord_thrust_2",
+        "Name" : "Restored Secondary Drive",
+        "Details" : "This particular <i>Overlord</i> has space for an additional secodary drive, mounted coaxially along the primary drive. There isn't one currently installed but this would give us a large speed boost during planetary transits if we did install one.",
+        "Icon" : "uixSvgIcon_shipUpgrade_drive2"
+    },
+    "Illustration" : "uixTxrSpot_ArgoDrive2",
+    "Location" : "ENGINEERING",
+    "shipUpgradeCategoryID" : "DRIVE_SYSTEM",
+    "AssignedCastDefId": "castDef_FarahDefault",
+    "AssignedCastDescription": "",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_overlord_structure_3",
+            "argoUpgrade_uds_overlord_power_3",
+            "argoUpgrade_uds_overlord_thrust_1"
+		],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 24,
+    "PurchaseCost" : 700000,
+    "AdditionalCost" : 1100,
+    "Tags" : {
+        "items" : [
+            "uds_overlord_thrust_2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Single",
+			"name" : "DriveTravelMultiplier",
+			"value" : 0.75,
+			"set" : true,
+			"valueConstant" : ""
+		},
+		{
+			"typeString" : "System.Single",
+			"name" : "DriveTravelMultiplier_Display",
+			"value" : 25,
+			"set" : true,
+			"valueConstant" : ""
+		} 		
+    ],
+	"Actions" : [
+
+	]
+}

@@ -1,0 +1,39 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_vengeance_structure_1",
+        "Name" : "Reinforced Frame",
+        "Details" : "The <i>Vengeance</i> has seen a lot of service but is in good shape for its age. Its previous owners clearly took good care of it but their maintenance wasn't perfect. The ship's frame could use some improvement and reinforcement, for instance.",
+        "Icon" : "uixSvgIcon_shipUpgrade_structure0"
+    },
+    "Illustration" : "uixTxrSpot_ArgoStructure0",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "STRUCTURE",
+    "AssignedCastDefId": "castDef_FarahDefault",
+    "AssignedCastDescription": "I'm impressed how nice this ship is, given its moderate age. Still, it couldn't hurt to do some improvements.",
+    "RequiredModules" : {
+        "items" : [
+		],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 13,
+    "PurchaseCost" : 200000,
+    "AdditionalCost" : 350,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_structure1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+        
+    ],
+	"Actions" : [
+	]
+}

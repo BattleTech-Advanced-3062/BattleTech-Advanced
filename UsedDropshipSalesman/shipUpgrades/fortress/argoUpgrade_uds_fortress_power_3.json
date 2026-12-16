@@ -1,0 +1,42 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_fortress_power_3",
+        "Name" : "Interlinking the Cores",
+        "Details" : "With both cores upgraded and properly feeding the ship, it's time to interlink them for maximum output. AFter this, we'll have more power on the ship than we can possibly use.",
+        "Icon" : "uixSvgIcon_shipUpgrade_power2"
+    },
+    "Illustration" : "uixTxrSpot_EngineeringInnards",
+    "Location" : "ENGINEERING",
+    "shipUpgradeCategoryID" : "POWER_SYSTEM",
+    "AssignedCastDefId": "castDef_FarahDefault",
+    "AssignedCastDescription": "We'll have so much power with this linkage that we'll be able to run every piece of electroncis on the ship twice over and still have power capacity to spare, Commander.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_fortress_structure_2",
+		    "argoUpgrade_uds_fortress_power_2"
+		],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 20,
+    "PurchaseCost" : 1000000,
+    "AdditionalCost" : 1000,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_power3"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+        
+    ],
+	"Actions" : [
+
+	]
+}

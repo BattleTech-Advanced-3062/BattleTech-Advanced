@@ -27,12 +27,12 @@
 			"planet_industry_research",
 			"planet_industry_manufacturing",
 			"planet_factory",
+			"planet_staryard",
 			"planet_other_comstar",
 			"planet_other_starleague",
 			"planet_other_hub",
 			"planet_faction_steiner"
 		],
-		"tagSetSourceFile": ""
 	},
 	"SupportedBiomes": [
 		"polarFrozen",
@@ -40,11 +40,9 @@
 	],
 	"MapRequiredTags": {
 		"items": [],
-		"tagSetSourceFile": ""
 	},
 	"MapExcludedTags": {
 		"items": [],
-		"tagSetSourceFile": ""
 	},
 	"FuelingStation": true,
 	"JumpDistance": 7,

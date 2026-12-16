@@ -1,0 +1,57 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_persistent_mechtech_crew_4",
+        "Name" : "Master MechTech Crew",
+        "Details" : "Ok Commander, I think we can squeeze a fourth MechTech crew in here if we really try. There should be enough berths... somewhere on the ship, anyways. That's as much as the Mech Bay can handle though.\n\n<b><color=#F79232>Enables the fourth repair queue. Is a persistent upgrade and persists across DropShips.</color></b>",
+        "Icon" : "uixSvgIcon_shipUpgrade_refitharness"
+    },
+    "Illustration" : "uixTxrSpot_YangWorking",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "Ok, this is as good as I can do, I can't manage more than four full crews, these guys are animals when you take your eye off of 'em for even a moment!",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_persistent_mechtech_crew_3"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 20,
+    "PurchaseCost" : 500000,
+    "AdditionalCost" : 1000,
+    "Tags" : {
+        "items" : [
+            "uds_persistent_mechtech_crew_4"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+ 		{
+			"typeString" : "System.Int32",
+			"name" : "MechTechSkill",
+			"value" : 1,
+			"valueConstant" : ""
+		},
+		{
+            "typeString": "System.Float",
+            "name": "MT_WORKER_EFF_3",
+            "value": 0.75,
+            "set" : true,
+            "valueConstant": ""
+        },
+		{
+            "typeString": "System.Int32",
+            "name": "MT_WORKER_ACTIVE_3",
+            "value": 1,
+            "set" : true,
+            "valueConstant": ""
+        }
+    ]
+}

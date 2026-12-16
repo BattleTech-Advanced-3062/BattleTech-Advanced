@@ -1,0 +1,43 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_hamilcar_morale_arcade",
+        "Name" : "Arcade",
+        "Details" : "Since the <i>Hamilcar</i> is primarily intended for zero-G operations, crews were expected to have a lot of downtime. One thing that might be fun to do in that downtime would be to get some gaming time in. And besides, who doesn't love a little <i>Pac-Man 3055</i>?",
+        "Icon" : "uixSvgIcon_shipUpgrade_arcade"
+    },
+    "Illustration" : "uixTxrSpot_Arcade",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_SumireDefault",
+    "AssignedCastDescription": "Seriously Commander, let's get some games going on. A little friendly tournament would do everyone some good!",
+    "RequiredModules" : {
+        "items" : [	
+            "argoUpgrade_uds_hamilcar_power_2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 14,
+    "PurchaseCost" : 300000,
+    "AdditionalCost" : 350,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_arcade"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "Morale",
+			"value" : 3,
+			"valueConstant" : ""
+		}        
+    ]
+}

@@ -1,0 +1,210 @@
+{
+  "Description": {
+    "Id": "dosojinBase",
+    "Name": "Dosojin",
+    "LongDescription": "The Dosojin is an unusual vessel, being a DropShip primarily designed for intra-system cargo hauling in larger and more industrialized planetary systems. However, the same modular cargo pods that give the Dosojin such flexibility as a cargo vessel also can be repurposed to be extremely useful as a combat DropShip, leading to the ship's adoption by various small mercenary commands with a creative technical team and enogugh imagination to make something unique out of the pods."
+  },
+  "Visuals": {
+    "assetBundleId": "chrprfvhcl_uds_dosojin",
+    "prefabPath": "assets/character/vehicle/prefabs/uds/chrprfvhcl_uds_dosojin.prefab",
+    "attachEngineGlow": "ap_engine_lights_1",
+    "attachDecal": "ap_decal",
+    "attachesEngines": [ "ap_engine_jets_1" ],
+    "CombatVisuals" :
+    {
+      "VerticalLanding": false,
+      "LocalPosition" : [ 0.0, 0.0, 0.0 ],
+      "LocalScale" : [ 1.0, 1.0, 1.0 ],
+      "LocalRotationEuler" : [ 0.0, 0.0, 0.0 ]
+    }
+  },
+  "Costs": {
+    "purchase": 3250000,
+    "upkeep": 20000,
+    "drop": 0
+  },
+  "Berths" : {
+    "BasePilots" : 8,
+    "MaxPilots" : 24
+  },
+  "Requirements": {
+    "eventTag": "uds_require_dropship_dosojin",
+    "factionReputation": 100,
+    "mustBeAllied": false,
+    "planetTags": [ "planet_industry_electronics", "planet_pop_large" ]
+  },
+  "HangarBays": [
+    { "bayId" : "BASE_HANGER", "baseBays": 4, "maxBays": 8 },
+    { "bayId" : "vehicle_bays", "baseBays": 2, "maxBays" : 8 },
+    { "bayId" : "battle_armor_bays", "baseBays": 0, "maxBays" : 0 }
+  ],
+  "DropBays": {
+    "labels": [ "Lance Alpha", "Lance Beta" ],
+    "baseTonnage": 300,
+    "maxTonnage": 600,
+    "slots": [
+      [ "default_mech_tank_slot", "default_mech_tank_slot", "default_mech_tank_slot", "default_mech_tank_slot" ],
+      [ "default_mech_tank_slot", "default_mech_tank_slot", "default_mech_tank_slot", "default_mech_tank_slot" ]
+    ]
+  },
+  "Upgrades": [
+    {
+      "categoryId": "information",
+      "headerText": "Ship Information",
+      "icon": "scroll-unfurled",
+      "systems": [
+        {
+          "systemId": "ship_info",
+          "headerText": "Ship History",
+          "innateUpgrades": [
+            "argoUpgrade_uds_dosojin_class_information",
+            "argoUpgrade_uds_dosojin_history"
+          ],
+          "optionalUpgrades": []
+        }
+      ]
+    },
+    {
+      "categoryId": "core_systems",
+      "headerText": "Core Systems",
+      "icon": "lv_brass-eye",
+      "systems": [
+        {
+          "systemId": "structure",
+          "headerText": "Dropship Structure",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_dosojin_structure_1",
+            "argoUpgrade_uds_dosojin_structure_2"
+          ]
+        },
+        {
+          "systemId": "main_engine",
+          "headerText": "Main Engines",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_dosojin_thrust_1",
+            "argoUpgrade_uds_dosojin_thrust_2",
+            "argoUpgrade_uds_dosojin_thrust_3"
+          ]
+        },
+        {
+          "systemId": "power_plant",
+          "headerText": "Power Plant",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_dosojin_power_1",
+            "argoUpgrade_uds_dosojin_power_2"
+          ]
+        }
+      ]
+    }, 
+    {
+      "categoryId": "combat",
+      "headerText": "Combat Systems",
+      "icon": "uixSvgIcon_shipUpgrade_typeCombat",
+      "systems": [
+        {
+          "systemId": "drop_tonnage",
+          "headerText": "Drop Tonnage",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_dosojin_combat_drop_tonnage_1",
+            "argoUpgrade_uds_dosojin_combat_drop_tonnage_2"
+          ]
+        }
+      ]
+    },
+    {
+      "categoryId": "pods1and2",
+      "headerText": "Modular Pods 1 and 2",
+      "icon": "uixSvgIcon_shipUpgrade_typeSystemSupport",
+      "systems": [
+        {
+          "systemId": "pod_1",
+          "headerText": "Modular Pod 1",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_dosojin_mech_hangars_1",
+            "argoUpgrade_uds_dosojin_tank_hangars_1",
+            "argoUpgrade_uds_dosojin_repair_cranes"
+          ]
+        },
+        {
+          "systemId": "pod_2",
+          "headerText": "Modular Pod 2",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_dosojin_crew_berths_1",
+            "argoUpgrade_uds_dosojin_crew_berths_2",
+            "argoUpgrade_uds_dosojin_aerospace_bay1_1",
+            "argoUpgrade_uds_dosojin_aerospace_bay1_2"
+          ]
+        }
+      ]
+    },
+    {
+      "categoryId": "pods3and4",
+      "headerText": "Modular Pods 3 and 4",
+      "icon": "uixSvgIcon_shipUpgrade_typeCombat",
+      "systems": [
+        {
+          "systemId": "pod_3",
+          "headerText": "Modular Pod 3",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_dosojin_medbay_1",
+            "argoUpgrade_uds_dosojin_medbay_2",
+            "argoUpgrade_uds_dosojin_morale_gym"
+          ]
+        },
+        {
+          "systemId": "pod_4",
+          "headerText": "Modular Pod 4",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_dosojin_artillery_1",
+            "argoUpgrade_uds_dosojin_morale_lounge",
+            "argoUpgrade_uds_dosojin_morale_arcade"
+          ]
+        }
+      ]
+    },
+    {
+      "categoryId": "personnel",
+      "headerText": "Personnel Upgrades",
+      "icon": "uixSvgIcon_shipUpgrade_typePersonnel",
+      "systems": [
+        {
+          "systemId": "medtech_crews",
+          "headerText": "Med Crews",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_persistent_medtech_crew_1"
+          ]
+        },
+        {
+          "systemId": "mechtech_crews",
+          "headerText": "Tech Crews",
+          "innateUpgrades": [
+            "argoUpgrade_uds_persistent_mechtech_crew_1"
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_persistent_mechtech_crew_2"
+          ]
+        }
+      ]
+    }
+  ]
+
+
+}

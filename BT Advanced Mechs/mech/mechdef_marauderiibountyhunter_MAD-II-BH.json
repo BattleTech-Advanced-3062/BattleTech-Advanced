@@ -6,8 +6,7 @@
 			"unit_innerspheremech",
 			"NOSALVAGE",
 			"BLACKLISTED"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_marauderiibountyhunter_MAD-II-BH",
 	"HeraldryID": null,
@@ -24,8 +23,7 @@
 		"Icon": "uixTxrIcon_marauderii"
 	},
 	"RequiredToSpawnCompanyTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MinAppearanceDate": null,
 	"prefabOverride": null,

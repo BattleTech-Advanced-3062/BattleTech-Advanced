@@ -1,0 +1,230 @@
+{
+  "Description": {
+    "Id": "overlordcBase",
+    "Name": "Overlord-C",
+    "LongDescription": "The Overlord is one of the primary BattleMech transport DropShips in the Inner Sphere and the largest in active production post-Star League, apart from its Clan derivative, the Overlord-C. The Overlord-C is the actual largest combat transport in production in the modern era and is capable of carrying a full Clan Cluster into combat. While the vessel superficially resembles the Overlord externally, it is actually quite different internally and even masses noticeably more than its progenitor."
+  },
+  "Visuals": {
+    "assetBundleId": "chrprfvhcl_uds_overlord",
+    "prefabPath": "assets/character/vehicle/prefabs/uds/chrprfvhcl_uds_overlord.prefab",
+    "attachEngineGlow": "ap_engine_lights_1",
+    "attachDecal": "ap_decal",
+    "attachesEngines": [ "ap_engine_jets_1", "ap_engine_jets_2", "ap_engine_jets_3", "ap_engine_jets_4", "ap_engine_jets_5", "ap_engine_jets_6" ],
+    "CombatVisuals" :
+    {
+      "VerticalLanding": true,
+      "LocalPosition" : [ 0.0, 0.0, 0.0 ],
+      "LocalScale" : [ 1.0, 1.0, 1.0 ],
+      "LocalRotationEuler" : [ 270.0, 0.0, 0.0 ]
+    }
+  },
+  "Costs": {
+    "purchase": 12500000,
+    "upkeep": 150000,
+    "drop": 0
+  },
+  "Berths" : {
+    "BasePilots" : 15,
+    "MaxPilots" : 45
+  },
+  "Requirements": {
+    "eventTag": "uds_require_dropship_overlord",
+    "factionReputation": 100,
+    "mustBeAllied": false,
+    "planetTags": [ "planet_industry_electronics", "planet_pop_large" ]
+  },
+  "HangarBays": [
+    { "bayId" : "BASE_HANGER", "baseBays": 15, "maxBays": 45 },
+    { "bayId" : "vehicle_bays", "baseBays": 0, "maxBays" : 0 },
+    { "bayId" : "battle_armor_bays", "baseBays": 0, "maxBays" : 0 }
+  ],
+  "DropBays": {
+    "labels": [ "Star Alpha", "Star Beta", "Star Gamma" ],
+    "baseTonnage" : 900,
+    "maxTonnage": 1800,
+    "slots": [
+      [ "default_mech_slot", "default_mech_slot", "default_mech_slot", "default_mech_slot", "default_mech_slot" ],
+      [ "default_mech_slot", "default_mech_slot", "default_mech_slot", "default_mech_slot", "default_mech_slot" ],
+      [ "default_mech_slot", "default_mech_slot", "default_mech_slot", "default_mech_slot", "default_mech_slot" ]
+    ]
+  },
+  "Upgrades": [
+    {
+      "categoryId": "information",
+      "headerText": "Ship Information",
+      "icon": "scroll-unfurled",
+      "systems": [
+        {
+          "systemId": "ship_info",
+          "headerText": "Ship History",
+          "innateUpgrades": [
+            "argoUpgrade_uds_overlordc_history"
+          ],
+          "optionalUpgrades": []
+        }
+      ]
+    },
+    {
+      "categoryId": "core_systems",
+      "headerText": "Core Systems",
+      "icon": "lv_brass-eye",
+      "systems": [
+        {
+          "systemId": "structure",
+          "headerText": "Dropship Structure",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_overlordc_structure_1",
+            "argoUpgrade_uds_overlordc_structure_2",
+            "argoUpgrade_uds_overlordc_structure_3"
+          ]
+        },        
+        {
+          "systemId": "main_engine",
+          "headerText": "Main Engines",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_overlordc_thrust_1",
+            "argoUpgrade_uds_overlordc_thrust_2"
+          ]
+        },
+        {
+          "systemId": "power_plant",
+          "headerText": "Power Plant",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_overlordc_power_1",
+            "argoUpgrade_uds_overlordc_power_2",
+            "argoUpgrade_uds_overlordc_power_3"
+          ]
+        }        
+      ]
+    },
+    {
+      "categoryId": "combat",
+      "headerText": "Combat Systems",
+      "icon": "uixSvgIcon_shipUpgrade_typeCombat",
+      "systems": [
+        {
+          "systemId": "drop_tonnage",
+          "headerText": "Drop Tonnage",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_overlordc_combat_drop_tonnage_1",
+            "argoUpgrade_uds_overlordc_combat_drop_tonnage_2",
+            "argoUpgrade_uds_overlordc_combat_drop_tonnage_3"
+          ]
+        },
+        {
+          "systemId": "satellite",
+          "headerText": "Recon",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_overlordc_satellite_1",
+            "argoUpgrade_uds_overlordc_satellite_2"
+          ]
+        }
+      ]
+    },
+    {
+      "categoryId": "maintenance",
+      "headerText": "Maintenance Systems",
+      "icon": "uixSvgIcon_shipUpgrade_typeSystemSupport",
+      "systems": [
+        {
+          "systemId": "maintenance_hangars",
+          "headerText": "Mech Hangar Expansion",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_overlordc_mech_hangars_1",
+            "argoUpgrade_uds_overlordc_mech_hangars_2"
+          ]
+        },
+        {
+          "systemId": "maintenance_repair",
+          "headerText": "Unit Repair",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_overlordc_repair_cranes",
+            "argoUpgrade_uds_overlordc_repair_elevator_1",
+            "argoUpgrade_uds_overlordc_repair_elevator_2",
+            "argoUpgrade_uds_overlordc_repair_trolly"
+          ]
+        },
+        {
+          "systemId": "mechtech_crews",
+          "headerText": "Tech Crews",
+          "innateUpgrades": [
+            "argoUpgrade_uds_persistent_mechtech_crew_1"
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_persistent_mechtech_crew_2",
+            "argoUpgrade_uds_persistent_mechtech_crew_3",
+            "argoUpgrade_uds_persistent_mechtech_crew_4"
+          ]
+        }
+      ]
+    },
+     {
+      "categoryId": "personnel",
+      "headerText": "Personnel Upgrades",
+      "icon": "uixSvgIcon_shipUpgrade_typePersonnel",
+      "systems": [
+        {
+          "systemId": "personnel_crew_berths",
+          "headerText": "Crew Berths",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_overlordc_crew_berths_1",
+            "argoUpgrade_uds_overlordc_crew_berths_2"
+          ]
+        },
+        {
+          "systemId": "med_bays",
+          "headerText": "Med Bays",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_overlordc_medbay_1",
+            "argoUpgrade_uds_overlordc_medbay_2",
+            "argoUpgrade_uds_overlordc_medbay_3"
+          ]
+        },
+        {
+          "systemId": "medtech_crews",
+          "headerText": "Med Crews",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_persistent_medtech_crew_1",
+            "argoUpgrade_uds_persistent_medtech_crew_2",
+            "argoUpgrade_uds_persistent_medtech_crew_3"
+          ]
+        },
+        {
+          "systemId": "recreation",
+          "headerText": "Recreation",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_overlordc_morale_gym",
+            "argoUpgrade_uds_overlordc_morale_library_1",
+            "argoUpgrade_uds_overlordc_morale_library_2",
+            "argoUpgrade_uds_overlordc_morale_lounge_1",
+            "argoUpgrade_uds_overlordc_morale_lounge_2"
+          ]
+        }
+      ]
+    }
+  ]
+
+
+}

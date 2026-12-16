@@ -1,0 +1,39 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_overlord_structure_1",
+        "Name" : "Retempered Structural Walls",
+        "Details" : "This <i>Overlord</i> has seen a lot of action in its lifetime and its internals could use some updating. The structure, while functional, definitely needs some work to bring up to a better modern standard and that starts with the internal walls.",
+        "Icon" : "uixSvgIcon_shipUpgrade_structure0"
+    },
+    "Illustration" : "uixTxrSpot_ArgoStructure0",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "STRUCTURE",
+    "AssignedCastDefId": "castDef_FarahDefault",
+    "AssignedCastDescription": "The ship's actually in decent shape despite almost 80 years of service, we're not in danger of it collapsing in on itself, but it would definitely appreciate a clean up.",
+    "RequiredModules" : {
+        "items" : [
+		],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 12,
+    "PurchaseCost" : 235000,
+    "AdditionalCost" : 275,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_structure1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+        
+    ],
+	"Actions" : [
+	]
+}

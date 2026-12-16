@@ -1,0 +1,55 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_overlord_thrust_1",
+        "Name" : "Upgraded Core Drive",
+        "Details" : "The <i>Overlord</i>'s drive is decent but slow. These old V450 drives were good back in their day but are somewhat outdated these days. We can upgrade to a newer-spec V750 drive, that should net some decent speed increases during transits.",
+        "Icon" : "uixSvgIcon_shipUpgrade_drive1"
+    },
+    "Illustration" : "uixTxrSpot_ArgoDrive1",
+    "Location" : "ENGINEERING",
+    "shipUpgradeCategoryID" : "DRIVE_SYSTEM",
+    "AssignedCastDefId": "castDef_FarahDefault",
+    "AssignedCastDescription": "The drives are functional, just slow, Commander. The V750 would be a large upgrade.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_overlord_structure_2",
+            "argoUpgrade_uds_overlord_power_2"
+		],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 18,
+    "PurchaseCost" : 350000,
+    "AdditionalCost" : 500,
+    "Tags" : {
+        "items" : [
+            "uds_overlord_thrust_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Single",
+			"name" : "DriveTravelMultiplier",
+			"value" : 0.9,
+			"set" : true,
+			"valueConstant" : ""
+		},
+		{
+			"typeString" : "System.Single",
+			"name" : "DriveTravelMultiplier_Display",
+			"value" : 10,
+			"set" : true,
+			"valueConstant" : ""
+		} 		
+    ],
+	"Actions" : [
+
+	]
+}

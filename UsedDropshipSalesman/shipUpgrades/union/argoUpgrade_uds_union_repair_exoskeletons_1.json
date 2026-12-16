@@ -1,0 +1,41 @@
+{
+    "Description": {
+        "Cost": 0,
+        "Rarity": 0,
+        "Purchasable": true,
+        "UIName": "",
+        "Id": "argoUpgrade_uds_union_repair_exoskeletons_1",
+        "Name": "Powered Repair Exoskeletons",
+        "Details": "The <i>Union</i> actually has hook-ups for powered exoskeletons in the Mech Hangar. They're clunky and slow but they'd let our techs move around 'Mech components much easier without the need for pallet jacks and forklifts, definitely speeding up refit times.",
+        "Icon": "uixSvgIcon_shipUpgrade_refitharness"
+    },
+    "Illustration": "uixTxrSpot_YangWorking",
+    "Location": "MECH_BAY",
+    "shipUpgradeCategoryID": "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "Most industrial stations have simple powered exoskeletons to help lifting heavy supplies around. Having a few in the Hangar would help ammo reloading for sure.",
+    "RequiredModules": {
+        "items": [
+            "argoUpgrade_uds_union_power_2"
+        ],
+        "tagSetSourceFile": ""
+    },
+    "Requirements": [],
+    "TechCost": 10,
+    "PurchaseCost": 450000,
+    "AdditionalCost": 1000,
+    "Tags": {
+        "items": [
+            "uds_union_repair_exoskeletons_1"
+        ],
+        "tagSetSourceFile": ""
+    },
+    "Stats": [
+        {
+            "typeString": "System.Int32",
+            "name": "MechTechSkill",
+            "value": 1,
+            "valueConstant": ""
+        }
+    ]
+}

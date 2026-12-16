@@ -1,0 +1,36 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_titan_aerospace_bay3_1",
+        "Name" : "Aerospace Bay 3",
+        "Details" : "The <i>Titan</i> was designed as a dedicated aerospace carrier. It has capacity for multiple aerospace fighter bays, of which this is the tertiary bay. With this opened up, we can fill it with some fighters and get some aerospace fighter support in combat.",
+        "Icon" : "aerospace-pilot"
+    },
+    "Illustration" : "uixTxrSpot_UnidentifiedObject",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_SumireDefault",
+    "AssignedCastDescription": "",
+    "RequiredModules" : {
+        "items" : [	
+
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 5,
+    "PurchaseCost" : 50000,
+    "AdditionalCost" : 500,
+    "Tags" : {
+        "items" : [
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+    ]
+}

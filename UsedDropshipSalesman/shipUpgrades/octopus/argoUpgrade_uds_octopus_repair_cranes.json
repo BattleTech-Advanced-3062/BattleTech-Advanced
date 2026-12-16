@@ -1,0 +1,44 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_octopus_repair_cranes",
+        "Name" : "6 Axis Crane System",
+        "Details" : "The original team that refit the <i>Octopus</i> into a combat DropShip apparently had plans for a multi-axis crane system in their makeshift Mech Bay. It was never finished but the hookups are still in place. If we finished that system it'd definitely save us some time on refits.",
+        "Icon" : "uixSvgIcon_shipUpgrade_repairscaffold"
+    },
+    "Illustration" : "uixTxrSpot_YangWorking",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "Cables and pulleys can get you so far but if you want the best results then you really need a proper crane system.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_octopus_combat_drop_tonnage_1",
+            "argoUpgrade_uds_octopus_power_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+
+    ],
+    "TechCost" : 12,
+    "PurchaseCost" : 220000,
+    "AdditionalCost" : 400,
+    "Tags" : {
+        "items" : [
+            "uds_octopus_repair_cranes"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+        {
+            "typeString": "System.Int32",
+            "name": "MechTechSkill",
+            "value": 3,
+            "valueConstant": ""
+        }        
+    ]
+}

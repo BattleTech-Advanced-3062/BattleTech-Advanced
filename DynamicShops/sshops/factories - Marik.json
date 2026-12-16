@@ -65,6 +65,13 @@
 		"items": "BTA_List_Gibson"
 	},
 	{
+		"name": "Clipperton",
+		"conditions": {
+			"tag": "planet_name_clipperton",
+		},
+		"items": "BTA_List_Clipperton"
+	},
+	{
 		"name": "Irian",
 		"conditions": {
 			"tag": "planet_name_irian",
@@ -198,5 +205,12 @@
 			"tag": "planet_name_regulus"
 		},
 		"items": "BTA_List_Regulus"
+	},
+	{
+		"name": "Dalton",
+		"conditions": {
+			"tag": "planet_name_dalton"
+		},
+		"items": "BTA_List_Dalton"
 	}
 ]

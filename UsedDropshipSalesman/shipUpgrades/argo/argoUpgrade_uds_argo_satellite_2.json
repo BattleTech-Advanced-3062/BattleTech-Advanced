@@ -1,0 +1,51 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_argo_satellite_2",
+        "Name" : "Satellite Ping: Penalty",
+        "Details" : "The <i>Argo</i> has the ability to release a small satellite into orbit over our chosen battlefields. This satellite can then be tapped into mid-combat to provide vision into the fog of war on those battlefields, letting us get distinct snapshots of enemy units mid-battle while impairing their accuracy as well.\r\n\r\n<b><color=#F79232>Enables a satellite ping during combat, which grants limited vision of a targeted area for a single round while also inflicting an accuracy penalty on the target's weapon attacks. This ping has a radius of 100 meters and can be 3 times per mission with a 3 round cooldown between activations.</color></b>\n\n <b><color=#e51717>This upgrade is exclusionary with Satellite Ping: Vision, you can only have one or the other.</color></b>",
+        "Icon" : "radar-sweep"
+    },
+    "Illustration" : "uixTxrSpot_UnidentifiedObject",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_SumireDefault",
+    "AssignedCastDescription": "Commander, this satellite ping will be invaluable in helping us get a look at the enemy in combat. Forewarned is forearmed, as they say.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_structure1",
+            "argoUpgrade_power1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        {
+            "ExclusionTags" : {
+                "items" : [
+                    "uds_argo_satellite_purchased"
+                ]
+            }
+        }
+    ],
+    "TechCost" : 8,
+    "PurchaseCost" : 300000,
+    "AdditionalCost" : 1000,
+    "Tags" : {
+        "items" : [
+            "uds_argo_satellite_2",
+            "uds_argo_satellite_purchased"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.String",
+			"name" : "UDS_COMBAT_BTN_2_ABILITYDEF_ID",
+			"value" : "AbilityDefCMD_UDS_Art_Satellite_Ping_Small",
+			"valueConstant" : ""
+		}
+    ]
+}

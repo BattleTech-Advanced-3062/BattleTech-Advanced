@@ -1,7 +1,7 @@
 {
 	"Name": "BT Advanced Core",
 	"Enabled": true,
-	"Version": "20.3",
+	"Version": "21.0",
 	"Description": "For files that have nowhere else to live and are fundamental to the modpack's functionality.",
 	"DataAddendumEntries": [
 		{
@@ -9,9 +9,9 @@
 			"path": "AmmoCategory.json"
 		},
 		{
-            "name": "BattleTech.ContractTypeEnumeration",
-            "path": "ContractType.json"
-        },
+			"name": "BattleTech.ContractTypeEnumeration",
+			"path": "ContractType.json"
+		},
 		{
 			"name": "BattleTech.WeaponCategoryEnumeration",
 			"path": "WeaponCategory.json"
@@ -69,7 +69,7 @@
 		"VehicleEvasivePipsGainiedAdditionalFix",
 		"VIPadvanced",
 		"Mission Control",
-		"BiggerDrops",
+		"UsedDropshipSalesman",
 		"Timeline",
 		"BTA Events",
 		"BT Advanced Starters",
@@ -111,7 +111,9 @@
 		"SwordOfRestoration",
 		"HeraldryPicker",
 		"BT_SpendThatXp",
-		"OmniArmorLock"
+		"OmniArmorLock",
+		"FreeMechbayPatch",
+		"MultiTasker"
 	],
 	"OptionallyDependsOn": [
 		"FlashpointEnabler"
@@ -172,7 +174,10 @@
 		"MASH",
 		"ContractSort",
 		"DontShootTheDead",
-		"BT_Extended"
+		"BT_Extended",
+		"ContractTime",
+		"Repair Bays",
+		"BiggerDrops"
 	],
 	"Manifest": [
 		{
@@ -229,14 +234,14 @@
 			"Type": "PilotDef",
 			"Path": "pilot"
 		},
-        {
-            "Type": "CCHardpoints",
-            "Path": "settings/hardpoints"
-        },
-        {
-            "Type": "CCUnitTypes",
-            "Path": "settings/unitTypes",
-            "ShouldMergeJSON": false
-        }
+		{
+			"Type": "CCHardpoints",
+			"Path": "settings/hardpoints"
+		},
+		{
+			"Type": "CCUnitTypes",
+			"Path": "settings/unitTypes",
+			"ShouldMergeJSON": false
+		}
 	]
 }

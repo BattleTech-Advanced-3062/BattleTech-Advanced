@@ -1,0 +1,42 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_hamilcar_power_2",
+        "Name" : "Modern Power Routing",
+        "Details" : "The <i>Hamilcars</i>'s power routing systems are good but they're modelled on 2900s designs. We can do better at this point.",
+        "Icon" : "uixSvgIcon_shipUpgrade_power2"
+    },
+    "Illustration" : "uixTxrSpot_EngineeringInnards",
+    "Location" : "ENGINEERING",
+    "shipUpgradeCategoryID" : "POWER_SYSTEM",
+    "AssignedCastDefId": "castDef_FarahDefault",
+    "AssignedCastDescription": "Again, this is a case where Irian's engineers used tried and true technologies without thinking about future expansion or modern techniques. It works but it could be much better.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_hamilcar_power_1",
+            "argoUpgrade_uds_hamilcar_structure_1"
+		],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+
+    ],
+    "TechCost" : 16,
+    "PurchaseCost" : 470000,
+    "AdditionalCost" : 500,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_power2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+
+    ],
+	"Actions" : [
+
+	]
+}

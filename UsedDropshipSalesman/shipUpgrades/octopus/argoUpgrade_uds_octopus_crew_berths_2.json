@@ -1,0 +1,44 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_octopus_crew_berths_2",
+        "Name" : "Crew Berths Maximization",
+        "Details" : "Well good news, Commander, we found another row of rooms behind a false wall on the <i>Octopus</i>'s crew deck that we could repurpose for more crew berths.",
+        "Icon" : "uixSvgIcon_shipUpgrade_podBeta"
+    },
+    "Illustration" : "uixTxrSpot_ArgoPod",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_DariusDefault",
+    "AssignedCastDescription": "No, I don't know why the ship's original owners put up a false wall that blocked off an entire corridor on the crew deck, don't ask.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_octopus_crew_berths_1",
+            "argoUpgrade_uds_octopus_power_2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+
+    ],
+    "TechCost" : 10,
+    "PurchaseCost" : 60000,
+    "AdditionalCost" : 100,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_crewquarters2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "UDS_ADDITIONAL_BERTHS",
+			"value" : 4,
+			"valueConstant" : ""
+		}
+    ]
+}

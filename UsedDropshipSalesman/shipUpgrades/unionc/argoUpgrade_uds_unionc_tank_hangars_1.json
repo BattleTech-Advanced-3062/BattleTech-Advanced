@@ -1,0 +1,43 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_unionc_tank_hangars_1",
+        "Name" : "Tank Cubicles 1",
+        "Details" : "Oddly, the <i>Union-C</i> has a bit of spare space that, while it can't quite fit a BattleMech, could possibly fit a combat vehicle or two. We should be able to squeeze a couple of vees in the hangar, with enough work.",
+        "Icon" : "vee-a3"
+    },
+    "Illustration" : "uixTxrSpot_YangWorking",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "It's not quite the best I can do, Commander, we have a little space left after this too.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_unionc_power_1",
+            "argoUpgrade_uds_unionc_structure_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 12,
+    "PurchaseCost" : 285000,
+    "AdditionalCost" : 350,
+    "Tags" : {
+        "items" : [
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "UDS_ADDITIONAL_HANGARS_vehicle_bays",
+			"value" : 2,
+			"valueConstant" : ""
+		}
+    ]
+}

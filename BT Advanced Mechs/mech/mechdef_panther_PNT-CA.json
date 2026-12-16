@@ -2,6 +2,7 @@
 	"MechTags": {
 		"items": [
 			"unit_release",
+            "unit_c3slave",
 			"unit_rarity_6",
 			"unit_mech",
 			"unit_innerspheremech",
@@ -92,8 +93,7 @@
 			"SelfEmployed",
 			"FlakJackals",
 			"unit_legal"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_panther_PNT-CA",
 	"HeraldryID": null,

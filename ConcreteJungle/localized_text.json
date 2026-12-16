@@ -1,0 +1,30 @@
+{
+  "Labels": {
+    "FT_IED_DEFAULT": "Explosive IED",
+    "FT_IED_HE": "High Explosive IED",
+    "FT_IED_INFERNO": "Inferno IED",
+    "FT_IED_VBIED": "Vibration IED",
+    "TURRET_DEATH": "{0} DESTROYED"
+  },
+  "Quips": {
+    "ExplosiveAmbush": [
+      "Watch your step",
+      "Pushing the plunger",
+      "Boom goes the dynamite",
+      "Not this time invaders",
+      "Blast them!"
+    ],
+    "InfantryAmbush": [
+      "Wrong neighborhood, mechwarriors!",
+      "Concentrate on the lead!",
+      "Open fire!",
+      "Fire, fire, fire!",
+      "Focus on the critical points!",
+      "Welcome to the jungle!"
+    ],
+    "SpawnAmbush": [
+      "Charge!",
+      "Get'em boys!"
+    ]
+  }
+}

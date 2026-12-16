@@ -62,8 +62,7 @@
 			"BlackWidowCompany",
 			"MacksMercs",
 			"unit_legal"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_icarusii_ICR-4R",
 	"HeraldryID": null,
@@ -80,8 +79,7 @@
 		"Icon": "uixTxrIcon_icarusii"
 	},
 	"RequiredToSpawnCompanyTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MinAppearanceDate": null,
 	"prefabOverride": null,

@@ -1,0 +1,22 @@
+{
+    "Description" : {
+        "Id" : "SimGameStatDesc_MT_WORKER_ACTIVE_4",
+        "Name" : "Bay 5 Active",
+        "Details" : "Indicates whether Bay 5 is available to receive work orders.",
+        "Icon" : null
+    },
+    "setResult" : "",
+    "positiveResult" : "",
+    "negativeResult" : "",
+
+    "temporalSetResult" : "",
+    "temporalPositiveResult" : "",
+    "temporalNegativeResult" : "",
+
+	"temporalPositiveResultEnd" : "",
+    "temporalNegativeResultEnd" : "",
+
+    "infinitiveSetResult" : "",
+    "infinitivePositiveResult" : "",
+    "infinitiveNegativeResult" : ""
+}

@@ -24,8 +24,7 @@
 			"ai_surrounded_normal",
 			"unit_legal",
 			"unit_bracket_high"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_warhawk_WHK-NQ",
 	"HeraldryID": null,
@@ -42,8 +41,7 @@
 		"Icon": "uixTxrIcon_warhawk"
 	},
 	"RequiredToSpawnCompanyTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MinAppearanceDate": null,
 	"prefabOverride": null,
