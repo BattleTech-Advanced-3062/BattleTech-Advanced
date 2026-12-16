@@ -22,8 +22,7 @@
 			"planet_other_megacity",
 			"planet_name_electra",
 			"planet_faction_davion"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"SupportedBiomes": [
 		"desertParched",
@@ -32,12 +31,10 @@
 		"urbanHighTech"
 	],
 	"MapRequiredTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MapExcludedTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"FuelingStation": false,
 	"JumpDistance": 14,

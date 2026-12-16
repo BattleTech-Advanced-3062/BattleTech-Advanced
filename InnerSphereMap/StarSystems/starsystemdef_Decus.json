@@ -23,20 +23,17 @@
 			"planet_industry_poor",
 			"planet_other_pirate",
 			"planet_faction_liao"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"SupportedBiomes": [
 		"lunarVacuum",
 		"martianVacuum"
 	],
 	"MapRequiredTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MapExcludedTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"FuelingStation": false,
 	"JumpDistance": 3,

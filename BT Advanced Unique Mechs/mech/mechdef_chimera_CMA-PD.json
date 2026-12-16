@@ -15,8 +15,7 @@
 			"unit_rarity_1",
 			"SolarisVIIMercLeague",
 			"unit_legal"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_chimera_CMA-PD",
 	"HeraldryID": null,
@@ -33,8 +32,7 @@
 		"Icon": "uixTxrIcon_chimera"
 	},
 	"RequiredToSpawnCompanyTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MinAppearanceDate": null,
 	"prefabOverride": null,

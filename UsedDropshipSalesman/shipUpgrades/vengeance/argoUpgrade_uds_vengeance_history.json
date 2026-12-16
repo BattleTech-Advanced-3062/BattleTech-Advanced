@@ -1,0 +1,30 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_vengeance_history",
+        "Name" : "Vengeance History",
+        "Details" : "This \"upgrade\" simply details the fictional history of this specific <i>Vengeance</i>. It has no mechanical effect and is purely for player enjoyment.\r\n\r\n<b><color=#F79232>Original Ship Name:</color></b> <i>Raven</i>\r\n\r\n<b><color=#F79232>Original Ship Introduction Date:</color></b> 2987.\r\n\r\n<b><color=#F79232>First Conflict:</color></b> Battle of Sevren (2989).\r\n\r\n<b><color=#F79232>Most Recent Prior Owner:</color></b> Amphigean Light Assault Group, Draconis Combine Mustered Soldiery.\r\n\r\n<b><color=#F79232>Biographical Information:</color></b> The <i>Raven</i> was constructed by Tomori Trans Industrial at Chatham in the Draconis Combine in 2987. It was sold to the Amphigean Light Assault Group and almost immediately saw action in the battle for control of the Sevren system in 2989. The <i>Raven</i> acquited itself well in the battle, though it was ultimately lost and the Lyran Commonwealth took control over the system. After the Battle of Sevren, the <i>Raven</i> served with the ALAG for several decades before being sold to the 1st Tyr in the Lyran Commonwealth during a bad year for the ALAG's finances. Eventually, once the Free Rasalhague Republic was formed and the 1st Tyr was disbanded, the <i>Raven</i> was sent to serve with the 1st Drakøns Regiment, where it would serve until the regiment was destroyed in 3050. From there, the <i>Raven</i>'s history grows murky. Eventually though, it came into possession of the Commander for their mercenary unit.",
+        "Icon" : "uixSvgIcon_shipUpgrade_library"
+    },
+    "Illustration" : "uixTxrSpot_ComputerScreen",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_bloodydoves",
+    "AssignedCastDescription": "I hope you enjoy this brief look at your <i>Leopard</i>'s fictional history!",
+    "RequiredModules" : {
+        "items" : [],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [],
+    "TechCost" : 0,
+    "PurchaseCost" : 0,
+    "AdditionalCost" : 0,
+    "Tags" : {
+        "items" : [],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : []
+}

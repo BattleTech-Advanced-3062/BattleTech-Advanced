@@ -1,0 +1,44 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_fortress_crew_berths_3",
+        "Name" : "Crew Berths Maximization",
+        "Details" : "The <i>Fortress</i> has enough space for one more expansion to the crew berths so we might as well open the crew decks a little further.",
+        "Icon" : "uixSvgIcon_shipUpgrade_podGamma"
+    },
+    "Illustration" : "uixTxrSpot_Barracks",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_DariusDefault",
+    "AssignedCastDescription": "This is as many people as we can comfortably bunk on the ship but it's a lot of crew. We should be good for the foreseeable future here.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_fortress_structure_2",
+            "argoUpgrade_uds_fortress_crew_berths_2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+
+    ],
+    "TechCost" : 16,
+    "PurchaseCost" : 350000,
+    "AdditionalCost" : 350,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_crewquarters3"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "UDS_ADDITIONAL_BERTHS",
+			"value" : 5,
+			"valueConstant" : ""
+		}
+    ]
+}

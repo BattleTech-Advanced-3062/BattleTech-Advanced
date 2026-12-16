@@ -119,8 +119,7 @@
 			"SelfEmployed",
 			"FlakJackals",
 			"unit_legal"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_sentinel_STN-3L",
 	"HeraldryID": null,
@@ -137,8 +136,7 @@
 		"Icon": "uixTxrIcon_sentinel"
 	},
 	"RequiredToSpawnCompanyTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MinAppearanceDate": null,
 	"prefabOverride": null,

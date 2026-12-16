@@ -1,0 +1,22 @@
+{
+    "Description" : {
+        "Id" : "SimGameStatDesc_MT_WORKER_PURCH_2",
+        "Name" : "Bay 3 Purchased",
+        "Details" : "Indicates whether Bay 3 has been purchased.",
+        "Icon" : null
+    },
+    "setResult" : "",
+    "positiveResult" : "",
+    "negativeResult" : "",
+
+    "temporalSetResult" : "",
+    "temporalPositiveResult" : "",
+    "temporalNegativeResult" : "",
+
+	"temporalPositiveResultEnd" : "",
+    "temporalNegativeResultEnd" : "",
+
+    "infinitiveSetResult" : "",
+    "infinitivePositiveResult" : "",
+    "infinitiveNegativeResult" : ""
+}

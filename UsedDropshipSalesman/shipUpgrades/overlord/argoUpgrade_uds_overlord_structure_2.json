@@ -1,0 +1,40 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_overlord_structure_2",
+        "Name" : "Resurfaced Hull",
+        "Details" : "With the internal walls retempered, it's time to turn our attention to the exterior of the vessel. There's micro-fractures in a few places on the hull that, unchecked, could become real issues over time. Best to fix it now while it's affordable and easy to do.",
+        "Icon" : "uixSvgIcon_shipUpgrade_structure1"
+    },
+    "Illustration" : "uixTxrSpot_ArgoStructure1",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "STRUCTURE",
+    "AssignedCastDefId": "castDef_FarahDefault",
+    "AssignedCastDescription": "Again, these fractures aren't likely to suck us out into space or anything, this is preventative maintenance more than it is emergency maintenance.",
+    "RequiredModules" : {
+        "items" : [
+			"argoUpgrade_uds_overlord_structure_1"
+		],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 15,
+    "PurchaseCost" : 450000,
+    "AdditionalCost" : 450,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_structure2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+        
+    ],
+	"Actions" : [
+	]
+}

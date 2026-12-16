@@ -22,8 +22,7 @@
 			"planet_name_dainmarmajoris",
 			"planet_faction_magistracy",
 			"planet_faction_magistracyofcanopus"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"SupportedBiomes": [
 		"highlandsSpring",
@@ -32,12 +31,10 @@
 		"tundraFrozen"
 	],
 	"MapRequiredTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MapExcludedTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"FuelingStation": false,
 	"JumpDistance": 8,

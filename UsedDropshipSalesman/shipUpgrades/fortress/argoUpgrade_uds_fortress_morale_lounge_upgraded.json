@@ -1,0 +1,45 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_fortress_morale_lounge_upgraded",
+        "Name" : "Upgraded Lounge",
+        "Details" : "The lounge has been a huge hit with the crew but we can do better. A bigger tri-vid screen, a more serious sound system, maybe some better furniture or even a game console or two, now we're talking.",
+        "Icon" : "uixSvgIcon_shipUpgrade_loungeUpgrade"
+    },
+    "Illustration" : "uixTxrSpot_Lounge",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_SumireDefault",
+    "AssignedCastDescription": "I've got my eye on a stereo system. It's spendy but trust me, you can hear every c-bill!",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_fortress_structure_2",
+            "argoUpgrade_uds_fortress_power_2",
+            "argoUpgrade_uds_fortress_morale_lounge"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 15,
+    "PurchaseCost" : 300000,
+    "AdditionalCost" : 300,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_lounge2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "Morale",
+			"value" : 2,
+			"valueConstant" : ""
+		}        
+    ]
+}

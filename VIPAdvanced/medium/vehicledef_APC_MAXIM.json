@@ -224,8 +224,7 @@
 			"BaumannGroup",
 			"BlackWidowCompany",
 			"unit_legal"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "vehiclechassisdef_APC_MAXIM",
 	"Description": {
@@ -371,6 +370,13 @@
 		{
 			"MountedLocation": "Front",
 			"ComponentDefID": "Tank_CrewCompartment",
+			"ComponentDefType": "Upgrade",
+			"HardpointSlot": -1,
+			"DamageLevel": "Functional"
+		},
+		{
+			"MountedLocation": "Rear",
+			"ComponentDefID": "Gear_Airdrop_Beacon_BA_IS_Standard",
 			"ComponentDefType": "Upgrade",
 			"HardpointSlot": -1,
 			"DamageLevel": "Functional"

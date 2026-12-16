@@ -34,8 +34,7 @@
 			"planet_other_ruins",
 			"planet_faction_tortuga",
 			"planet_davion_raids"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"SupportedBiomes": [
 		"jungleTropical",
@@ -43,12 +42,10 @@
 		"desertParched"
 	],
 	"MapRequiredTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MapExcludedTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"FuelingStation": true,
 	"JumpDistance": -13,

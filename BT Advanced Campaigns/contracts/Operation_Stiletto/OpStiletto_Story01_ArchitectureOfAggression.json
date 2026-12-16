@@ -21,21 +21,17 @@
 			"Requirements": {
             	"Scope" : "Company",
             	"RequirementTags" : {
-                	"tagSetSourceFile" : "",
                 	"items" : []
             	},
             	"ExclusionTags" : {
-                	"tagSetSourceFile" : "",
                 	"items" : []
             	},
             	"RequirementComparisons" : []
         	},
 			"AddedTags": {
-				"tagSetSourceFile": "",
 				"items": ["ArchitectureOfAggression_Completed"]
 			},
 			"RemovedTags": {
-				"tagSetSourceFile": "",
 				"items": []
 			},
 			"Stats": [],
@@ -51,21 +47,17 @@
 			"Requirements": {
             	"Scope" : "Company",
             	"RequirementTags" : {
-                	"tagSetSourceFile" : "",
                 	"items" : []
             	},
             	"ExclusionTags" : {
-                	"tagSetSourceFile" : "",
                 	"items" : []
             	},
             	"RequirementComparisons" : []
         	},
 			"AddedTags": {
-				"tagSetSourceFile": "",
 				"items": ["ArchitectureOfAggression_Failed"]
 			},
 			"RemovedTags": {
-				"tagSetSourceFile": "",
 				"items": []
 			},
 			"Stats": [],
@@ -144,12 +136,10 @@
 					"Scope": "Company",
 					"Requirements": null,
 					"AddedTags": {
-						"items": ["killed_LoT_1stCo"],
-						"tagSetSourceFile": ""
+						"items": ["killed_LoT_1stCo"]
 					},
 					"RemovedTags": {
-						"items": [],
-						"tagSetSourceFile": ""
+						"items": []
 					},
 					"Stats": [],
 					"Actions": [],
@@ -174,12 +164,10 @@
 					"Scope": "Company",
 					"Requirements": null,
 					"AddedTags": {
-						"items": [],
-						"tagSetSourceFile": ""
+						"items": []
 					},
 					"RemovedTags": {
-						"items": [],
-						"tagSetSourceFile": ""
+						"items": []
 					},
 					"Stats": [
 						{
@@ -212,12 +200,10 @@
 					"Scope": "Company",
 					"Requirements": null,
 					"AddedTags": {
-						"items": [],
-						"tagSetSourceFile": ""
+						"items": []
 					},
 					"RemovedTags": {
-						"items": [],
-						"tagSetSourceFile": ""
+						"items": []
 					},
 					"Stats": [
 						{
@@ -250,12 +236,10 @@
 					"Scope": "Company",
 					"Requirements": null,
 					"AddedTags": {
-						"items": [],
-						"tagSetSourceFile": ""
+						"items": []
 					},
 					"RemovedTags": {
-						"items": [],
-						"tagSetSourceFile": ""
+						"items": []
 					},
 					"Stats": [
 						{
@@ -288,12 +272,10 @@
 					"Scope": "Company",
 					"Requirements": null,
 					"AddedTags": {
-						"items": ["killed_LoT_2ndCo"],
-						"tagSetSourceFile": ""
+						"items": ["killed_LoT_2ndCo"]
 					},
 					"RemovedTags": {
-						"items": ["killed_LoT_1stCo"],
-						"tagSetSourceFile": ""
+						"items": ["killed_LoT_1stCo"]
 					},
 					"Stats": [
 						{
@@ -326,12 +308,10 @@
 					"Scope": "Company",
 					"Requirements": null,
 					"AddedTags": {
-						"items": [],
-						"tagSetSourceFile": ""
+						"items": []
 					},
 					"RemovedTags": {
-						"items": [],
-						"tagSetSourceFile": ""
+						"items": []
 					},
 					"Stats": [
 						{
@@ -364,12 +344,10 @@
 					"Scope": "Company",
 					"Requirements": null,
 					"AddedTags": {
-						"items": [],
-						"tagSetSourceFile": ""
+						"items": []
 					},
 					"RemovedTags": {
-						"items": [],
-						"tagSetSourceFile": ""
+						"items": []
 					},
 					"Stats": [
 						{
@@ -402,12 +380,10 @@
 					"Scope": "Company",
 					"Requirements": null,
 					"AddedTags": {
-						"items": ["killed_LoT_2ndBatt"],
-						"tagSetSourceFile": ""
+						"items": ["killed_LoT_2ndBatt"]
 					},
 					"RemovedTags": {
-						"items": ["killed_LoT_2ndCo"],
-						"tagSetSourceFile": ""
+						"items": ["killed_LoT_2ndCo"]
 					},
 					"Stats": [
 						{
@@ -1068,16 +1044,13 @@
 				"name": "Spawner_PlayerLance",
 				"lanceDefId": "Manual",
 				"lanceTagSet": {
-					"items": [],
-					"tagSetSourceFile": "tags/LanceTags"
+					"items": []
 				},
 				"lanceExcludedTagSet": {
-					"items": [],
-					"tagSetSourceFile": "tags/LanceTags"
+					"items": []
 				},
 				"spawnEffectTags": {
-					"items": [],
-					"tagSetSourceFile": "tags/SpawnEffectTags"
+					"items": []
 				},
 				"lanceDifficultyAdjustment": 0,
 				"selectedLanceDefId": null,
@@ -1092,25 +1065,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechDef_None",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilotDef_InheritLance",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": null,
@@ -1125,25 +1093,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechDef_None",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilotDef_InheritLance",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": null,
@@ -1158,25 +1121,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechDef_None",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilotDef_InheritLance",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": null,
@@ -1191,25 +1149,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechDef_None",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilotDef_InheritLance",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": null,
@@ -1245,16 +1198,13 @@
 				"name": "Employer_Lance_01",
 				"lanceDefId": "Tagged",
 				"lanceTagSet": {
-					"items": [],
-					"tagSetSourceFile": "tags/LanceTags"
+					"items": []
 				},
 				"lanceExcludedTagSet": {
-					"items": [],
-					"tagSetSourceFile": "tags/LanceTags"
+					"items": []
 				},
 				"spawnEffectTags": {
-					"items": [],
-					"tagSetSourceFile": "tags/SpawnEffectTags"
+					"items": []
 				},
 				"lanceDifficultyAdjustment": 0,
 				"selectedLanceDefId": "",
@@ -1269,25 +1219,20 @@
 						"unitType": "Vehicle",
 						"unitDefId": "vehicledef_CARRIER_LASER",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d4_pilot",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -1302,25 +1247,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechdef_firestarter_FS9-S1",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d4_gunner",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -1335,25 +1275,20 @@
 						"unitType": "Vehicle",
 						"unitDefId": "vehicledef_JEdgar_MG",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d4_tactician",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -1368,25 +1303,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechdef_spector_SPR-5F",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d4_pilot",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -1412,16 +1342,13 @@
 				"name": "Target_Lance_01",
 				"lanceDefId": "Manual",
 				"lanceTagSet": {
-					"items": [],
-					"tagSetSourceFile": "tags/LanceTags"
+					"items": []
 				},
 				"lanceExcludedTagSet": {
-					"items": [],
-					"tagSetSourceFile": "tags/LanceTags"
+					"items": []
 				},
 				"spawnEffectTags": {
-					"items": ["spawn_poorly_maintained_50"],
-					"tagSetSourceFile": "tags/SpawnEffectTags"
+					"items": ["spawn_poorly_maintained_50"]
 				},
 				"lanceDifficultyAdjustment": 0,
 				"selectedLanceDefId": "",
@@ -1436,25 +1363,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechdef_locust_LCT-1V",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d2_recruit",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -1469,25 +1391,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechdef_spider_SDR-5V",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d2_recruit",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -1502,25 +1419,20 @@
 						"unitType": "Vehicle",
 						"unitDefId": "vehicledef_SCORPION",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d2_recruit",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -1535,25 +1447,20 @@
 						"unitType": "Vehicle",
 						"unitDefId": "vehicledef_GALLEON",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d2_recruit",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -1568,16 +1475,13 @@
 				"name": "Target_Lance_02",
 				"lanceDefId": "Manual",
 				"lanceTagSet": {
-					"items": [],
-					"tagSetSourceFile": "tags/LanceTags"
+					"items": []
 				},
 				"lanceExcludedTagSet": {
-					"items": [],
-					"tagSetSourceFile": "tags/LanceTags"
+					"items": []
 				},
 				"spawnEffectTags": {
-					"items": ["spawn_poorly_maintained_50"],
-					"tagSetSourceFile": "tags/SpawnEffectTags"
+					"items": ["spawn_poorly_maintained_50"]
 				},
 				"lanceDifficultyAdjustment": 0,
 				"selectedLanceDefId": "",
@@ -1592,25 +1496,20 @@
 						"unitType": "Vehicle",
 						"unitDefId": "vehicledef_STRIKER",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d2_recruit",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -1625,25 +1524,20 @@
 						"unitType": "Vehicle",
 						"unitDefId": "vehicledef_SCORPION",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d2_recruit",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -1658,25 +1552,20 @@
 						"unitType": "Mech",
 						"unitDefId": "vehicledef_HARASSER",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d2_recruit",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -1691,25 +1580,20 @@
 						"unitType": "Mech",
 						"unitDefId": "vehicledef_SCORPION",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d2_recruit",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -1724,16 +1608,13 @@
 				"name": "Target_Lance_03",
 				"lanceDefId": "Manual",
 				"lanceTagSet": {
-					"items": [],
-					"tagSetSourceFile": "tags/LanceTags"
+					"items": []
 				},
 				"lanceExcludedTagSet": {
-					"items": [],
-					"tagSetSourceFile": "tags/LanceTags"
+					"items": []
 				},
 				"spawnEffectTags": {
-					"items": ["spawn_poorly_maintained_50"],
-					"tagSetSourceFile": "tags/SpawnEffectTags"
+					"items": ["spawn_poorly_maintained_50"]
 				},
 				"lanceDifficultyAdjustment": 0,
 				"selectedLanceDefId": "",
@@ -1748,25 +1629,20 @@
 						"unitType": "Mech",
 						"unitDefId": "vehicledef_HUNTER_LRM10",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d2_recruit",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -1781,25 +1657,20 @@
 						"unitType": "Mech",
 						"unitDefId": "vehicledef_SCIMITAR_LRM",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d2_recruit",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -1814,25 +1685,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechdef_griffin_GRF-1N",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d2_recruit",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -1847,25 +1713,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechdef_hornet_HNT-151",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d2_recruit",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -1880,16 +1741,13 @@
 				"name": "Target_Lance_04",
 				"lanceDefId": "Manual",
 				"lanceTagSet": {
-					"items": [],
-					"tagSetSourceFile": "tags/LanceTags"
+					"items": []
 				},
 				"lanceExcludedTagSet": {
-					"items": [],
-					"tagSetSourceFile": "tags/LanceTags"
+					"items": []
 				},
 				"spawnEffectTags": {
-					"items": ["spawn_poorly_maintained_50"],
-					"tagSetSourceFile": "tags/SpawnEffectTags"
+					"items": ["spawn_poorly_maintained_50"]
 				},
 				"lanceDifficultyAdjustment": 0,
 				"selectedLanceDefId": "",
@@ -1904,25 +1762,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechdef_hollander_BZK-D2",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d2_recruit",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -1937,25 +1790,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechdef_panther_PNT-9R",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d2_recruit",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -1970,25 +1818,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechdef_stinger_STG-3G",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d2_recruit",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -2003,25 +1846,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechdef_wasp_WSP-1A",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d2_recruit",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -2036,16 +1874,13 @@
 				"name": "Target_Lance_05",
 				"lanceDefId": "Manual",
 				"lanceTagSet": {
-					"items": [],
-					"tagSetSourceFile": "tags/LanceTags"
+					"items": []
 				},
 				"lanceExcludedTagSet": {
-					"items": [],
-					"tagSetSourceFile": "tags/LanceTags"
+					"items": []
 				},
 				"spawnEffectTags": {
-					"items": ["spawn_poorly_maintained_50"],
-					"tagSetSourceFile": "tags/SpawnEffectTags"
+					"items": ["spawn_poorly_maintained_50"]
 				},
 				"lanceDifficultyAdjustment": 0,
 				"selectedLanceDefId": "",
@@ -2060,25 +1895,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechdef_owens_OW-1-C",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d2_recruit",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -2093,25 +1923,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechdef_wasp_WSP-1Y2",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d2_recruit",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -2126,25 +1951,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechdef_javelin_JVN-10P",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d2_recruit",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -2159,25 +1979,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechdef_wasp_WSP-1A",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d2_recruit",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -2192,16 +2007,13 @@
 				"name": "Target_Lance_06",
 				"lanceDefId": "Manual",
 				"lanceTagSet": {
-					"items": [],
-					"tagSetSourceFile": "tags/LanceTags"
+					"items": []
 				},
 				"lanceExcludedTagSet": {
-					"items": [],
-					"tagSetSourceFile": "tags/LanceTags"
+					"items": []
 				},
 				"spawnEffectTags": {
-					"items": ["spawn_poorly_maintained_50"],
-					"tagSetSourceFile": "tags/SpawnEffectTags"
+					"items": ["spawn_poorly_maintained_50"]
 				},
 				"lanceDifficultyAdjustment": 1,
 				"selectedLanceDefId": "",
@@ -2216,25 +2028,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechdef_mongoose_MON-67",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d2_recruit",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -2249,25 +2056,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechdef_stinger_STG-5M",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d2_recruit",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -2282,25 +2084,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechdef_wasp_WSP-1S",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d2_recruit",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -2315,25 +2112,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechdef_panther_PNT-CA",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d2_recruit",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -2348,16 +2140,13 @@
 				"name": "Target_Lance_07",
 				"lanceDefId": "Tagged",
 				"lanceTagSet": {
-					"items": [],
-					"tagSetSourceFile": "tags/LanceTags"
+					"items": []
 				},
 				"lanceExcludedTagSet": {
-					"items": [],
-					"tagSetSourceFile": "tags/LanceTags"
+					"items": []
 				},
 				"spawnEffectTags": {
-					"items": ["spawn_poorly_maintained_50"],
-					"tagSetSourceFile": "tags/SpawnEffectTags"
+					"items": ["spawn_poorly_maintained_50"]
 				},
 				"lanceDifficultyAdjustment": 1,
 				"selectedLanceDefId": "",
@@ -2372,25 +2161,20 @@
 						"unitType": "Vehicle",
 						"unitDefId": "vehicledef_SCORPION_SRM",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d2_recruit",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -2405,25 +2189,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechdef_centurion_CN9-AL",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d2_recruit",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -2438,25 +2217,20 @@
 						"unitType": "Vehicle",
 						"unitDefId": "vehicledef_APC_Wheeled_LRM",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d2_recruit",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -2471,25 +2245,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechdef_vulcan_VT-5S",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d2_recruit",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -2504,16 +2273,13 @@
 				"name": "Target_Lance_08",
 				"lanceDefId": "Tagged",
 				"lanceTagSet": {
-					"items": [],
-					"tagSetSourceFile": "tags/LanceTags"
+					"items": []
 				},
 				"lanceExcludedTagSet": {
-					"items": [],
-					"tagSetSourceFile": "tags/LanceTags"
+					"items": []
 				},
 				"spawnEffectTags": {
-					"items": ["spawn_poorly_maintained_50"],
-					"tagSetSourceFile": "tags/SpawnEffectTags"
+					"items": ["spawn_poorly_maintained_50"]
 				},
 				"lanceDifficultyAdjustment": 2,
 				"selectedLanceDefId": "",
@@ -2528,25 +2294,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechdef_blackjack_BJ-3",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d2_recruit",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -2561,25 +2322,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechdef_razorback_RZK-9S",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d2_recruit",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -2594,25 +2350,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechdef_firestarter_FS9-H",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d2_recruit",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -2627,25 +2378,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechdef_hornet_HNT-151",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d2_recruit",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -2660,16 +2406,13 @@
 				"name": "Target_Lance_09",
 				"lanceDefId": "Tagged",
 				"lanceTagSet": {
-					"items": [],
-					"tagSetSourceFile": "tags/LanceTags"
+					"items": []
 				},
 				"lanceExcludedTagSet": {
-					"items": [],
-					"tagSetSourceFile": "tags/LanceTags"
+					"items": []
 				},
 				"spawnEffectTags": {
-					"items": ["spawn_poorly_maintained_50"],
-					"tagSetSourceFile": "tags/SpawnEffectTags"
+					"items": ["spawn_poorly_maintained_50"]
 				},
 				"lanceDifficultyAdjustment": 2,
 				"selectedLanceDefId": "",
@@ -2684,25 +2427,20 @@
 						"unitType": "Vehicle",
 						"unitDefId": "vehicledef_GOBLIN_ISV",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d2_recruit",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -2717,25 +2455,20 @@
 						"unitType": "Vehicle",
 						"unitDefId": "vehicledef_BANDIT-G",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d2_recruit",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -2750,25 +2483,20 @@
 						"unitType": "Vehicle",
 						"unitDefId": "vehicledef_HETZER",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d2_recruit",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -2783,25 +2511,20 @@
 						"unitType": "Vehicle",
 						"unitDefId": "vehicledef_SALADIN_ARMOR",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d2_recruit",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -2816,16 +2539,13 @@
 				"name": "Target_Lance_10",
 				"lanceDefId": "Tagged",
 				"lanceTagSet": {
-					"items": [],
-					"tagSetSourceFile": "tags/LanceTags"
+					"items": []
 				},
 				"lanceExcludedTagSet": {
-					"items": [],
-					"tagSetSourceFile": "tags/LanceTags"
+					"items": []
 				},
 				"spawnEffectTags": {
-					"items": ["spawn_poorly_maintained_50"],
-					"tagSetSourceFile": "tags/SpawnEffectTags"
+					"items": ["spawn_poorly_maintained_50"]
 				},
 				"lanceDifficultyAdjustment": 2,
 				"selectedLanceDefId": "",
@@ -2840,25 +2560,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechdef_commando_COM-5S",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d2_recruit",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -2873,25 +2588,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechdef_ostscout_OTT-7J",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d2_recruit",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -2906,25 +2616,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechdef_urbanmech_UM-R60R",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d2_recruit",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -2939,25 +2644,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechdef_hollanderii_BZK-F7",
 						"unitTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/UnitTags"
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
-							"tagSetSourceFile": "tags/SpawnEffectTags"
+							"items": []
 						},
 						"pilotDefId": "pilot_d2_recruit",
 						"pilotTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
-							"tagSetSourceFile": "tags/PilotTags"
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",

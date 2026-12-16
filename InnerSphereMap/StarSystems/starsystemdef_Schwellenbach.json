@@ -24,8 +24,7 @@
 			"planet_industry_aquaculture",
 			"planet_faction_mallardrepublic",
 			"planet_name_Schwellenbach"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"SupportedBiomes": [
 		"polarFrozen",
@@ -33,12 +32,10 @@
 		"urbanHighTech"
 	],
 	"MapRequiredTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MapExcludedTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"FuelingStation": false,
 	"JumpDistance": 14,

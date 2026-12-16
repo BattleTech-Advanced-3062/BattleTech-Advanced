@@ -1,0 +1,30 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_dosojin_class_information",
+        "Name" : "Dosojin-class Technical Readout",
+        "Details" : "This \"upgrade\" serves as a technical readout for the <i>Dosojin</i>-class of DropShip. It has no mechanical effect and is purely for player enjoyment. \r\n\r\n<b><color=#F79232>Class Name and Meaning:</color></b> <i>Dosojin</i>, named for a Shinto kami that protects travelers.\r\n\r\n<b><color=#F79232>Class Introduction Date:</color></b> 2933\r\n\r\n<b><color=#F79232>Manufacturer:</color></b> BBP Industries\r\n\r\n<b><color=#F79232>Class Information:</color></b> The <i>Dosojin</i>-class is primarily an intra-system cargo carrier DropShip class. The class was designed to carry cargo between important locations inside of a star system instead of carrying cargo between systems themselves like other vessels, such as the <i>Mule</i>-class. The <i>Dosojin</i> was developed by BBP Industries in the Draconis Combine and was ferried all over the Combine to serve in heavily industrialized systems as a cargo vessel. Luthien alone had dozens of <i>Dosojin</i>-class ships in active transit at any given time, as did many other systems in the Combine. Eventually, the <i>Dosojin</i> started to aappear outside of the Combine, with models appearing in heavily industrialized systems across the Inner Sphere. Additionally, while it was not intended for inter-system travel it was capable of such travel and so Periphery states began purchasing <i>Dosojin</i>s for use as long-haul cargo carriers, citing the ship's reliability, affordability, and ease of modification and maintenance. Eventually, the <i>Dosojin</i>-class was seen nearly everywhere in modest numbers, becoming one of BBP Industries' most popular products and leading to their purchase by Luthien Armor Works in the 3050s. Even enterprising mercenary commanders on a fierce budget were known to, on occasion, purchase a <i>Dosojin</i>-class and retrofit it for their needs.",
+        "Icon" : "uixSvgIcon_shipUpgrade_library"
+    },
+    "Illustration" : "uixTxrSpot_ComputerScreen",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_bloodydoves",
+    "AssignedCastDescription": "I hope you enjoy this brief look at your <i>Fortress</i>'s fictional history!",
+    "RequiredModules" : {
+        "items" : [],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [],
+    "TechCost" : 0,
+    "PurchaseCost" : 0,
+    "AdditionalCost" : 0,
+    "Tags" : {
+        "items" : [],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : []
+}

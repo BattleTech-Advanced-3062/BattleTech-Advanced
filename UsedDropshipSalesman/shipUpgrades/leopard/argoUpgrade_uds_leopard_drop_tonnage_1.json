@@ -1,0 +1,38 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_leopard_drop_tonnage_1",
+        "Name" : "Reinforced Drop Doors",
+        "Details" : "By upgrading the drop doors on the underside of the <i>Leopard</i>, it'd be possible to get some more drop tonnage for our tactical missions.",
+        "Icon" : "weight"
+    },
+    "Illustration" : "uixTxrSpot_YangWorking",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "More tonnage is more better, that's what my pa always used to say back home and he was darn right. Get our MechWarriors some more weight to throw around out there, boss.",
+    "RequiredModules" : {
+        "items" : [],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [],
+    "TechCost" : 4,
+    "PurchaseCost" : 50000,
+    "AdditionalCost" : 250,
+    "Tags" : {
+        "items" : [
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "UDS_ADDTIONAL_DROP_TONNAGE",
+			"value" : 50,
+			"valueConstant" : ""
+		}
+    ]
+}

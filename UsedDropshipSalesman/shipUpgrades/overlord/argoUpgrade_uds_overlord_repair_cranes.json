@@ -1,0 +1,44 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_overlord_repair_cranes",
+        "Name" : "8 Axis Crane System",
+        "Details" : "The <i>Overlord</i> can support a complex multi-axis crane system to help move around components and even entire 'Mechs. Getting it back online would be a huge help in the Mech Hangars.",
+        "Icon" : "uixSvgIcon_shipUpgrade_repairscaffold"
+    },
+    "Illustration" : "uixTxrSpot_YangWorking",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "An internal crane system is the way to go for rapid repairs, boss, lemme tell ya.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_overlord_structure_2",
+		    "argoUpgrade_uds_overlord_power_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+
+    ],
+    "TechCost" : 14,
+    "PurchaseCost" : 370000,
+    "AdditionalCost" : 350,
+    "Tags" : {
+        "items" : [
+            "uds_overlord_repair_cranes"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+        {
+            "typeString": "System.Int32",
+            "name": "MechTechSkill",
+            "value": 2,
+            "valueConstant": ""
+        }        
+    ]
+}

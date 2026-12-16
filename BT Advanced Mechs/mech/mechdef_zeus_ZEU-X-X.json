@@ -12,8 +12,7 @@
 			"Steiner",
 			"6thLyranGuards",
 			"unit_indirectFire"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_zeus_ZEU-X-X",
 	"HeraldryID": null,
@@ -30,8 +29,7 @@
 		"Icon": "uixTxrIcon_zeusx"
 	},
 	"RequiredToSpawnCompanyTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MinAppearanceDate": null,
 	"prefabOverride": null,

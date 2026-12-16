@@ -1,0 +1,43 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_hamilcar_morale_gym",
+        "Name" : "Gymnasium",
+        "Details" : "Physical health is critical in our life of business, Commander, so lets get a gym up and running so our MechWarriors and Aerospace Pilots can stay in peak condition.",
+        "Icon" : "uixSvgIcon_shipUpgrade_gym"
+    },
+    "Illustration" : "uixTxrSpot_Gym",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_DariusDefault",
+    "AssignedCastDescription": "I'm personally looking forward to a real rack of weights, Commander, it's been awhile since I got to pump a little iron.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_hamilcar_structure_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 10,
+    "PurchaseCost" : 200000,
+    "AdditionalCost" : 300,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_gym"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "Morale",
+			"value" : 2,
+			"valueConstant" : ""
+		}        
+    ]
+}

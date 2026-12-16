@@ -21,20 +21,17 @@
 			"planet_other_alienvegetation",
 			"planet_faction_sanctuaryalliance",
 			"planet_name_Pelta"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"SupportedBiomes": [
 		"jungleTropical",
 		"lowlandsCoastal"
 	],
 	"MapRequiredTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MapExcludedTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"FuelingStation": false,
 	"JumpDistance": 13,

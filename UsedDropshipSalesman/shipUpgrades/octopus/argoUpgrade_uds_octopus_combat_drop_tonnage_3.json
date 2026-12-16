@@ -1,0 +1,44 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_octopus_combat_drop_tonnage_3",
+        "Name" : "Reinforced Mech Bay Bulkheads",
+        "Details" : "With the rotation platforms installed and the ramps upgraded, the only thing left we can do in the deployment cubicles is to reinforce the floor and wall bulkheads to better withstand heavier impacts as 'Mechs go out the doors.",
+        "Icon" : "weight"
+    },
+    "Illustration" : "uixTxrSpot_YangWorking",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "That's as much as we can get out of 'er, Commander, can't do any better for our deployment abilities.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_octopus_combat_drop_tonnage_2",
+            "argoUpgrade_uds_octopus_structure_2",
+            "argoUpgrade_uds_octopus_power_2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+
+    ],
+    "TechCost" : 15,
+    "PurchaseCost" : 150000,
+    "AdditionalCost" : 300,
+    "Tags" : {
+        "items" : [
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "UDS_ADDTIONAL_DROP_TONNAGE",
+			"value" : 100,
+			"valueConstant" : ""
+		}
+    ]
+}

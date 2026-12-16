@@ -1,0 +1,30 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_titan_history",
+        "Name" : "Titan History",
+        "Details" : "This \"upgrade\" simply details the fictional history of this specific <i>Titan</i>. It has no mechanical effect and is purely for player enjoyment. \r\n\r\n<b><color=#F79232>Original Ship Name:</color></b> <i>Justice</i>\r\n\r\n<b><color=#F79232>Original Ship Introduction Date:</color></b> Unknown, but believed to be during the First Star League.\r\n\r\n<b><color=#F79232>First Conflict:</color></b> Unknown but possibly the Amaris Civil War.\r\n\r\n<b><color=#F79232>Most Recent Prior Owner:</color></b> 72nd Assault Trinary, 304th Assault Cluster, Beta Galaxy, Clan Ghost Bear.\r\n\r\n<b><color=#F79232>Biographical Information:</color></b> The <i>Justice</i> is a Star League-era <i>Titan</i> class DropShip that left the Inner Sphere on General Kerenksy's Exodus along with much of the SLDF. It was eventually incorporated into Nicholas Kerensky's Clan society as a part of Clan Ghost Bear's forces, where it participated in many conflicts over the centuries. Eventually, it was assigned to the 72nd Assault Trinary and modified to be able to house and deploy BattleMechs. The 72nd used the <i>Justice</i> on a covert mision to recover stolen genetic legacy data for Clan Ghost Bear, a mission they accomplished successfully. However, sometime after that mission was completed, the <i>Justice</i> left the <i>touman</i> of Clan Ghost Bear and came into the possession of the Commander, who used it for their mercenary command.",
+        "Icon" : "uixSvgIcon_shipUpgrade_library"
+    },
+    "Illustration" : "uixTxrSpot_ComputerScreen",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_bloodydoves",
+    "AssignedCastDescription": "I hope you enjoy this brief look at your <i>Leopard</i>'s fictional history!",
+    "RequiredModules" : {
+        "items" : [],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [],
+    "TechCost" : 0,
+    "PurchaseCost" : 0,
+    "AdditionalCost" : 0,
+    "Tags" : {
+        "items" : [],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : []
+}

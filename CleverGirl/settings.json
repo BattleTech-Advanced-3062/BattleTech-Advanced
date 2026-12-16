@@ -1,0 +1,14 @@
+{
+        "Debug": true,
+		"Trace": false,
+		"Profile": false,
+		"UseCBTBEMelee": true,
+		"Weights": {
+			"FriendlyDamageMulti": 2.0,
+			"PunchbotDamageMulti": 2.0,
+			"OneShotMinimumToHit": 0.4
+		},
+		"SimplifiedAmmoModeOperationThreshold": 40,
+		"AttemptReducingOverheatSolutions": true,
+		"RestrictFiringModeToFlyingTargets": []
+}

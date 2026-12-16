@@ -1,0 +1,44 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_union_crew_berths_1",
+        "Name" : "Crew Berths Expansion",
+        "Details" : "The <i>Union</i> is a relatively spacious ship by Inner Sphere combat DropShip standards and has more space for MechWarriors than we're currently using. If we put some energy into cleaning up the unused quarters we could definitely get more berths into service.",
+        "Icon" : "uixSvgIcon_shipUpgrade_podAlpha"
+    },
+    "Illustration" : "uixTxrSpot_Barracks",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_DariusDefault",
+    "AssignedCastDescription": "The crew quarters aren't exactly luxury on the <i>Union</i> but they're much nicer than a ship like a <i>Leopard</i>. I never want to go back to one of those ever again if we can help it, Commander.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_union_structure_1",
+            "argoUpgrade_uds_union_power_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+
+    ],
+    "TechCost" : 6,
+    "PurchaseCost" : 150000,
+    "AdditionalCost" : 250,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_crewquarters1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "UDS_ADDITIONAL_BERTHS",
+			"value" : 4,
+			"valueConstant" : ""
+		}
+    ]
+}

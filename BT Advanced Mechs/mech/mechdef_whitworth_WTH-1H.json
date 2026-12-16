@@ -32,9 +32,8 @@
 			"ForeverVigilant",
 			"Abominari",
 			"unit_legal"
-		],
-		"tagSetSourceFile": ""
-	},
+		]
+  },
 	"ChassisID": "chassisdef_whitworth_WTH-1H",
 	"HeraldryID": null,
 	"Description": {
@@ -50,9 +49,8 @@
 		"Icon": "uixTxrIcon_whitworth"
 	},
 	"RequiredToSpawnCompanyTags": {
-		"items": [],
-		"tagSetSourceFile": ""
-	},
+		"items": []
+  },
 	"MinAppearanceDate": null,
 	"prefabOverride": null,
 	"Version": 1,

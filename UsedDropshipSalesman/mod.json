@@ -1,0 +1,30 @@
+{
+    "Name": "UsedDropshipSalesman",
+    "Enabled": true,
+    "Hidden": true,
+    "Version": "0.10.0",
+    "Description": "Allows for a progression of dropship types.",
+    "Author": "IceRaptor",
+    "Website": "https://github.com/IceRaptor/UsedDropshipSalesman",
+    "Contact": "",
+    "DLL": "UsedDropshipSalesman.dll",
+    "DLLEntryPoint" : "UsedDropshipSalesman.Mod.Init",
+    "DependsOn" : [ "Custom Ammo Categories", "CustomUnits", "JwTweaks" ],
+    "ConflictsWith" : [ "BiggerDrops" ],
+    "CustomResourceTypes": [
+        "CustomDropshipDef", "CustomCommandActionEffectsDef"
+    ],
+    "Manifest" : [
+        { "Type": "AbilityDef", "Path": "abilities" },
+        { "Type": "CustomDropshipDef", "Path": "customDropships" },
+        { "Type": "CustomCommandActionEffectsDef", "Path" : "customEffects" },
+        { "Type": "ShipModuleUpgrade", "Path": "shipUpgrades" },
+        { "Type": "SVGAsset", "Path": "icons" },
+        { "Type": "TurretDef", "Path": "turrets" },
+        { "Type": "TurretChassisDef", "Path": "turretschassis" },
+        { "Type": "VehicleDef", "Path": "vehicles" },
+        { "Type": "VehicleChassisDef", "Path": "vehicleschassis" },
+        { "Type": "AdvancedJSONMerge", "Path": "advancedJsonMerges" },
+        { "Type": "SimGameStatDescDef", "Path": "simGameStatDesc", "AddToDB": true },
+    ]
+}

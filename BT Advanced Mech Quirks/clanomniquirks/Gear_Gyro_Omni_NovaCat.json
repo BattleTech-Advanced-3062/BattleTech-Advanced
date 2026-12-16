@@ -193,8 +193,8 @@
 	"ComponentTags": {
 		"items": [
 			"BLACKLISTED",
-			"component_type_variant"
-		],
-		"tagSetSourceFile": ""
+			"component_type_variant",
+			"BACompatible"
+		]
 	}
 }

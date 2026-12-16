@@ -24,8 +24,7 @@
 			"planet_industry_aquaculture",
 			"planet_other_hub",
 			"planet_faction_clanghostbear"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"SupportedBiomes": [
 		"lunarVacuum",
@@ -33,12 +32,10 @@
 		"tundraFrozen"
 	],
 	"MapRequiredTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MapExcludedTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"FuelingStation": false,
 	"JumpDistance": 8,

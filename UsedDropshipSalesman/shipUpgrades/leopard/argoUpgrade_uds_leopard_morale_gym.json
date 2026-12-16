@@ -1,0 +1,39 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_leopard_morale_gym",
+        "Name" : "\"Gymnasium\"",
+        "Details" : "Little more than a corner of the mechbay set aside for physical fitness, it's better than nothing and will help keep our pilots in shape.",
+        "Icon" : "uixSvgIcon_shipUpgrade_gym"
+    },
+    "Illustration" : "uixTxrSpot_Gym",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_DariusDefault",
+    "AssignedCastDescription": "Well, at least it keeps our MechWarriors from getting fat lounging in their bunks between contracts.",
+    "RequiredModules" : {
+        "items" : [],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [],
+    "TechCost" : 3,
+    "PurchaseCost" : 15000,
+    "AdditionalCost" : 100,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_gym"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "Morale",
+			"value" : 2,
+			"valueConstant" : ""
+		}        
+    ]
+}

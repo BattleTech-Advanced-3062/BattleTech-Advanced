@@ -1,0 +1,21 @@
+{
+	"id": "castDef_kos_David_Renard",
+	"internalName": "kos_David_Renard",
+	"firstName": "David",
+	"lastName": "Renard",
+	"callsign": "",
+	"rank": "Colonel",
+	"gender": "Male",
+	"factionID": "Steiner",
+	"sgCharType": "UNSET",
+	"showRank": false,
+	"showFirstName": true,
+	"showCallsign": false,
+	"showLastName": true,
+	"localizeName": true,
+	"defaultEmotePortrait": {
+		"emote": "Default",
+		"portraitAssetPath": "../../Mods/BT Advanced Campaigns/sprite/Col_David_Renard.png"
+	},
+	"emotePotraitList": []
+}

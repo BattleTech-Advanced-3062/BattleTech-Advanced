@@ -1,0 +1,30 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_dosojin_history",
+        "Name" : "Dosojin History",
+        "Details" : "This \"upgrade\" simply details the fictional history of this specific <i>Dosojin</i>. It has no mechanical effect and is purely for player enjoyment.\r\n\r\n<b><color=#F79232>Original Ship Name:</color></b> <i>Kamigawa</i>\r\n\r\n<b><color=#F79232>Original Ship Introduction Date:</color></b> 2976\r\n\r\n<b><color=#F79232>First Conflict:</color></b> None \r\n\r\n<b><color=#F79232>Most Recent Known Owner:</color></b> Quint's Olympian Groundpounders\r\n\r\n<b><color=#F79232>Biographical Information:</color></b> The <i>Kamigawa</i> is a retrofitted <i>Dosojin</i>-class cargo hauler vessel. It was constructed in 2976 by BBP Industries and was sold to a Taurian Concordat mining corporation for hauling their mineral cargos around Concordat space. From there, it fell off of the radar, presumably having several name changes and ownership changes until finally re-emerging in 3059 under the ownership of Quint's Olympian Groundpounders, a mercenary unit active in the Periphery. However, the Groundpounders fell on tough times and had to sell off the <i>Kamigawa</i> which led to the ship sitting in a salvage yard for some years, until the Commander purchased it for their mercenary unit's use.",
+        "Icon" : "uixSvgIcon_shipUpgrade_library"
+    },
+    "Illustration" : "uixTxrSpot_ComputerScreen",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_bloodydoves",
+    "AssignedCastDescription": "I hope you enjoy this brief look at your <i>Fortress</i>'s fictional history!",
+    "RequiredModules" : {
+        "items" : [],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [],
+    "TechCost" : 0,
+    "PurchaseCost" : 0,
+    "AdditionalCost" : 0,
+    "Tags" : {
+        "items" : [],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : []
+}

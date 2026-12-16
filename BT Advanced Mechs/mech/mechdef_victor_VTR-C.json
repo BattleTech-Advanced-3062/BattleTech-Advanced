@@ -6,6 +6,7 @@
 			"unit_assault",
 			"unit_jumpOK",
 			"unit_release",
+            "unit_c3slave",
 			"unit_rarity_6",
 			"unit_lance_tank",
 			"unit_role_brawler",
@@ -101,8 +102,7 @@
 			"SelfEmployed",
 			"FlakJackals",
 			"unit_legal"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_victor_VTR-C",
 	"HeraldryID": null,

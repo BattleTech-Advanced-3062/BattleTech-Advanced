@@ -1,0 +1,43 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_titan_vehicle_hangars_1",
+        "Name" : "Vehicle Hangar Expansion",
+        "Details" : "The <i>Titan</i> was never meant to carry combat vehicles and yet, it's got space in the hangar for some. We could probably eke out some more space for vehicles though, they tend to be compact and the hangar has some spare corners we're not using right now.",
+        "Icon" : "vee-a3"
+    },
+    "Illustration" : "uixTxrSpot_MechBay",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "You know me boss, I'd <i>never</i> say tanks are important, but if you want more of 'em then I got space for 'em.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_titan_structure_1",
+		    "argoUpgrade_uds_titan_power_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+
+    ],
+    "TechCost" : 20,
+    "PurchaseCost" : 325000,
+    "AdditionalCost" : 550,
+    "Tags" : {
+        "items" : [
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "UDS_ADDITIONAL_HANGARS_vehicle_bays",
+			"value" : 4,
+			"valueConstant" : ""
+		}
+    ]
+}

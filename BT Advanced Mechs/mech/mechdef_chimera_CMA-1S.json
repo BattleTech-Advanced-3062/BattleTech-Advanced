@@ -26,8 +26,7 @@
 			"3rdNightStalkers",
 			"HouseKhulan",
 			"unit_legal"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_chimera_CMA-1S",
 	"HeraldryID": null,
@@ -44,8 +43,7 @@
 		"Icon": "uixTxrIcon_chimera"
 	},
 	"RequiredToSpawnCompanyTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MinAppearanceDate": null,
 	"prefabOverride": null,

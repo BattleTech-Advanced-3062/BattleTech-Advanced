@@ -1,0 +1,55 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_titan_thrust_2",
+        "Name" : "Brand-New Interchange",
+        "Details" : "The fusion interchange that feeds the drives from the ship's core is showing its age. It's a trooper, these old Star League-era ships were built to last, but everything eventually runs out of runway. It's time for a new interchange system.",
+        "Icon" : "uixSvgIcon_shipUpgrade_drive1"
+    },
+    "Illustration" : "uixTxrSpot_ArgoDrive1",
+    "Location" : "ENGINEERING",
+    "shipUpgradeCategoryID" : "DRIVE_SYSTEM",
+    "AssignedCastDefId": "castDef_FarahDefault",
+    "AssignedCastDescription": "I wasn't joking about Star League ships surviving for centuries. This ship's fusion interchange is an original part from before the Star League collapsed in 2781, making this part almost 300 years old!",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_titan_thrust_1",
+            "argoUpgrade_uds_titan_power_2"
+		],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 15,
+    "PurchaseCost" : 450000,
+    "AdditionalCost" : 500,
+    "Tags" : {
+        "items" : [
+            "uds_titan_thrust_2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Single",
+			"name" : "DriveTravelMultiplier",
+			"value" : 0.8,
+			"set" : true,
+			"valueConstant" : ""
+		},
+		{
+			"typeString" : "System.Single",
+			"name" : "DriveTravelMultiplier_Display",
+			"value" : 20,
+			"set" : true,
+			"valueConstant" : ""
+		} 		
+    ],
+	"Actions" : [
+
+	]
+}

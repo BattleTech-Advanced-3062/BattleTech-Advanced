@@ -16,8 +16,7 @@
 			"1stHeliusLegionnaires",
 			"8thHeliusFusiliers",
 			"unit_legal"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_whitworth_WTH-0",
 	"HeraldryID": null,
@@ -34,8 +33,7 @@
 		"Icon": "uixTxrIcon_whitworth"
 	},
 	"RequiredToSpawnCompanyTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MinAppearanceDate": null,
 	"prefabOverride": null,

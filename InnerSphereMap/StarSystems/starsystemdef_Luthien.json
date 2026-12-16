@@ -29,10 +29,10 @@
 			"planet_other_hub",
 			"planet_other_blackmarket",
 			"planet_factory_restricted",
+			"planet_staryard",
 			"planet_other_ruins",
 			"planet_faction_kurita"
 		],
-		"tagSetSourceFile": ""
 	},
 	"SupportedBiomes": [
 		"martianVacuum",
@@ -47,11 +47,9 @@
 	],
 	"MapRequiredTags": {
 		"items": [],
-		"tagSetSourceFile": ""
 	},
 	"MapExcludedTags": {
 		"items": [],
-		"tagSetSourceFile": ""
 	},
 	"FuelingStation": true,
 	"JumpDistance": 10,

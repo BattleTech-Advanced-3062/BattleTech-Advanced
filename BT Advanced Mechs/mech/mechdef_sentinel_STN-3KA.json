@@ -16,8 +16,7 @@
 			"10thLyranGuards",
 			"15thLyranRegulars",
 			"unit_legal"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_sentinel_STN-3KA",
 	"HeraldryID": null,
@@ -34,8 +33,7 @@
 		"Icon": "uixTxrIcon_sentinel"
 	},
 	"RequiredToSpawnCompanyTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MinAppearanceDate": null,
 	"prefabOverride": null,

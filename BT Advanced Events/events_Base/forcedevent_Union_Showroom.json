@@ -1,0 +1,187 @@
+{
+    "Description" : {
+        "Id" : "forcedevent_Union_Showroom",
+        "Name" : "Union-Class Showroom",
+        "Details" : "\"Ok, give me the pitch again please, just want to make sure I've got it straight.\" The sales rep nods. \"Of course, Commander {COMMANDER.LastName}. This is a <i>Union</i>-class DropShip, the most common design for BattleMech transport in the Inner Sphere. This specific vessel has seen prior service but is in fine shape for your company's needs, I promise you that. It has plenty of room to grow with your company and would be a perfect ship for some traditional BattleMech combat operations.\" You nod, having heard the pitch twice now. \"And this slate has all the ship's technical details, correct?\" The rep nods again. \"That it does, Commander. I'll leave you alone for a few minutes to review the details, now that we've taken a brief tour of the ship.\" As the representative walks off, presumably to get a cup of coffee, you look down at the slate again...
+
+        \r\n\r\n<b><color=#F79232>Initial Mech and Vehicle Storage:</color></b> 6 BattleMechs, 2 Combat Vehicles
+
+        \r\n\r\n<b><color=#F79232>Maximum Mech and Vehicle Storage:</color></b> 12 BattleMechs, 6 Combat Vehicles
+
+        \r\n\r\n<b><color=#F79232>Starting Maximum Deployment Tonnage:</color></b> 400 tons
+
+        \r\n\r\n<b><color=#F79232>Upgraded Maxium Deployment Tonnage:</color></b> 1,000 tons
+
+        \r\n\r\n<b><color=#F79232>Deployment Drop Slots:</color></b> 12 Mech/Tank Slots, divided into three Lances of 4 slots each.
+
+        \r\n\r\n<b><color=#F79232>Initial MechWarrior Berths:</color></b> 10
+
+        \r\n\r\n<b><color=#F79232>Maximum MechWarrior Berths:</color></b> 20
+
+        \r\n\r\n<b><color=#F79232>Base Monthly Upkeep Cost:</color></b> 30,000 C-Bills
+
+        \r\n\r\n<b><color=#F79232>Purchase Price:</color></b> 5,000,000 C-Bills
+
+        \r\n\r\nHaving reviewed the <i>Union</i>'s stats one final time, you wave the sales representative back over to deliver your decision.",
+        "Icon" : "uixTxrSpot_UnidentifiedObject.png"
+    },
+    "Scope" : "MechWarrior",
+    "Weight" : 0,
+    "Requirements" : {
+        "Scope" : "Company",
+            "RequirementTags" : {
+                "items" : []
+            },
+            "ExclusionTags" : {
+                "items" : []
+            },
+        "RequirementComparisons" : []
+    },
+    "AdditionalRequirements" : [],
+    "AdditionalObjects" : [],
+    "Options" : [
+        {
+            "Description" : {
+                "Id" : "outcome_0",
+                "Name" : "Purchase the Union.",
+                "Details" : "[\u00A25,000,000]",
+                "Icon" : null
+            },
+            "RequirementList" : [
+                {
+                    "Scope" : "Company",
+                    "RequirementTags" : {
+                        "items" : []
+                    },
+                    "ExclusionTags" : {
+                        "items" : []
+                    },
+                    "RequirementComparisons" : [
+                        {
+                            "obj" : "Funds",
+                            "op" : "GreaterThanOrEqual",
+                            "val" : 5000000,
+                            "valueConstant" : "5000000"
+                        }
+                    ]
+                }
+            ],
+            "ResultSets" : [
+                {
+                    "Description" : {
+                        "Id" : "outcome_0_0",
+                        "Name" : "Gain the dropship.",
+                        "Details" : "After reviewing the details and touring the DropShip, you think for a long moment before deciding, as the sales rep quietly waits for you to process everything. \"Yes. Yes, I think we'll take it\" The rep smiles widely and shakes your hand to seal the deal. \"You've made the right decion here, Commander {COMMANDER.LastName}! I'll arrange delivery of your crew and cargo to your brand-new DropShip as soon as possible.\" As he hurries off to process the paperwork and to make sure your payment clears, you nod to yourself, thinking about the future that awaits you on the bridge of your new vessel.\r\n\r\n<b><color=#F79232>Your new DropShip will arrive in one day. If you have too many active BattleMechs or Combat Vehicles to fit into the new DropShip's available hangars, you will be prompted to store things every day until your forces can fit into the new ship. This also applies to MechWarriors, if you have too many MecHWarriors to fit into the new Barracks size you will need to fire some until you get to the new Barracks size.</color></b>",
+                        "Icon" : null
+                    },
+                    "Weight" : 100,
+                    "Results" : [
+                        {
+                            "Scope" : "Company",
+                            "Requirements" : null,
+                            "AddedTags" : {},
+                            "RemovedTags" : {},
+                            "Stats" : [
+                                {
+                                    "typeString" : "System.Int32",
+                                    "name" : "Funds",
+                                    "value" : "-5000000",
+                                    "set" : false,
+                                    "valueConstant" : null
+                                }
+                            ],
+                            "Actions" : [],
+                            "ForceEvents" : null,
+                            "TemporaryResult" : false,
+                            "ResultDuration" : 0
+                        },
+                        {
+                            "Scope" : "Company",
+                            "Requirements" : null,
+                            "AddedTags" : {
+                                "items" : [],
+                                "tagSetSourceFile" : ""
+                            },
+                            "RemovedTags" : {
+                                "items" : [],
+                                "tagSetSourceFile" : ""
+                            },
+                            "Stats" : [
+                                {
+                                    "typeString" : "System.String",
+                                    "name" : "UDS_CURRENT_DROPSHIP",
+                                    "value" : "unionBase",
+                                    "set" : true,
+                                    "valueConstant" : null
+                                }
+                            ],
+                            "Actions" : null,
+                            "ForceEvents" : null,
+                            "TemporaryResult" : false,
+                            "ResultDuration" : 0
+                        }
+                    ]
+                }
+            ],
+            "Requirements" : {
+                "Scope" : "Company",
+                "RequirementTags" : {
+                    "items" : []
+                },
+                "ExclusionTags" : {
+                    "items" : []
+                },
+                "RequirementComparisons" : []
+            }
+        },
+        {
+            "Description" : {
+                "Id" : "outcome_1",
+                "Name" : "Do not buy the DropShip.",
+                "Details" : "",
+                "Icon" : null
+            },
+            "RequirementList" : [
+                {
+                    "Scope" : "Company",
+                    "RequirementTags" : {
+                        "items" : []
+                    },
+                    "ExclusionTags" : {
+                        "items" : []
+                    },
+                    "RequirementComparisons" : []
+                }
+            ],
+            "ResultSets" : [
+                {
+                    "Description" : {
+                        "Id" : "outcome_1_1",
+                        "Name" : "no purchase.",
+                        "Details" : "Having heard the pitch and read the datasheet, you shake your head and hand the datapad back to the sales rep. \"Thanks for the tour but I think we'll pass on it for now.\" The rep smiles and says \"Of course, Commander, it's a big decision. We'll be here if you change your mind.\"",
+                        "Icon" : null
+                    },
+                    "Weight" : 100,
+                    "Results" : []
+                }
+            ],
+            "Requirements" : {
+                "Scope" : "Company",
+                "RequirementTags" : {
+                    "items" : []
+                },
+                "ExclusionTags" : {
+                    "items" : []
+                },
+                "RequirementComparisons" : []
+            }
+        }
+    ],
+    "PublishState" : "PUBLISHED",
+    "ValidationState" : "UNTESTED",
+    "EventType" : "NORMAL",
+    "OneTimeEvent" : true,
+    "Tags" : {
+        "items" : []
+    }
+}

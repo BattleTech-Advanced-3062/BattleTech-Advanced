@@ -1,0 +1,55 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_vengeance_thrust_3",
+        "Name" : "Upgraded Drives",
+        "Details" : "It's time. The drives have given us all they've got and it's time to upgrade them to a modern standard. They've been great engines but it's time to let them rest and get in something newer and, more importantly, faster. ",
+        "Icon" : "uixSvgIcon_shipUpgrade_drive2"
+    },
+    "Illustration" : "uixTxrSpot_ArgoDrive2",
+    "Location" : "ENGINEERING",
+    "shipUpgradeCategoryID" : "DRIVE_SYSTEM",
+    "AssignedCastDefId": "castDef_FarahDefault",
+    "AssignedCastDescription": "These Warrior-ATP drives are massive and powerful but they also wear out fairly quickly. These drives aren't quite at the end of their life cycle yet but they're getting there, it's time for a replacement.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_vengeance_structure_1",
+            "argoUpgrade_uds_vengeance_thrust_2"
+		],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 21,
+    "PurchaseCost" : 750000,
+    "AdditionalCost" : 850,
+    "Tags" : {
+        "items" : [
+            "uds_vengeance_thrust_3"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Single",
+			"name" : "DriveTravelMultiplier",
+			"value" : 0.7,
+			"set" : true,
+			"valueConstant" : ""
+		},
+		{
+			"typeString" : "System.Single",
+			"name" : "DriveTravelMultiplier_Display",
+			"value" : 30,
+			"set" : true,
+			"valueConstant" : ""
+		} 		
+    ],
+	"Actions" : [
+
+	]
+}

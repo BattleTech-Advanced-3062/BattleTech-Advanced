@@ -1,0 +1,51 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_hamilcar_training_vr",
+        "Name" : "VR Training Pods",
+        "Details" : "Because the <i>Hamilcar</i> was designed as a combined arms space combat vessel, it comes equipped with some specialized VR training pods to help get the combined crews up to spec on those zero-G operations. We can repurpose the pods for our own needs, which should let our MechWarriors and Aerospace Pilots stay sharp between deployments.",
+        "Icon" : "uixSvgIcon_shipUpgrade_training1"
+    },
+    "Illustration" : "uixTxrSpot_TrainingModules",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "TRAINING",
+    "AssignedCastDefId": "castDef_SumireDefault",
+    "AssignedCastDescription": "Have you taken a look at these things, Commander? They're absolutely incredible, it's really like being suspended in space when you're in VR, you should give them a try!",
+    "RequiredModules" : {
+        "items" : [
+			"argoUpgrade_uds_hamilcar_power_2"
+		],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 20,
+    "PurchaseCost" : 450000,
+    "AdditionalCost" : 650,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_trainingModule1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "ExperiencePerDay",
+			"value" : 30,
+			"set" : true,
+			"valueConstant" : ""
+		},
+		{
+			"typeString" : "System.Int32",
+			"name" : "ExperiencePerDayCap",
+			"value" : 15000,
+			"set" : true,
+			"valueConstant" : ""
+		}        
+    ]
+}

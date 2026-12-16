@@ -1,0 +1,44 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_overlord_mech_hangars_3",
+        "Name" : "Mech Hangar 2 Maximization",
+        "Details" : "The <i>Overlord</i> can theoretically fit a full battalion of 'Mechs and with this upgrade, we'll unlock that capacity for our ship too.",
+        "Icon" : "uixSvgIcon_shipUpgrade_mechbay3"
+    },
+    "Illustration" : "uixTxrSpot_MechBay",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "This is as much space for 'Mechs as she's gonna get, Commander. Doesn't get much better than this outside of something like an <i>Overlord-C</i>.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_overlord_structure_3",
+		    "argoUpgrade_uds_overlord_power_3",
+            "argoUpgrade_uds_overlord_mech_hangars_2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+
+    ],
+    "TechCost" : 30,
+    "PurchaseCost" : 1250000,
+    "AdditionalCost" : 3000,
+    "Tags" : {
+        "items" : [
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "UDS_ADDITIONAL_HANGARS_BASE_HANGER",
+			"value" : 6,
+			"valueConstant" : ""
+		}
+    ]
+}

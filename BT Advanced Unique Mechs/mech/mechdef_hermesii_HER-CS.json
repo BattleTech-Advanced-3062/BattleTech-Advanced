@@ -14,8 +14,7 @@
 			"unit_gladiator",
 			"SolarisVIIMercLeague",
 			"unit_legal"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_hermesii_HER-CS",
 	"HeraldryID": null,
@@ -32,8 +31,7 @@
 		"Icon": "uixTxrIcon_hermes"
 	},
 	"RequiredToSpawnCompanyTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MinAppearanceDate": null,
 	"prefabOverride": null,

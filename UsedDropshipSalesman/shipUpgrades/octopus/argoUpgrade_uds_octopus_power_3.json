@@ -1,0 +1,40 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_octopus_power_3",
+        "Name" : "Replace Backup Core",
+        "Details" : "The <i>Octopus</i> contains a long-dormant backup power core, probably to ensure the salvage arms never fail when under power. However, it's been offline for so long that it needs a full replacement instead of just being turned back on but if it does come back online we can probably safely power the arms again.",
+        "Icon" : "uixSvgIcon_shipUpgrade_power2"
+    },
+    "Illustration" : "uixTxrSpot_EngineeringInnards",
+    "Location" : "ENGINEERING",
+    "shipUpgradeCategoryID" : "POWER_SYSTEM",
+    "AssignedCastDefId": "castDef_FarahDefault",
+    "AssignedCastDescription": "I'm excited to eventually get those arms running again, Commander.",
+    "RequiredModules" : {
+        "items" : [
+		    "argoUpgrade_uds_octopus_power_2",
+		    "argoUpgrade_uds_octopus_structure_2"
+		],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [],
+    "TechCost" : 10,
+    "PurchaseCost" : 500000,
+    "AdditionalCost" : 500,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_power3"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+        
+    ],
+	"Actions" : [
+
+	]
+}

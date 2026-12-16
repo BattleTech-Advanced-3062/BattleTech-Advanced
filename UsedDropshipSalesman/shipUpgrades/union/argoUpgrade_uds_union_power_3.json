@@ -1,0 +1,41 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_union_power_3",
+        "Name" : "Core Cross-Linking",
+        "Details" : "While the <i>Union</i> does have a backup fusion core in good condition, it mostly goes unused. However, with some clever cross-linking we should be able to bring it into full functionality and let it take over some of the secondary services, freeing up the main core for bigger jobs.",
+        "Icon" : "uixSvgIcon_shipUpgrade_power2"
+    },
+    "Illustration" : "uixTxrSpot_EngineeringInnards",
+    "Location" : "ENGINEERING",
+    "shipUpgradeCategoryID" : "POWER_SYSTEM",
+    "AssignedCastDefId": "castDef_FarahDefault",
+    "AssignedCastDescription": "The secondary core is actually a decent one in its own right. The <i>Union</i> was really taken care of by its former owners.",
+    "RequiredModules" : {
+        "items" : [
+		    "argoUpgrade_uds_union_power_2"
+		],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 14,
+    "PurchaseCost" : 1000000,
+    "AdditionalCost" : 1000,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_power3"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+        
+    ],
+	"Actions" : [
+
+	]
+}

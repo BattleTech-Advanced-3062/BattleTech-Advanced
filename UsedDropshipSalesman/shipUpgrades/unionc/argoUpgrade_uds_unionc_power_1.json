@@ -1,0 +1,40 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_unionc_power_1",
+        "Name" : "Restored Power Connections",
+        "Details" : "The power linkages that route energy from the fusion core to the rest of the ship are old and corroded. They need restored to good working order before we can do almost anything else around the <i>Union-C</i>.",
+        "Icon" : "uixSvgIcon_shipUpgrade_power0"
+    },
+    "Illustration" : "uixTxrSpot_EngineeringInnards",
+    "Location" : "ENGINEERING",
+    "shipUpgradeCategoryID" : "POWER_SYSTEM",
+    "AssignedCastDefId": "castDef_FarahDefault",
+    "AssignedCastDescription": "It's not glamorous work but it's needful.",
+    "RequiredModules" : {
+        "items" : [
+		],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 6,
+    "PurchaseCost" : 75000,
+    "AdditionalCost" : 450,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_power1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+        
+    ],
+	"Actions" : [
+
+	]
+}

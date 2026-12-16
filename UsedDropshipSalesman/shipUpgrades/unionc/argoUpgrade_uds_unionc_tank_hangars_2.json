@@ -1,0 +1,44 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_unionc_tank_hangars_1",
+        "Name" : "Tank Cubicles 2",
+        "Details" : "We have a little tiny bit of space left in the corners of the hangar. It'll be a bit patchwork but we should be able to just barely manage to fit in a couple more combat vehicles in here.",
+        "Icon" : "vee-a4"
+    },
+    "Illustration" : "uixTxrSpot_YangWorking",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "Now this, this is the best I can do. I might be a miracle worker but I ain't God himself, Commander, this is all I can do for ya.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_unionc_power_2",
+            "argoUpgrade_uds_unionc_structure_2",
+            "argoUpgrade_uds_unionc_tank_hangars_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 16,
+    "PurchaseCost" : 485000,
+    "AdditionalCost" : 500,
+    "Tags" : {
+        "items" : [
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "UDS_ADDITIONAL_HANGARS_vehicle_bays",
+			"value" : 2,
+			"valueConstant" : ""
+		}
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_overlord_morale_library_1",
+        "Name" : "Library",
+        "Details" : "Some of the crew has asked for a quiet place to do some reading between shifts and to hold book club meetings. Shouldn't be too hard to get set up in a storage room.",
+        "Icon" : "uixSvgIcon_shipUpgrade_library"
+    },
+    "Illustration" : "uixTxrSpot_Library",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_SumireDefault",
+    "AssignedCastDescription": "Did you know we had a book club on the ship? I'm in it, we've been reading <i>Love Blooms on the Battlefield</i>, it's the true story of a Succession Wars MechWarrior romance!",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_overlord_structure_1",
+		    "argoUpgrade_uds_overlord_power_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 11,
+    "PurchaseCost" : 250000,
+    "AdditionalCost" : 250,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_library1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "Morale",
+			"value" : 2,
+			"valueConstant" : ""
+		}        
+    ]
+}

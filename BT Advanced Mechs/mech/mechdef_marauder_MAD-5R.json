@@ -8,6 +8,7 @@
 			"unit_lance_tank",
 			"unit_role_sniper",
 			"unit_release",
+            "unit_c3slave",
 			"unit_rarity_6",
 			"Davion",
 			"DavionAssaultGuards",
@@ -91,8 +92,7 @@
 			"SelfEmployed",
 			"FlakJackals",
 			"unit_legal"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_marauder_MAD-5R",
 	"HeraldryID": null,

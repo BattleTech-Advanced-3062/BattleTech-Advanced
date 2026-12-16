@@ -1,0 +1,42 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_overlordc_medbay_1",
+        "Name" : "Restore Med Bay",
+        "Details" : "The <i>Overlord-C</i> has a fairly comprehensive medical bay available but it's been unused for years and is a mess inside. We should get it cleaned up and in good working order again.",
+        "Icon" : "uixSvgIcon_shipUpgrade_medbay1"
+    },
+    "Illustration" : "uixTxrSpot_MedBay",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "MED_BAY",
+    "AssignedCastDefId": "castDef_FarahDefault",
+    "AssignedCastDescription": "Cleaning up the bay isn't going to be glamorous work but it's needful, Commander.",
+    "RequiredModules" : {
+        "items" : [
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 8,
+    "PurchaseCost" : 200000,
+    "AdditionalCost" : 200,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_medbay_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "MedTechSkill",
+			"value" : 1,
+			"valueConstant" : ""
+		}
+    ]
+}

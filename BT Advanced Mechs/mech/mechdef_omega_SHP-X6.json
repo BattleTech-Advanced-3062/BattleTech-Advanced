@@ -5,6 +5,7 @@
 			"unit_innerspheremech",
 			"unit_assault",
 			"unit_release",
+            "unit_c3slave",
 			"unit_rarity_2",
 			"unit_lance_support",
 			"unit_role_sniper",
@@ -13,8 +14,7 @@
 			"unit_superheavy",
 			"Ignore_SelfKnockdown",
 			"unit_legal"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_omega_SHP-X6",
 	"Description": {

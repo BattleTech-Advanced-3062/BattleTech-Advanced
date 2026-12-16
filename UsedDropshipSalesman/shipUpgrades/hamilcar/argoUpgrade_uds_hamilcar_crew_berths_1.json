@@ -1,0 +1,44 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_hamilcar_crew_berths_1",
+        "Name" : "Crew Berths Expansion",
+        "Details" : "The <i>Hamilcar</i> is designed with crew in mind. It has plenty of space to include bunks and even has a number of individual quarters for officers and MechWarriors. It'd be easy to open up another group of bunks in the ship.",
+        "Icon" : "uixSvgIcon_shipUpgrade_podAlpha"
+    },
+    "Illustration" : "uixTxrSpot_Barracks",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_DariusDefault",
+    "AssignedCastDescription": "Those individual quarters aren't large, Commander, but they do give some privacy, I'm sure the MechWarriors would appreciate a private room.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_hamilcar_power_1",
+            "argoUpgrade_uds_hamilcar_structure_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+
+    ],
+    "TechCost" : 8,
+    "PurchaseCost" : 125000,
+    "AdditionalCost" : 200,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_crewquarters1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "UDS_ADDITIONAL_BERTHS",
+			"value" : 6,
+			"valueConstant" : ""
+		}
+    ]
+}

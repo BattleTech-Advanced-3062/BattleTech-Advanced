@@ -1,0 +1,51 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_dosojin_morale_gym",
+        "Name" : "Pod 3 - Exercise Facility and Pool",
+        "Details" : "The MechWarriors and support crew have been asking for a place to keep up with their physical regimen and Modular Pod 3 is a perfect place for it. We could easily turn the entire pod into a huge physical exercise facility and get some of the healthiest MechWarriors in the Inner Sphere out of it. We could even add a Pool into the pod and use it when in low-G, it would be fantastic exercise.\n\n<b><color=#e51717>This upgrade is exclusionary with Pod 3 - Open The Med Bay, you can only have one or the other.</color></b>",
+        "Icon" : "uixSvgIcon_shipUpgrade_gym"
+    },
+    "Illustration" : "uixTxrSpot_Gym",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_SumireDefault",
+    "AssignedCastDescription": "It'd take up the entirety of Pod 3 but just imagine the possibilities! A full basketball court, a wide variety of workout machines, <i>and</i> a pool?? What more could you ask for!",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_dosojin_structure_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        {
+            "ExclusionTags" : {
+                "items" : [
+                    "uds_dosojin_pod3_purchased"
+                ]
+            }
+        }
+    ],
+    "TechCost" : 15,
+    "PurchaseCost" : 350000,
+    "AdditionalCost" : 300,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_gym",
+            "uds_upgrade_pool",
+            "uds_dosojin_pod3_purchased"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "Morale",
+			"value" : 5,
+			"valueConstant" : ""
+		}        
+    ]
+}

@@ -1,0 +1,30 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_unionc_history",
+        "Name" : "Union-C History",
+        "Details" : "This \"upgrade\" simply details the fictional history of this specific <i>Union-C</i>. It has no mechanical effect and is purely for player enjoyment.\r\n\r\n<b><color=#F79232>Original Ship Name and Class:</color></b> <i>Clean Living</i>\r\n\r\n<b><color=#F79232>Original Ship Introduction Date:</color></b> 2755\r\n\r\n<b><color=#F79232>First Conflict:</color></b> The Amaris Civil War under SLDF General Fahkir Ben Hashim's command.\r\n\r\n<b><color=#F79232>Most Recent Prior Owner:</color></b> The 124th Striker Cluster, Clan Jade Falcon.\r\n\r\n<b><color=#F79232>Biographical Information:</color></b> The <i>Clean Living</i> was constructed by the Star League Defense Force in 2755 and served in the 150th Royal BattleMech Division in XXIV Corps. The <i>Clean Living</i> survived the Amaris Civil War and was one of the ships taken with General Kerensky on Operation EXODUS. Once arriving in the Pentagon Worlds, the <i>Clean Living</i> fell into the service of the Star League In Exile. When Nicholas Kerensky commanded the Second Exodus, the <i>Clean Living</i> was one of the ships he used to transport his warriors to the Clan Homeworlds. The <i>Clean Living</i> was assigned to the command of Elizabeth Hazen and joined the nascent Clan Jade Falcon, whom it would serve for the next several hundred years. Once the Clans returned to the Inner Sphere in 3049, the <i>Clean Living</i> was among the ships they used to perform the invasion. Eventually, the ship was liberated from the 124th Striker Cluster on the planet Roadside in the early 3060s by a bold mercenary command hired by the Lyran Commonwealth to raid the planet. From there, the <i>Clean Living</i> sat in a storage yard for a short while before coming into the Commander's possession.",
+        "Icon" : "uixSvgIcon_shipUpgrade_library"
+    },
+    "Illustration" : "uixTxrSpot_ComputerScreen",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_bloodydoves",
+    "AssignedCastDescription": "I hope you enjoy this brief look at your <i>Union-C</i>'s fictional history!",
+    "RequiredModules" : {
+        "items" : [],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [],
+    "TechCost" : 0,
+    "PurchaseCost" : 0,
+    "AdditionalCost" : 0,
+    "Tags" : {
+        "items" : [],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : []
+}

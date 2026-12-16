@@ -1,0 +1,30 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_fortress_history",
+        "Name" : "Fortress History",
+        "Details" : "This \"upgrade\" simply details the fictional history of this specific <i>Fortress</i>. It has no mechanical effect and is purely for player enjoyment.\r\n\r\n<b><color=#F79232>Original Ship Name:</color></b> <i>Loch Lomond</i>\r\n\r\n<b><color=#F79232>Original Ship Introduction Date:</color></b> Unknown\r\n\r\n<b><color=#F79232>First Conflict:</color></b> Unknown.\r\n\r\n<b><color=#F79232>Most Recent Prior Owner:</color></b> The Wolf's Dragoons mercenary command.\r\n\r\n<b><color=#F79232>Biographical Information:</color></b> The <i>Loch Lomond</i> is a bit of a mystery. Its original construction date and early history are unknown, though indications are that it at least dates to the 2800s and possibly served in several Great House militaries. However, its history becomes public again in the 3030s with the Wolf's Dragoons, who used it in their Delta Regiment. By 3055 the <i>Loch Lomond</i> no longer served with the Dragoons and was purchased shortly thereafter by the Commander for their use.",
+        "Icon" : "uixSvgIcon_shipUpgrade_library"
+    },
+    "Illustration" : "uixTxrSpot_ComputerScreen",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_bloodydoves",
+    "AssignedCastDescription": "I hope you enjoy this brief look at your <i>Fortress</i>'s fictional history!",
+    "RequiredModules" : {
+        "items" : [],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [],
+    "TechCost" : 0,
+    "PurchaseCost" : 0,
+    "AdditionalCost" : 0,
+    "Tags" : {
+        "items" : [],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : []
+}

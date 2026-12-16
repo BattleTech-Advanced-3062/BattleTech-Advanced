@@ -1,0 +1,40 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_leopard_drop_tonnage_2",
+        "Name" : "Hover Thruster Upgrade",
+        "Details" : "By upgrading the hover jets used for drop operations, the <i>Leopard</i> can be better stabilized during drops which should let us successfully land more tonnage worth of forces.",
+        "Icon" : "weight"
+    },
+    "Illustration" : "uixTxrSpot_YangWorking",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "This is about as much as I can squeeze out of the drop bays on this ol' gal, Commander, it'll have to be enough for our boys.",
+    "RequiredModules" : {
+        "items" : [
+                "argoUpgrade_uds_leopard_drop_tonnage_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [],
+    "TechCost" : 8,
+    "PurchaseCost" : 100000,
+    "AdditionalCost" : 500,
+    "Tags" : {
+        "items" : [
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "UDS_ADDTIONAL_DROP_TONNAGE",
+			"value" : 100,
+			"valueConstant" : ""
+		}
+    ]
+}

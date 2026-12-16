@@ -130,13 +130,7 @@
 			"Item.UpgradeDef.Gear_Contract_Turret_Stormbreaker",
 			"Item.UpgradeDef.Gear_Contract_Turret_Heavy_ArrowIV",
 			"Item.UpgradeDef.Gear_Contract_Turret_Heavy_ScattershotRailgun",
-			"Item.UpgradeDef.Gear_Contract_Turret_TAG_Hardened",
-			"Item.UpgradeDef.Gear_Contract_Aerospace_Permanent_Mechbuster",
-			"Item.UpgradeDef.Gear_Contract_Aerospace_Permanent_Mechbuster_Mary",
-			"Item.UpgradeDef.Gear_Contract_Aerospace_Permanent_Avar",
-			"Item.UpgradeDef.Gear_Contract_Aerospace_Permanent_Batu",
-			"Item.UpgradeDef.Gear_Contract_Aerospace_Permanent_Slayer",
-			"Item.UpgradeDef.Gear_Contract_Aerospace_Permanent_Eisensturm"
+			"Item.UpgradeDef.Gear_Contract_Turret_TAG_Hardened"
 		],
 		"strafeAAFailThreshold": 0.75,
 		"strafeWaves": 2,
@@ -162,6 +156,84 @@
 						"StrafeWaves": 3
 					}
 				]
+			},
+			{
+				"ContractBlacklist": [
+					"MC2_03_AmbushAndAcquire_MobileHQ"
+				],
+				"AbilityDefID": "AbilityDefCMD_Strafe",
+				"FactionIDs": [
+					"AuriganPirates"
+				],
+				"AddChance": 0.0,
+				"DiffMod": 0.0,
+				"MaxUsersAddedPerContract": 0,
+				"AvailableBeacons": []
+			},
+			{
+				"ContractBlacklist": [
+					"MC2_03_AmbushAndAcquire_MobileHQ"
+				],
+				"AbilityDefID": "AbilityDefCMD_TonkDrop",
+				"FactionIDs": [
+					"AuriganPirates"
+				],
+				"AddChance": 0.0,
+				"DiffMod": 0.0,
+				"MaxUsersAddedPerContract": 0,
+				"AvailableBeacons": []
+			},
+			{
+				"ContractBlacklist": [
+					"MC2_03_AmbushAndAcquire_MobileHQ"
+				],
+				"AbilityDefID": "AbilityDefCMD_Strafe",
+				"FactionIDs": [
+					"AuriganPirates"
+				],
+				"AddChance": 0.0,
+				"DiffMod": 0.0,
+				"MaxUsersAddedPerContract": 0,
+				"AvailableBeacons": []
+			},
+			{
+				"ContractBlacklist": [
+					"MC2_03_AmbushAndAcquire_MobileHQ"
+				],
+				"AbilityDefID": "AbilityDefCMD_Strafe_AI",
+				"FactionIDs": [
+					"AuriganPirates"
+				],
+				"AddChance": 0.0,
+				"DiffMod": 0.0,
+				"MaxUsersAddedPerContract": 0,
+				"AvailableBeacons": []
+			},
+			{
+				"ContractBlacklist": [
+					"MC2_03_AmbushAndAcquire_MobileHQ"
+				],
+				"AbilityDefID": "AbilityDefCMD_FireBase",
+				"FactionIDs": [
+					"AuriganPirates"
+				],
+				"AddChance": 0.0,
+				"DiffMod": 0.0,
+				"MaxUsersAddedPerContract": 0,
+				"AvailableBeacons": []
+			},
+			{
+				"ContractBlacklist": [
+					"MC2_03_AmbushAndAcquire_MobileHQ"
+				],
+				"AbilityDefID": "AbilityDefCMD_BADrop_Achilles",
+				"FactionIDs": [
+					"AuriganPirates"
+				],
+				"AddChance": 0.0,
+				"DiffMod": 0.0,
+				"MaxUsersAddedPerContract": 0,
+				"AvailableBeacons": []
 			}
 		],
 		"AI_SpawnBehavior": [

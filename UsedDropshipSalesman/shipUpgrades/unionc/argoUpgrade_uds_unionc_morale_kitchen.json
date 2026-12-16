@@ -1,0 +1,44 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_unionc_morale_kitchen",
+        "Name" : "Kitchen and Garden",
+        "Details" : "The <i>Union-C</i>'s mess hall is just that: a mess. However, it's not beyond saving. If we put in some good effort and a bit of money we could get a real solid modern kitchen going, complete with some hydroponics for fresh produce, and make some higher quality grub for the crew.",
+        "Icon" : "uixSvgIcon_shipUpgrade_hydroponics"
+    },
+    "Illustration" : "uixTxrSpot_Hydroponics",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_SumireDefault",
+    "AssignedCastDescription": "Look Commander, the crew cooks aren't awful or anything but they could definitely do better with real hardware and fresh produce to cook with. I'm tired of endless bowls of slop calling itself food, aren't you?",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_unionc_structure_2",
+            "argoUpgrade_uds_unionc_power_2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 10,
+    "PurchaseCost" : 10000,
+    "AdditionalCost" : 250,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_hydroponics"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "Morale",
+			"value" : 3,
+			"valueConstant" : ""
+		}        
+    ]
+}

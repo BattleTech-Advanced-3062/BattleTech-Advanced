@@ -20,8 +20,7 @@
 			"TaurianGuard",
 			"PleiadesHussars",
 			"unit_legal"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_anubis_ABS-2L",
 	"HeraldryID": null,
@@ -38,8 +37,7 @@
 		"Icon": "uixTxrIcon_anubis"
 	},
 	"RequiredToSpawnCompanyTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MinAppearanceDate": null,
 	"prefabOverride": null,

@@ -1,0 +1,43 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_overlordc_combat_drop_tonnage_1",
+        "Name" : "Accelerated Deployment Cradles",
+        "Details" : "The 'Mech cradles in the hangar have sliding floor panels that help move BattleMechs around to ready them for deployment. Those panels have motors, motors that right now are moving slowly due to heavy loads. If we improved the motors the panelsy would move faster and we could deploy more tonnage faster in combat.",
+        "Icon" : "weight"
+    },
+    "Illustration" : "uixTxrSpot_YangWorking",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "These sliding panels aren't sexy and the MechWarriors won't appreciate them, but they're damn effective at getting 'Mechs moved around for deployment, boss.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_overlordc_structure_1",
+		    "argoUpgrade_uds_overlordc_power_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+
+    ],
+    "TechCost" : 12,
+    "PurchaseCost" : 195000,
+    "AdditionalCost" : 250,
+    "Tags" : {
+        "items" : [
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "UDS_ADDTIONAL_DROP_TONNAGE",
+			"value" : 300,
+			"valueConstant" : ""
+		}
+    ]
+}

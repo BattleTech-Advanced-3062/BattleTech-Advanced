@@ -1,0 +1,44 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_union_drop_tonnage_3",
+        "Name" : "Hover Thruster Upgrade",
+        "Details" : "In addition to the doors and ramps, we could possibly get some drop efficiency by improving the bay hover thrusters. These are used to help steady the <i>Union</i> during combat hover drops and let us deploy the most possible tonnage in combat.",
+        "Icon" : "weight"
+    },
+    "Illustration" : "uixTxrSpot_YangWorking",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "Doesn't get any better than this, Commander! And honestly, just hovering over the battlefield, disgorging 'Mechs and storming the battlefield, what could be better in life? Other than being elbow deep in a PPC's guts, of course!",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_union_power_2",
+            "argoUpgrade_uds_union_structure_2",
+            "argoUpgrade_uds_union_drop_tonnage_2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+
+    ],
+    "TechCost" : 22,
+    "PurchaseCost" : 800000,
+    "AdditionalCost" : 2000,
+    "Tags" : {
+        "items" : [
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "UDS_ADDTIONAL_DROP_TONNAGE",
+			"value" : 200,
+			"valueConstant" : ""
+		}
+    ]
+}

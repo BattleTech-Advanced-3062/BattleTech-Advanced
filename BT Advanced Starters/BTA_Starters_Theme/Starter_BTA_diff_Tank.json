@@ -1,5 +1,7 @@
 {
 	"TargetID": "CareerDifficultySettings",
+	"DropShipName": "Leopard Veh",
+	"DropShipID": "leopardTank",
 	"Instructions": [
 		{
 			"JSONPath": "$.difficultyList[?(@.ID== 'diff_startingplanet')].Options",

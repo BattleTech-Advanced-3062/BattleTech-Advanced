@@ -1,0 +1,45 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_overlord_morale_lounge_2",
+        "Name" : "Expanded Lounge",
+        "Details" : "Now that the lounge is set up, it's time to get it expanded and upgraded. Surround sound system, more tri-vid screens, maybe a pool table, the sky's the literal limit here.",
+        "Icon" : "uixSvgIcon_shipUpgrade_loungeUpgrade"
+    },
+    "Illustration" : "uixTxrSpot_Lounge",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_SumireDefault",
+    "AssignedCastDescription": "You ever play some pool, Commander? I'll teach you, it'll be great. There's a 10 c-bill wager minimum though.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_overlord_structure_2",
+		    "argoUpgrade_uds_overlord_power_3",
+            "argoUpgrade_uds_overlord_morale_lounge_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 19,
+    "PurchaseCost" : 600000,
+    "AdditionalCost" : 600,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_lounge2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "Morale",
+			"value" : 3,
+			"valueConstant" : ""
+		}        
+    ]
+}

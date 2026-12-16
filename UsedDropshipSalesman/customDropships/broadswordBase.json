@@ -1,0 +1,178 @@
+{
+  "Description": {
+    "Id": "broadswordBase",
+    "Name": "Broadsword",
+    "LongDescription": "The Broadsword shares a history with the Leopard, being based on the earlier design but rebuilt for better use by the Clans. The Broadsword is essentially the same vessel as the Leopard but designed to carry a full Clan star instead of an Inner Sphere lance like the Leopard carries. The Broadsword is inexpensive, versatile, and reliable, and is in use by every Clan."
+  },
+  "Visuals": {
+    "assetBundleId": "chrprfvhcl_uds_broadsword",
+    "prefabPath": "assets/character/vehicle/prefabs/broadsword/chrprfvhcl_uds_broadsword.prefab",
+    "attachEngineGlow": "ap_engine_lights_1",
+    "attachDecal": "ap_decal",
+    "attachesEngines": [ "ap_engine_jets_1", "ap_engine_jets_2", "ap_engine_jets_3", "ap_engine_jets_4" ],
+    "CombatVisuals" :
+    {
+      "VerticalLanding": false,
+      "LocalPosition" : [ 0.0, 0.0, 0.0 ],
+      "LocalScale" : [ 1.0, 1.0, 1.0 ],
+      "LocalRotationEuler" : [ 0.0, 0.0, 0.0 ]
+    }
+  },
+  "Costs": {
+    "purchase": 750000,
+    "upkeep": 11500,
+    "drop": 0
+  },
+  "Berths" : {
+    "BasePilots" : 10,
+    "MaxPilots" : 15
+  },
+  "Requirements": {
+    "eventTag": "uds_require_dropship_broadsword",
+    "factionReputation": 100,
+    "mustBeAllied": false,
+    "planetTags": [ "planet_industry_electronics", "planet_pop_large" ]
+  },
+  "HangarBays": [
+    { "bayId" : "BASE_HANGER", "baseBays": 5, "maxBays": 5 },
+    { "bayId" : "vehicle_bays", "baseBays": 0, "maxBays": 0 },
+    { "bayId" : "battle_armor_bays", "baseBays": 0, "maxBays" : 0 }
+  ],
+  "DropBays": {
+    "labels": [ "Star Alpha" ],
+    "baseTonnage" : 300,
+    "maxTonnage": 500,
+    "slots": [
+      [ "default_mech_slot", "default_mech_slot", "default_mech_slot", "default_mech_slot", "default_mech_slot" ]
+    ]
+  },
+  "Upgrades": [
+    {
+      "categoryId": "information",
+      "headerText": "Ship Information",
+      "icon": "scroll-unfurled",
+      "systems": [
+        {
+          "systemId": "ship_info",
+          "headerText": "Ship History",
+          "innateUpgrades": [
+            "argoUpgrade_uds_broadsword_history"
+          ],
+          "optionalUpgrades": []
+        }
+      ]
+    },
+    {
+      "categoryId": "engine",
+      "headerText": "Core Systems",
+      "icon": "lv_brass-eye",
+      "systems": [
+        {
+          "systemId": "engine_powerplant",
+          "headerText": "Power Plant",
+          "innateUpgrades": [],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_broadsword_power_1"
+          ]
+        },
+        {
+          "systemId": "engine_thrust",
+          "headerText": "Main Engines",
+          "innateUpgrades": [ ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_broadsword_thrust_1",
+            "argoUpgrade_uds_broadsword_thrust_2"
+          ]
+        }
+      ]
+    },
+    {
+      "categoryId": "combat",
+      "headerText": "Combat Systems",
+      "icon": "uixSvgIcon_shipUpgrade_typeCombat",
+      "systems": [
+        {
+          "systemId": "drop_tonnage",
+          "headerText": "Drop Tonnage",
+          "innateUpgrades": [
+
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_broadsword_drop_tonnage_1",
+            "argoUpgrade_uds_broadsword_drop_tonnage_2"
+          ]
+        }
+      ]
+    },
+    {
+      "categoryId": "maintenance",
+      "headerText": "Maintenance Systems",
+      "icon": "uixSvgIcon_shipUpgrade_typeSystemSupport",
+      "systems": [
+        {
+          "systemId": "maintenance_repair",
+          "headerText": "Unit Repair",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_broadsword_repair_harness",
+            "argoUpgrade_uds_broadsword_repair_cranes"
+          ]
+        },
+        {
+          "systemId": "mechtech_crews",
+          "headerText": "Tech Crews",
+          "innateUpgrades": [
+            "argoUpgrade_uds_persistent_mechtech_crew_1"
+          ],
+          "optionalUpgrades": []
+        }
+      ]
+    },
+    {
+      "categoryId": "personnel",
+      "headerText": "Personnel Upgrades",
+      "icon": "uixSvgIcon_shipUpgrade_typePersonnel",
+      "systems": [
+        {
+          "systemId": "personnel_crew_berths",
+          "headerText": "Crew Berths",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_broadsword_crew_berths_1",
+            "argoUpgrade_uds_broadsword_crew_berths_2"
+          ]
+        },
+        {
+          "systemId": "personnel_med_bays",
+          "headerText": "Med Bays",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_broadsword_medbay_1"
+          ]
+        },
+        {
+          "systemId": "medtech_crews",
+          "headerText": "Med Crews",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_persistent_medtech_crew_1"
+          ]
+        },
+        {
+          "systemId": "recreation",
+          "headerText": "Recreation",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_broadsword_morale_gym",
+            "argoUpgrade_uds_broadsword_morale_library"
+          ]
+        }
+      ]
+    }
+  ]
+}

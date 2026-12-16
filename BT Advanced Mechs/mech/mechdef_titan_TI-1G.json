@@ -12,8 +12,7 @@
 			"Marik",
 			"1stKnightsOfTheInnerSphere",
 			"unit_legal"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_titan_TI-1G",
 	"HeraldryID": null,
@@ -30,8 +29,7 @@
 		"Icon": "uixTxrIcon_titan"
 	},
 	"RequiredToSpawnCompanyTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MinAppearanceDate": null,
 	"prefabOverride": null,

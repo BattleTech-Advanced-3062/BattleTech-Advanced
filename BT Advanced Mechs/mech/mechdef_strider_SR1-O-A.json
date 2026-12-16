@@ -9,6 +9,7 @@
 			"unit_lance_vanguard",
 			"unit_role_scout",
 			"unit_release",
+            "unit_c3slave",
 			"unit_rarity_6",
 			"Steiner",
 			"6thLyranGuards",
@@ -105,8 +106,7 @@
 			"SelfEmployed",
 			"FlakJackals",
 			"unit_legal"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_strider_SR1-O-A",
 	"HeraldryID": null,

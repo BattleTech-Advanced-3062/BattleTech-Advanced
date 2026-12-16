@@ -1,0 +1,239 @@
+{
+  "Description": {
+    "Id": "octopusBase",
+    "Name": "Octopus",
+    "LongDescription": "The Octopus is a DropShip that is traditionally used as a tug and as a rescue and salvage craft. The unique selling point of the Octopus, its eight articulated salvage arms, give it unparalleled ability to move other vessels around and to assist with salvage operations. The vessel's engines are uniquely powerful, which assists in moving its cargo around and even allow the Octopus to move JumpShip and small WarShips should the need arise. While not normally intended as a combat vessel, the Octopus has been known to be repurposes by clever mercenary commands on a budget."
+  },
+  "Visuals": {
+    "assetBundleId": "chrprfvhcl_uds_model97",
+    "prefabPath": "assets/character/vehicle/prefabs/uds/chrprfvhcl_uds_model97.prefab",
+    "attachEngineGlow": "ap_engine_lights_1",
+    "attachDecal": "ap_decal",
+    "attachesEngines": [ "ap_engine_jets_1", "ap_engine_jets_2", "ap_engine_jets_3", "ap_engine_jets_4", "ap_engine_jets_5" ],
+    "CombatVisuals" :
+    {
+      "VerticalLanding": true,
+      "LocalPosition" : [ 0.0, 0.0, 0.0 ],
+      "LocalScale" : [ 1.0, 1.0, 1.0 ],
+      "LocalRotationEuler" : [ 270.0, 0.0, 0.0 ]
+    }
+  },
+  "Costs": {
+    "purchase": 1250000,
+    "upkeep": 20000,
+    "drop": 0
+  },
+  "Berths" : {
+    "BasePilots" : 8,
+    "MaxPilots" : 16
+  },
+  "Requirements": {
+    "eventTag": "uds_require_dropship_octopus",
+    "factionReputation": 100,
+    "mustBeAllied": false,
+    "planetTags": [ "planet_industry_electronics", "planet_pop_large" ]
+  },
+  "HangarBays": [
+    { "bayId" : "BASE_HANGER", "baseBays": 4, "maxBays": 6 },
+    { "bayId" : "vehicle_bays", "baseBays": 2, "maxBays" : 4 },
+    { "bayId" : "battle_armor_bays", "baseBays": 0, "maxBays" : 0 }
+  ],
+  "DropBays": {
+    "labels": [ "Lance Alpha", "Lance Beta" ],
+    "baseTonnage": 350,
+    "maxTonnage": 600,
+    "slots": [
+      [ "default_mech_tank_slot", "default_mech_tank_slot", "default_mech_tank_slot", "default_mech_tank_slot" ],
+      [ "default_mech_tank_slot", "default_mech_tank_slot", "default_mech_tank_slot", "default_mech_tank_slot" ]
+    ]
+  },
+  "Upgrades": [
+    {
+      "categoryId": "information",
+      "headerText": "Ship Information",
+      "icon": "scroll-unfurled",
+      "systems": [
+        {
+          "systemId": "ship_info",
+          "headerText": "Ship History",
+          "innateUpgrades": [
+            "argoUpgrade_uds_octopus_history"
+          ],
+          "optionalUpgrades": []
+        }
+      ]
+    },
+    {
+      "categoryId": "core_systems",
+      "headerText": "Core Systems",
+      "icon": "lv_brass-eye",
+      "systems": [
+        {
+          "systemId": "structure",
+          "headerText": "Dropship Structure",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_octopus_structure_1",
+            "argoUpgrade_uds_octopus_structure_2"
+          ]
+        },
+        {
+          "systemId": "main_engine",
+          "headerText": "Main Engines",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_octopus_thrust_1",
+            "argoUpgrade_uds_octopus_thrust_2",
+            "argoUpgrade_uds_octopus_thrust_3"
+          ]
+        },
+        {
+          "systemId": "power_plant",
+          "headerText": "Power Plant",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_octopus_power_1",
+            "argoUpgrade_uds_octopus_power_2",
+            "argoUpgrade_uds_octopus_power_3"
+          ]
+        },
+        {
+          "systemId": "salvage_arms",
+          "headerText": "Salvage Arms",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_octopus_arms_1",
+            "argoUpgrade_uds_octopus_arms_2"
+          ]
+        }
+      ]
+    }, 
+    {
+      "categoryId": "combat",
+      "headerText": "Combat Systems",
+      "icon": "uixSvgIcon_shipUpgrade_typeCombat",
+      "systems": [
+        {
+          "systemId": "drop_tonnage",
+          "headerText": "Drop Tonnage",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_octopus_combat_drop_tonnage_1",
+            "argoUpgrade_uds_octopus_combat_drop_tonnage_2",
+            "argoUpgrade_uds_octopus_combat_drop_tonnage_3"
+          ]
+        },
+        {
+          "systemId": "satellite",
+          "headerText": "Recon",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_octopus_satellite_1",
+            "argoUpgrade_uds_octopus_satellite_2"
+          ]
+        }
+      ]
+    },
+    {
+      "categoryId": "maintenance",
+      "headerText": "Maintenance Systems",
+      "icon": "uixSvgIcon_shipUpgrade_typeSystemSupport",
+      "systems": [
+        {
+          "systemId": "maintenance_hangars",
+          "headerText": "Mech Hangar Expansion",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_octopus_mech_hangars_1",
+            "argoUpgrade_uds_octopus_mech_hangars_2"
+          ]
+        },
+        {
+          "systemId": "vehicle_hangars",
+          "headerText": "Vehicle Hangar",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_octopus_tank_hangars_1"
+          ]
+        },
+        {
+          "systemId": "maintenance_repair",
+          "headerText": "Unit Repair",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_octopus_repair_cranes",
+            "argoUpgrade_uds_octopus_repair_elevator"
+          ]
+        },
+        {
+          "systemId": "mechtech_crews",
+          "headerText": "Tech Crews",
+          "innateUpgrades": [
+            "argoUpgrade_uds_persistent_mechtech_crew_1"
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_persistent_mechtech_crew_2"
+          ]
+        }
+      ]
+    },
+    {
+      "categoryId": "personnel",
+      "headerText": "Personnel Upgrades",
+      "icon": "uixSvgIcon_shipUpgrade_typePersonnel",
+      "systems": [
+        {
+          "systemId": "personnel_crew_berths",
+          "headerText": "Crew Berths",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_octopus_crew_berths_1",
+            "argoUpgrade_uds_octopus_crew_berths_2"
+          ]
+        },
+        {
+          "systemId": "med_bays",
+          "headerText": "Med Bays",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_octopus_medbay_1",
+            "argoUpgrade_uds_octopus_medbay_2"
+          ]
+        },
+        {
+          "systemId": "medtech_crews",
+          "headerText": "Med Crews",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_persistent_medtech_crew_1"
+          ]
+        },
+        {
+          "systemId": "recreation",
+          "headerText": "Recreation",
+          "innateUpgrades": [
+          ],
+          "optionalUpgrades": [
+            "argoUpgrade_uds_octopus_morale_gym",
+            "argoUpgrade_uds_octopus_morale_arcade",
+            "argoUpgrade_uds_octopus_morale_lounge"
+          ]
+        }
+      ]
+    }
+  ]
+
+
+}

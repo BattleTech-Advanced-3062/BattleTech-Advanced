@@ -1,0 +1,44 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_hamilcar_medbay_1",
+        "Name" : "Modernized Med Bay",
+        "Details" : "The <i>Hamilcar</i> isn't a medical ship and wasn't designed to handle major medical emergencies but it does have a med bay for smaller injuries. The bay is somewhat out of date though and could use modernizing.",
+        "Icon" : "uixSvgIcon_shipUpgrade_medbay1"
+    },
+    "Illustration" : "uixTxrSpot_MedBay",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "MED_BAY",
+    "AssignedCastDefId": "castDef_FarahDefault",
+    "AssignedCastDescription": "It'd be good to get the medical bay updated with modern systems, just to keep our crew and MechWarriors in tip-top condition.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_hamilcar_power_1",
+            "argoUpgrade_uds_hamilcar_structure_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 7,
+    "PurchaseCost" : 95000,
+    "AdditionalCost" : 125,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_medbay_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "MedTechSkill",
+			"value" : 2,
+			"valueConstant" : ""
+		}
+    ]
+}

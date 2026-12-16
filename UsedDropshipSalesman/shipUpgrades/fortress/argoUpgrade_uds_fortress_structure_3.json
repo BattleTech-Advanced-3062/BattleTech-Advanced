@@ -1,0 +1,39 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_fortress_structure_3",
+        "Name" : "Hull Retempering",
+        "Details" : "The ship's hull is in good condition, given its age, but best practices would indicate it could use a retempering before doing more advanced upgrades. It'd be expensive and slow but once complete the ship's frame should be even better than new.",
+        "Icon" : "uixSvgIcon_shipUpgrade_structure2"
+    },
+    "Illustration" : "uixTxrSpot_ArgoStructure2",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "STRUCTURE",
+    "AssignedCastDefId": "castDef_FarahDefault",
+    "AssignedCastDescription": "Thankfully construction techniques have im proved over the years and we can do better than even the ship's original designers could have done. Trust the process, Commander.",
+    "RequiredModules" : {
+        "items" : [
+			"argoUpgrade_uds_fortress_structure_2"
+		],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+    ],
+    "TechCost" : 18,
+    "PurchaseCost" : 450000,
+    "AdditionalCost" : 450,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_structure3"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+        
+    ],
+	"Actions" : [
+	]
+}

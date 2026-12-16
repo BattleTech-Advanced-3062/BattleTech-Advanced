@@ -18,8 +18,7 @@
 			"unit_legal",
 			"unit_indirectFire",
 			"unit_bracket_high"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_timberwolf_TW-X",
 	"HeraldryID": null,
@@ -36,8 +35,7 @@
 		"Icon": "uixTxrIcon_madcat"
 	},
 	"RequiredToSpawnCompanyTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MinAppearanceDate": null,
 	"prefabOverride": null,

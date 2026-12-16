@@ -24,8 +24,7 @@
 			"ai_surrounded_high",
 			"unit_legal",
 			"unit_bracket_med"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_hellhound_HLH-TM",
 	"HeraldryID": null,
@@ -42,8 +41,7 @@
 		"Icon": "uixTxrIcon_hellhound"
 	},
 	"RequiredToSpawnCompanyTags": {
-		"items": [],
-		"tagSetSourceFile": ""
+		"items": []
 	},
 	"MinAppearanceDate": null,
 	"prefabOverride": null,

@@ -1,5 +1,7 @@
 {
 	"TargetID": "CareerDifficultySettings",
+	"DropShipName": "Octopus",
+	"DropShipID": "octopusBase",
 	"Instructions": [
 		{
 			"JSONPath": "$.difficultyList[?(@.ID== 'diff_startingplanet')].Options",
@@ -19,7 +21,7 @@
 					{
 						"ConstantType": "CareerMode",
 						"ConstantName": "StartingRandomMechLists",
-						"ConstantValue": "itemCollection_Mechs_Starting_Ultralight_15ton,itemCollection_Mechs_Starting_Ultralight_15ton,itemCollection_Mechs_Starting_Ultralight_15ton,itemCollection_Mechs_Starting_Ultralight_10ton,itemCollection_Mechs_Starting_Ultralight_10ton"
+						"ConstantValue": "itemCollection_Mechs_Starting_Ultralight_15ton,itemCollection_Mechs_Starting_Ultralight_15ton,itemCollection_Mechs_Starting_Ultralight_10ton,itemCollection_Mechs_Starting_Ultralight_10ton"
 					}
 				]
 			}

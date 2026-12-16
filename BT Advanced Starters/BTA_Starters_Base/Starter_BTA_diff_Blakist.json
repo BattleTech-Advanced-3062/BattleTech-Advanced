@@ -1,5 +1,7 @@
 {
 	"TargetID": "CareerDifficultySettings",
+	"DropShipName": "Union",
+	"DropShipID": "unionBase",
 	"Instructions": [
 		{
 			"JSONPath": "$.difficultyList[?(@.ID== 'diff_startingplanet')].Options",
@@ -20,6 +22,11 @@
 						"ConstantType": "CareerMode",
 						"ConstantName": "FactionReputation",
 						"ConstantValue": "WordOfBlake:20"
+					},
+					{
+						"ConstantType": "CareerMode",
+						"ConstantName": "FactionReputation",
+						"ConstantValue": "ComStar:20"
 					},
 					{
 						"ConstantType": "CareerMode",

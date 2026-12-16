@@ -1,0 +1,43 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_vengeance_morale_gym",
+        "Name" : "Gymnasium",
+        "Details" : "The MechWarriors and the Aerospace Pilots are complaining that there's nowhere to keep up their physical training. We should get a gym opened up for them, we don't want bored MechWarriors wandering the halls looking for trouble instead of working out that energy on the weight machines.",
+        "Icon" : "uixSvgIcon_shipUpgrade_gym"
+    },
+    "Illustration" : "uixTxrSpot_Gym",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_DariusDefault",
+    "AssignedCastDescription": "MechWarriors are like kids, you have to keep them active and moving or they'll find their way into all sorts of trouble. The gym would give them somewhere to spend that energy.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_vengeance_structure_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 11,
+    "PurchaseCost" : 200000,
+    "AdditionalCost" : 200,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_gym"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "Morale",
+			"value" : 2,
+			"valueConstant" : ""
+		}        
+    ]
+}

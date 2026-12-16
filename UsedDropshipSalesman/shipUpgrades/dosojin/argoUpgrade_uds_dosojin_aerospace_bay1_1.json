@@ -1,0 +1,43 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_dosojin_aerospace_bay1_1",
+        "Name" : "Pod 2 - Aerospace Bay",
+        "Details" : "The <i>Dosojin</i> was absolutely not designed for this use, but Modular Pod 2 has plenty of space in it. With some work and clever engineering it should be possible to host an AeroSpace Fighter docking bay. Launching and recovering the fighter would be a little tricky but we'll figure it out as we go. Once this is opened up and put into operation, we can put a fighter into the bay and get some aerospace fighter support in combat.\n\n<b><color=#e51717>This upgrade is exclusionary with Pod 2 - Crew Berths Expansion, you can only have one or the other.</color></b>",
+        "Icon" : "aerospace-pilot"
+    },
+    "Illustration" : "uixTxrSpot_UnidentifiedObject",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "RECREATION",
+    "AssignedCastDefId": "castDef_SumireDefault",
+    "AssignedCastDescription": "This is 100% not what this ship was designed for, Commander, but damn if it can't do it anyways! Gotta love these old transports, they're endlessly surprising with their flexibility.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_dosojin_power_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        {
+            "ExclusionTags" : {
+                "items" : [
+                    "uds_dosojin_pod2_purchased"
+                ]
+            }
+        }
+    ],
+    "TechCost" : 8,
+    "PurchaseCost" : 75000,
+    "AdditionalCost" : 100,
+    "Tags" : {
+        "items" : [
+            "uds_dosojin_pod2_purchased"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+    ]
+}

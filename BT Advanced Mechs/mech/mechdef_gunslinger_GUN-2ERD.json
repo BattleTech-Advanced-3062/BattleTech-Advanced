@@ -5,6 +5,7 @@
 			"unit_innerspheremech",
 			"unit_assault",
 			"unit_release",
+            "unit_c3master",
 			"unit_rarity_4",
 			"unit_lance_tank",
 			"unit_role_sniper",
@@ -28,8 +29,7 @@
 			"1stTyr",
 			"2ndFreemen",
 			"unit_legal"
-		],
-		"tagSetSourceFile": ""
+		]
 	},
 	"ChassisID": "chassisdef_gunslinger_GUN-2ERD",
 	"HeraldryID": null,

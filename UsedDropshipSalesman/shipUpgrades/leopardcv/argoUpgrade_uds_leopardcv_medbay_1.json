@@ -1,0 +1,41 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_leopardcv_medbay_1",
+        "Name" : "Leopard Med Bay",
+        "Details" : "We're able to convert a storage room into a makeshift medbay. It's not much but it's better than treating people in the Mech Bay, at least if you ask Yang.",
+        "Icon" : "uixSvgIcon_shipUpgrade_medbay1"
+    },
+    "Illustration" : "uixTxrSpot_MedBay",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "MED_BAY",
+    "AssignedCastDefId": "castDef_FarahDefault",
+    "AssignedCastDescription": "I'd highly recommend this conversion, Commander. Our pilots also would appreciate it.",
+    "RequiredModules" : {
+        "items" : [
+                "argoUpgrade_uds_leopardcv_power_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [],
+    "TechCost" : 4,
+    "PurchaseCost" : 15000,
+    "AdditionalCost" : 50,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_medbay_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "MedTechSkill",
+			"value" : 2,
+			"valueConstant" : ""
+		}
+    ]
+}

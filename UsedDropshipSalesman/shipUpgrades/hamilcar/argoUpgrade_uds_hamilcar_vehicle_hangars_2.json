@@ -1,0 +1,43 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_hamilcar_vehicle_hangars_2",
+        "Name" : "Vehicle Cubicles 2",
+        "Details" : "This is the second half of our Vehicle Hangar upgrades. Not much to say about it, other than this is as good as it gets for our vehicle storage abilities.",
+        "Icon" : "vee-a4"
+    },
+    "Illustration" : "uixTxrSpot_MechBay",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "Well, at least we'll have a <i>lot</i> of metal, even if the metal isn't that good, damn useless tanks.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_hamilcar_vehicle_hangars_1",
+            "argoUpgrade_uds_hamilcar_power_2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+
+    ],
+    "TechCost" : 15,
+    "PurchaseCost" : 500000,
+    "AdditionalCost" : 500,
+    "Tags" : {
+        "items" : [
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "UDS_ADDITIONAL_HANGARS_vehicle_bays",
+			"value" : 3,
+			"valueConstant" : ""
+		}
+    ]
+}

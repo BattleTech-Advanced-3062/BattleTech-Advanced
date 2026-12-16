@@ -1,0 +1,44 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_hamilcar_medbay_2",
+        "Name" : "Med Bay Storage",
+        "Details" : "The medical bay is updated to modern standards but it is woefully low on storage space for supplies. We should be able to open up a storage room next to it though for dedicated medication storage, complete with a walk-in freezer to keep medicines at the proper temperature.",
+        "Icon" : "uixSvgIcon_shipUpgrade_medbay2"
+    },
+    "Illustration" : "uixTxrSpot_MedBay",
+    "Location" : "SHIP",
+    "shipUpgradeCategoryID" : "MED_BAY",
+    "AssignedCastDefId": "castDef_FarahDefault",
+    "AssignedCastDescription": "The freezer would also help keep tools cold and sterile and keep test specimens secure between examinations. It's all uposide, Commander.",
+    "RequiredModules" : {
+        "items" : [
+            "argoUpgrade_uds_hamilcar_medbay_1",
+            "argoUpgrade_uds_hamilcar_power_2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [
+        
+    ],
+    "TechCost" : 15,
+    "PurchaseCost" : 200000,
+    "AdditionalCost" : 250,
+    "Tags" : {
+        "items" : [
+            "uds_upgrade_medbay_2"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+		{
+			"typeString" : "System.Int32",
+			"name" : "MedTechSkill",
+			"value" : 2,
+			"valueConstant" : ""
+		}
+    ]
+}

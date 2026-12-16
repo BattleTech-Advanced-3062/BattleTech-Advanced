@@ -1,0 +1,41 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 0,
+        "Purchasable" : true,
+        "UIName" : "",
+        "Id" : "argoUpgrade_uds_broadsword_repair_harness",
+        "Name" : "Refit Harness",
+        "Details" : "'Mechs were not really meant to bear their own weight while being refitted with new equipment. The <i>Broadsword</i>'s Mech Bay can be rigged with harnesses to hoist the 'Mech up for easier access while refitting.",
+        "Icon" : "uixSvgIcon_shipUpgrade_refitharness"
+    },
+    "Illustration" : "uixTxrSpot_YangWorking",
+    "Location" : "MECH_BAY",
+    "shipUpgradeCategoryID" : "REPAIR_REFIT",
+    "AssignedCastDefId": "castDef_YangDefault",
+    "AssignedCastDescription": "You always see cables and stuff hanging down from the ceiling and think, 'What the hell are those for?' Right? Lifting and turning entire 'Mechs. We get them back online, and we can lift a whole 'Mech. I mean, honestly? I just want to see that happen.",
+    "RequiredModules" : {
+        "items" : [
+                "argoUpgrade_uds_broadsword_power_1"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Requirements" : [],
+    "TechCost" : 15,
+    "PurchaseCost" : 150000,
+    "AdditionalCost" : 550,
+    "Tags" : {
+        "items" : [
+            "uds_broadsword_repair_harness"
+        ],
+        "tagSetSourceFile" : ""
+    },
+    "Stats" : [
+ 		{
+			"typeString" : "System.Int32",
+			"name" : "MechTechSkill",
+			"value" : 2,
+			"valueConstant" : ""
+		}       
+    ]
+}

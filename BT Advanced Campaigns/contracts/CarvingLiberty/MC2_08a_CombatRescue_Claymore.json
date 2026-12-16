@@ -1,0 +1,2166 @@
+{
+	"ID": "MC2_08a_CombatRescue_Claymore",
+	"contractName": "Carving Liberty: Combat Rescue - Claymore I",
+	"contractDisplayStyle": "BaseCampaignStory",
+	"difficulty": 4,
+	"difficultyUIModifier": 0,
+	"weight": 1,
+	"scope": "STANDARD",
+	"finalDifficulty": 0,
+	"representativeCastDefIDOverride": "castDef_kos_David_Renard",
+	"missionSuccessStatementOverride": "MechWarrior Claymore has been successfully recovered and extracted from the Hart Sector.  His survival allows Steiner to continue Task Force Sig-9's original mission: the destruction of the bandit base.",
+	"badFaithStatementOverride": null,
+	"goodFaithStatementOverride": null,
+	"shortDescription": "Task Force Sig-9 fell under heavy fire en route to disable a bandit forward base.  The only survivor is MechWarrior Claymore, now trapped in a hostile area.\n\r\nDrop into the Hart Sector and link up with Claymore, and extract.\n\r\nOnce Claymore is safe, Steiner will brief us on the next phase.\n\r\n\t<b><color=#e51717>ALLOWS UP TO 16 UNITS</color></b>\n",
+	"longDescription": "Speed is more valuable to us than firepower on this operation.  Do not get drawn into unnecessary engagements.",
+	"salvagePotential": 18,
+	"requirementList": [],
+	"OnContractSuccessResults": [],
+	"OnContractFailureResults": [],
+	"encounterPlayStyle": "SinglePlayer",
+	"maxNumberOfPlayerUnits": 24,
+	"lanceMinTonnage": -1,
+	"lanceMaxTonnage": -1,
+	"mechMinTonnages": [10,10,10,10],
+	"mechMaxTonnages": [-1,-1,-1,-1],
+	"mapMood": null,
+	"startingFogOfWarVisibility": "Unknown",
+	"contractObjectiveList": [
+		{
+			"contractObjective": {
+				"EncounterObjectGuid": "73275787-720a-4c33-9f20-953b1bbf48bd"
+			},
+			"title": "Rescue Claymore",
+			"description": "",
+			"isPrimary": true,
+			"forPlayer": "Player1",
+			"objectiveGuids": [
+				"441e4360-9a2c-46df-a140-6c9497129d0d"
+			]
+		}
+	],
+	"objectiveList": [
+		{
+			"objective": {
+				"EncounterObjectGuid": "441e4360-9a2c-46df-a140-6c9497129d0d"
+			},
+			"title": "Defeat the bandit Search Party 01",
+			"description": "",
+			"isPrimary": true,
+			"OnSuccessResults": [],
+			"OnFailureResults": [],
+			"OnSuccessDialogueGUID": null,
+			"OnFailureDialogueGUID": null
+		}
+	],
+	"artilleryObjectiveList": [],
+	"buildingList": [],
+	"chunkList": [],
+	"cameraFocusHelperList": [
+		{
+			"name": "Spawner_PlayerLance",
+			"encounterObject": {
+				"EncounterObjectGuid": "76b654a6-4f2c-4a6f-86e6-d4cf868335fe"
+			}
+		}
+	],
+	"dialogueList": [
+		{
+			"dialogue": {
+				"EncounterObjectGuid": "73df8d9c-a274-48fd-98c9-2bd0d7860e83"
+			},
+			"name": "Dialogue_MissionStart",
+			"overrideDialogueBucketId": "",
+			"dialogueContent": [
+				{
+					"words": "Commander, Claymore is still alive, but every minute we spend searching gives the bandits another opportunity to find him.  Avoid unnecessary engagements that could jeopardize the extraction.",
+					"wordsColor": {"r": 1, "g": 1, "b": 1, "a": 1},
+					"selectedCastDefId": "castDef_DariusDefault",
+					"emote": "Default",
+					"audioName": "NONE",
+					"cameraFocusGuid": "21a03616-c88b-4edd-a9a9-b4dd54b46d6c",
+					"cameraDistance": "Far",
+					"cameraHeight": "Default",
+					"revealRadius": 0
+				},
+				{
+					"words": "You want us to bypass resistance?",
+					"wordsColor": {"r": 1, "g": 1, "b": 1, "a": 1},
+					"selectedCastDefId": "castDef_TeamPilot_Random_1",
+					"emote": "Default",
+					"audioName": "NONE",
+					"cameraFocusGuid": "",
+					"cameraDistance": "Far",
+					"cameraHeight": "Default",
+					"revealRadius": -1
+				},
+				{
+					"words": "Wherever possible. Do not get drawn into non-essential fights.  The bandits have the numbers and terrain advantage.  Every second spent trading shots with a patrol is another second Claymore spends alone.",
+					"wordsColor": {"r": 1, "g": 1, "b": 1, "a": 1},
+					"selectedCastDefId": "castDef_DariusDefault",
+					"emote": "Default",
+					"audioName": "NONE",
+					"cameraFocusGuid": "",
+					"cameraDistance": "Far",
+					"cameraHeight": "Default",
+					"revealRadius": -1
+				},
+				{
+					"words": "And if something blocks our route?",
+					"wordsColor": {"r": 1, "g": 1, "b": 1, "a": 1},
+					"selectedCastDefId": "castDef_TeamPilot_Random_2",
+					"emote": "Default",
+					"audioName": "NONE",
+					"cameraFocusGuid": "",
+					"cameraDistance": "Far",
+					"cameraHeight": "Default",
+					"revealRadius": -1
+				},
+				{
+					"words": "Destroy it if you must, otherwise, go around it.  Your priority is the recovery of Claymore, not the destruction of every hostile unit in the Hart Sector.",
+					"wordsColor": {"r": 1, "g": 1, "b": 1, "a": 1},
+					"selectedCastDefId": "castDef_DariusDefault",
+					"emote": "Default",
+					"audioName": "NONE",
+					"cameraFocusGuid": "",
+					"cameraDistance": "Far",
+					"cameraHeight": "Default",
+					"revealRadius": -1
+				},
+				{
+					"words": "Once we locate him?",
+					"wordsColor": {"r": 1, "g": 1, "b": 1, "a": 1},
+					"selectedCastDefId": "castDef_TeamPilot_Random_3",
+					"emote": "Default",
+					"audioName": "NONE",
+					"cameraFocusGuid": "",
+					"cameraDistance": "Far",
+					"cameraHeight": "Default",
+					"revealRadius": -1
+				},
+				{
+					"words": "Secure Claymore and move immediately to extraction.  Keep the formation mobile.  Do not stop to pursue retreating enemies, salvage equipment, or settle old scores.",
+					"wordsColor": {"r": 1, "g": 1, "b": 1, "a": 1},
+					"selectedCastDefId": "castDef_DariusDefault",
+					"emote": "Default",
+					"audioName": "NONE",
+					"cameraFocusGuid": "",
+					"cameraDistance": "Far",
+					"cameraHeight": "Default",
+					"revealRadius": -1
+				},
+				{
+					"words": "Understood.  Fast insertion, minimal contact, recover Claymore, and extract.",
+					"wordsColor": {"r": 1, "g": 1, "b": 1, "a": 1},
+					"selectedCastDefId": "castDef_TeamPilot_Random_1",
+					"emote": "Default",
+					"audioName": "NONE",
+					"cameraFocusGuid": "",
+					"cameraDistance": "Far",
+					"cameraHeight": "Default",
+					"revealRadius": -1
+				},
+				{
+					"words": "Exactly.  Get in quickly, get Claymore out.\n\r\nDo not turn a rescue mission into a battle of attrition.",
+					"wordsColor": {"r": 1, "g": 1, "b": 1, "a": 1},
+					"selectedCastDefId": "castDef_DariusDefault",
+					"emote": "Default",
+					"audioName": "NONE",
+					"cameraFocusGuid": "",
+					"cameraDistance": "Far",
+					"cameraHeight": "Default",
+					"revealRadius": -1
+				}
+			]
+		},
+		{
+			"dialogue": {
+				"EncounterObjectGuid": "4011a4c3-cba2-4d22-b2b3-3b19a3297ab9"
+			},
+			"name": "Dialogue_MissionSuccess",
+			"overrideDialogueBucketId": "",
+			"dialogueContent": [
+				{
+					"words": "{MC.If.Encounter.HasNoTag.KilledAllOpfor}Excellent work, Commander.  Your decision to keep the lance moving clearly paid off.  Had you been drawn into a prolonged engagement, we may not have recovered him.",
+					"wordsColor": {"r": 1, "g": 1, "b": 1, "a": 1},
+					"selectedCastDefId": "castDef_kos_David_Renard",
+					"emote": "Default",
+					"audioName": "NONE",
+					"cameraFocusGuid": "",
+					"cameraDistance": "Far",
+					"cameraHeight": "Default",
+					"revealRadius": -1
+				},
+				{
+					"words": "Claymore and his Task Force Sig-9 was sent into the Hart Sector to destroy the bandit base.  That objective remains outstanding.",
+					"wordsColor": {"r": 1, "g": 1, "b": 1, "a": 1},
+					"selectedCastDefId": "castDef_kos_David_Renard",
+					"emote": "Default",
+					"audioName": "NONE",
+					"cameraFocusGuid": "",
+					"cameraDistance": "Far",
+					"cameraHeight": "Default",
+					"revealRadius": -1
+				}
+			]
+		},
+		{
+			"dialogue": {
+				"EncounterObjectGuid": "d3d33d95-9ed7-4686-b9eb-954ebe51cc02"
+			},
+			"name": "Dialogue_MissionFailure",
+			"overrideDialogueBucketId": "",
+			"dialogueContent": [
+				{
+					"words": "This is what happens with non-military and highly untrained \"mercenaries\"",
+					"wordsColor": {"r": 1, "g": 1, "b": 1, "a": 1},
+					"selectedCastDefId": "castDef_kos_David_Renard",
+					"emote": "Default",
+					"audioName": "NONE",
+					"cameraFocusGuid": "",
+					"cameraDistance": "Far",
+					"cameraHeight": "Default",
+					"revealRadius": -1
+				}
+			]
+		},
+		{
+			"dialogue": {
+				"EncounterObjectGuid": "51b4910b-bc46-4de7-8368-d55d4cf53eab"
+			},
+			"name": "Dialogue_Dummy_Trigger_01",
+			"overrideDialogueBucketId": "",
+			"dialogueContent": [
+				{
+					"words": "Commander, multiple bogies are appearing on long-range scopes.  They're converging on Claymore's last known position --- get there before they do.”",
+					"wordsColor": {"r": 1, "g": 1, "b": 1, "a": 1},
+					"selectedCastDefId": "castDef_DariusDefault",
+					"emote": "Default",
+					"audioName": "NONE",
+					"cameraFocusGuid": "",
+					"cameraDistance": "Far",
+					"cameraHeight": "Default",
+					"revealRadius": -1
+				},
+				{
+					"words": "Understood.  All units, full speed.  We find Claymore before those contacts reach him",
+					"wordsColor": {"r": 1, "g": 1, "b": 1, "a": 1},
+					"selectedCastDefId": "castDef_Commander",
+					"emote": "Default",
+					"audioName": "NONE",
+					"cameraFocusGuid": "",
+					"cameraDistance": "Far",
+					"cameraHeight": "Default",
+					"revealRadius": -1
+				},
+				{
+					"words": "Make it quick.  Claymore may not have much time.",
+					"wordsColor": {"r": 1, "g": 1, "b": 1, "a": 1},
+					"selectedCastDefId": "castDef_DariusDefault",
+					"emote": "Default",
+					"audioName": "NONE",
+					"cameraFocusGuid": "",
+					"cameraDistance": "Far",
+					"cameraHeight": "Default",
+					"revealRadius": -1
+				}
+			]
+		},
+		{
+			"dialogue": {
+				"EncounterObjectGuid": "92f392dd-d6b6-4a02-b104-2fce6eba47eb"
+			},
+			"name": "Dialogue_Occupy_Rescue_01",
+			"overrideDialogueBucketId": "",
+			"dialogueContent": [
+				{
+					"words": "Glad you could makeit...Steiner finally sent someone.  I was starting to think I'd been forgotten.",
+					"wordsColor": {"r": 1, "g": 1, "b": 1, "a": 1},
+					"selectedCastDefId": "castDef_kos_Claymore",
+					"emote": "Default",
+					"audioName": "NONE",
+					"cameraFocusGuid": "",
+					"cameraDistance": "Far",
+					"cameraHeight": "Default",
+					"revealRadius": -1
+				},
+				{
+					"words": "My 'Mech's been powered down to avoid detection.  Give me a moment to bring the reactor online...then I'm right behind you.",
+					"wordsColor": {"r": 1, "g": 1, "b": 1, "a": 1},
+					"selectedCastDefId": "castDef_kos_Claymore",
+					"emote": "Default",
+					"audioName": "NONE",
+					"cameraFocusGuid": "",
+					"cameraDistance": "Far",
+					"cameraHeight": "Default",
+					"revealRadius": -1
+				}
+			]
+		},
+		{
+			"dialogue": {
+				"EncounterObjectGuid": "0541b4b2-d890-4acf-82b3-6b7b5b188903"
+			},
+			"name": "Dialogue_Dummy_Countdown_02",
+			"overrideDialogueBucketId": "",
+			"dialogueContent": [
+				{
+					"words": "Commander, multiple Liao contacts are closing rapidly.  They'll be on entering the perimeter of our area of operation shortly.\n\r\n<b>This is a rescue, not a stand-up fight!</b>",
+					"wordsColor": {"r": 1, "g": 1, "b": 1, "a": 1},
+					"selectedCastDefId": "castDef_DariusDefault",
+					"emote": "Default",
+					"audioName": "NONE",
+					"cameraFocusGuid": "",
+					"cameraDistance": "Far",
+					"cameraHeight": "Default",
+					"revealRadius": -1
+				}
+			]
+		},
+		{
+			"dialogue": {
+				"EncounterObjectGuid": "b03a83a0-25c8-45c0-9a24-0a8d08b44991"
+			},
+			"name": "Dialogue_Intro_Bark_Target_Lance_02",
+			"overrideDialogueBucketId": "",
+			"dialogueContent": [
+				{
+					"words": "Bandit forces are moving in from the northeast.  Multiple contacts, closing fast.",
+					"wordsColor": {"r": 1, "g": 1, "b": 1, "a": 1},
+					"selectedCastDefId": "castDef_DariusDefault",
+					"emote": "Default",
+					"audioName": "NONE",
+					"cameraFocusGuid": "3f899376-6d15-413c-a260-a5f0aecff9bd",
+					"cameraDistance": "Far",
+					"cameraHeight": "Default",
+					"revealRadius": 0
+				}
+			]
+		},
+		{
+			"dialogue": {
+				"EncounterObjectGuid": "e2e6c650-b7bd-48ad-b9e0-fc50cd0fec52"
+			},
+			"name": "Dialogue_Intro_Bark_Target_Lance_03",
+			"overrideDialogueBucketId": "",
+			"dialogueContent": [
+				{
+					"words": "New contacts!  Bandit forces are moving in from the southwest, and they're dangerously close to Claymore's last known position.",
+					"wordsColor": {"r": 1, "g": 1, "b": 1, "a": 1},
+					"selectedCastDefId": "castDef_DariusDefault",
+					"emote": "Default",
+					"audioName": "NONE",
+					"cameraFocusGuid": "fddf5e8b-07c6-492b-861e-2d9c2bde80ee",
+					"cameraDistance": "Far",
+					"cameraHeight": "Default",
+					"revealRadius": 0
+				},
+				{
+					"words": "Make it quick.  We can't have Claymore discovered or forced to fight those bandits alone.",
+					"wordsColor": {"r": 1, "g": 1, "b": 1, "a": 1},
+					"selectedCastDefId": "castDef_DariusDefault",
+					"emote": "Default",
+					"audioName": "NONE",
+					"cameraFocusGuid": "fddf5e8b-07c6-492b-861e-2d9c2bde80ee",
+					"cameraDistance": "Far",
+					"cameraHeight": "Default",
+					"revealRadius": 0
+				}
+			]
+		},
+		{
+			"dialogue": {
+				"EncounterObjectGuid": "b354e296-dcde-475d-bb49-d9b2217e5fa2"
+			},
+			"name": "Dialogue_Intro_Bark_Target_Lance_04",
+			"overrideDialogueBucketId": "",
+			"dialogueContent": [
+				{
+					"words": "We have new contacts.  Bandits are moving in from the northwest, and they're closing fast.",
+					"wordsColor": {"r": 1, "g": 1, "b": 1, "a": 1},
+					"selectedCastDefId": "castDef_DariusDefault",
+					"emote": "Default",
+					"audioName": "NONE",
+					"cameraFocusGuid": "9cd2da77-9a07-4c41-afbe-bbfdfbe0a257",
+					"cameraDistance": "Far",
+					"cameraHeight": "Default",
+					"revealRadius": 0
+				},
+				{
+					"words": "Damn it.  They must have picked up my reactor signature when I powered up.",
+					"wordsColor": {"r": 1, "g": 1, "b": 1, "a": 1},
+					"selectedCastDefId": "castDef_kos_Claymore",
+					"emote": "Default",
+					"audioName": "NONE",
+					"cameraFocusGuid": "",
+					"cameraDistance": "Close",
+					"cameraHeight": "Default",
+					"revealRadius": -1
+				},
+				{
+					"words": "Likely.  They're converging on your position.  Get moving now, don't let them pin you down.",
+					"wordsColor": {"r": 1, "g": 1, "b": 1, "a": 1},
+					"selectedCastDefId": "castDef_DariusDefault",
+					"emote": "Default",
+					"audioName": "NONE",
+					"cameraFocusGuid": "",
+					"cameraDistance": "Far",
+					"cameraHeight": "Default",
+					"revealRadius": 0
+				}
+			]
+		},
+		{
+			"dialogue": {
+				"EncounterObjectGuid": "290a185d-ba8b-43cb-97ce-55f8b381867d"
+			},
+			"name": "Dialogue_Intro_Bark_Target_Lance_06",
+			"overrideDialogueBucketId": "",
+			"dialogueContent": [
+				{
+					"words": "Commander, we have a major contact group entering from the northeast.  IFF confirms House Liao --- a full company at least, and they're moving toward your position.",
+					"wordsColor": {"r": 1, "g": 1, "b": 1, "a": 1},
+					"selectedCastDefId": "castDef_DariusDefault",
+					"emote": "Default",
+					"audioName": "NONE",
+					"cameraFocusGuid": "a7944fc0-efe6-44e4-a5fc-b32fb14dbb3b",
+					"cameraDistance": "Far",
+					"cameraHeight": "Default",
+					"revealRadius": 0
+				},
+				{
+					"words": "A full company?  Understood.  All units, keep moving.  Avoid contact wherever possible.",
+					"wordsColor": {"r": 1, "g": 1, "b": 1, "a": 1},
+					"selectedCastDefId": "castDef_Commander",
+					"emote": "Default",
+					"audioName": "NONE",
+					"cameraFocusGuid": "",
+					"cameraDistance": "Medium",
+					"cameraHeight": "Default",
+					"revealRadius": -1
+				},
+				{
+					"words": "Correct.  Do not get drawn into a fight with them.  This is a rescue mission, not a battle.",
+					"wordsColor": {"r": 1, "g": 1, "b": 1, "a": 1},
+					"selectedCastDefId": "castDef_DariusDefault",
+					"emote": "Default",
+					"audioName": "NONE",
+					"cameraFocusGuid": "",
+					"cameraDistance": "Far",
+					"cameraHeight": "Default",
+					"revealRadius": 0
+				}
+			]
+		},
+		{
+			"dialogue": {
+				"EncounterObjectGuid": "f7850c66-3ad1-4607-8b28-2d141bbed27b"
+			},
+			"name": "Dialogue_Intro_Bark_Employer_Lance_01",
+			"overrideDialogueBucketId": "",
+			"dialogueContent": [
+				{
+					"words": "Reactor's online.  Systems are green and I'm ready to move.\n\r\nBringing the 'Mech online just lit up a \"beacon.\"  They'll know exactly where I am now.",
+					"wordsColor": {"r": 1, "g": 1, "b": 1, "a": 1},
+					"selectedCastDefId": "castDef_kos_Claymore",
+					"emote": "Default",
+					"audioName": "NONE",
+					"cameraFocusGuid": "559d756d-4c4e-495c-ac38-ca593e041896",
+					"cameraDistance": "Close",
+					"cameraHeight": "Default",
+					"revealRadius": -1
+				},
+				{
+					"words": "Confirmed.  Your power-up has given us a strong fix on your position, but it's also broadcasting it to anyone nearby.\n\r\nWe're detecting multiple House Liao IFFs moving rapidly into your area.  Get to extraction immediately; avoid contact if you can.",
+					"wordsColor": {"r": 1, "g": 1, "b": 1, "a": 1},
+					"selectedCastDefId": "castDef_DariusDefault",
+					"emote": "Default",
+					"audioName": "NONE",
+					"cameraFocusGuid": "b3f42ada-f4e6-4ee6-b1b8-d63e2a4f093b",
+					"cameraDistance": "Medium",
+					"cameraHeight": "Default",
+					"revealRadius": -1
+				},
+				{
+					"words": "<color=#FFED29><b>[Only Claymore's Atlas and 1 player unit needs to occupy the evac zone for 1 round]\n\r\n[Claymore and his Atlas are treated as a single convoy, so convoy rules apply.  In particular, any player unit must remain within 400 meters of Claymore; otherwise, it cannot move.</b></color>",
+					"wordsColor": {"r": 1, "g": 1, "b": 1, "a": 1},
+					"selectedCastDefId": "castDef_Computer",
+					"emote": "Default",
+					"audioName": "NONE",
+					"cameraFocusGuid": "b3f42ada-f4e6-4ee6-b1b8-d63e2a4f093b",
+					"cameraDistance": "Far",
+					"cameraHeight": "Default",
+					"revealRadius": -1
+				},
+				{
+					"words": "Understood.  The rest of the company will provide interference and keep the Liao forces, and any bandits, off our backs.",
+					"wordsColor": {"r": 1, "g": 1, "b": 1, "a": 1},
+					"selectedCastDefId": "castDef_Commander",
+					"emote": "Default",
+					"audioName": "NONE",
+					"cameraFocusGuid": "b3f42ada-f4e6-4ee6-b1b8-d63e2a4f093b",
+					"cameraDistance": "Medium",
+					"cameraHeight": "Default",
+					"revealRadius": -1
+				}
+			]
+		},
+		{
+			"dialogue": {
+				"EncounterObjectGuid": "be242962-81d2-407a-96b0-eb7c7d02ea3f"
+			},
+			"name": "Dialogue_Claymore_Evacs",
+			"overrideDialogueBucketId": "",
+			"dialogueContent": [
+				{
+					"words": "{{MC.If.Encounter.HasNoTag.KilledAllOpfor} AND {MC.If.Encounter.HasNoTag.PlayerEvaced}}{MC.Modification.AddTo.EncounterTags.ClaymoreEvaced}Commander, thanks for coming back for me.  Now get your people out of here before those Liao units catch up.",
+					"wordsColor": {"r": 1, "g": 1, "b": 1, "a": 1},
+					"selectedCastDefId": "castDef_kos_Claymore",
+					"emote": "Default",
+					"audioName": "NONE",
+					"cameraFocusGuid": "",
+					"cameraDistance": "Far",
+					"cameraHeight": "Default",
+					"revealRadius": -1
+				},
+				{
+					"words": "{{MC.If.Encounter.HasNoTag.KilledAllOpfor} AND {MC.If.Encounter.HasNoTag.PlayerEvaced}}{MC.Modification.AddTo.EncounterTags.ClaymoreEvaced}<color=#FFED29><b>[Bring at least 1 unit to occupy the evac zone for 1 round]</b></color>",
+					"wordsColor": {"r": 1, "g": 1, "b": 1, "a": 1},
+					"selectedCastDefId": "castDef_Computer",
+					"emote": "Default",
+					"audioName": "NONE",
+					"cameraFocusGuid": "",
+					"cameraDistance": "Far",
+					"cameraHeight": "Default",
+					"revealRadius": -1
+				}
+			]
+		},
+		{
+			"dialogue": {
+				"EncounterObjectGuid": "4db0c1ac-6054-499f-8777-05a0d2273a10"
+			},
+			"name": "Dialogue_Player_Evacs",
+			"overrideDialogueBucketId": "",
+			"dialogueContent": [
+				{
+					"words": "{{MC.If.Encounter.HasNoTag.KilledAllOpfor} AND {MC.If.Encounter.HasNoTag.ClaymoreEvaced}}{MC.Modification.AddTo.EncounterTags.PlayerEvaced}Claymore is still on the ground, he needs to reach the extraction zone before we can close this operation.\n\r\n<color=#FFED29><b>[Bring Claymore to the evac zone and occupy for 1 round]</b></color>",
+					"wordsColor": {"r": 1, "g": 1, "b": 1, "a": 1},
+					"selectedCastDefId": "castDef_DariusDefault",
+					"emote": "Default",
+					"audioName": "NONE",
+					"cameraFocusGuid": "",
+					"cameraDistance": "Far",
+					"cameraHeight": "Default",
+					"revealRadius": -1
+				}
+			]
+		},
+		{
+			"dialogue": {
+				"EncounterObjectGuid": "be674031-252d-47d2-a8b4-0f0ea209a0b0"
+			},
+			"name": "Dialogue_All_Opfor_Killed",
+			"overrideDialogueBucketId": "",
+			"dialogueContent": [
+				{
+					"words": "{MC.Modification.AddTo.EncounterTags.KilledAllOpfor}Commander...all enemy contacts are gone.  Every last one.  I have to admit, we considered that outcome highly unlikely --- bordering on impossible.",
+					"wordsColor": {"r": 1, "g": 1, "b": 1, "a": 1},
+					"selectedCastDefId": "castDef_kos_David_Renard",
+					"emote": "Default",
+					"audioName": "NONE",
+					"cameraFocusGuid": "",
+					"cameraDistance": "Far",
+					"cameraHeight": "Default",
+					"revealRadius": -1
+				},
+				{
+					"words": "Somehow, you managed to turn a rescue operation into a complete rout.  Remarkable work...though, in fairness, had the shooting gone the other way, this mission would have ended very differently.\n\r\nEither way, Claymore is safe.",
+					"wordsColor": {"r": 1, "g": 1, "b": 1, "a": 1},
+					"selectedCastDefId": "castDef_kos_David_Renard",
+					"emote": "Default",
+					"audioName": "NONE",
+					"cameraFocusGuid": "",
+					"cameraDistance": "Far",
+					"cameraHeight": "Default",
+					"revealRadius": -1
+				}
+			]
+		}
+	],
+	"extractionOverrideList": [],
+	"overwriteMissionCompleteWhenAutoComplete": true,
+	"overrideAutoCompleteDialogueId": null,
+	"disableNegotations": true,
+	"disableLanceConfiguration": false,
+	"disableCancelButton": false,
+	"disableAfterAction": false,
+	"contractRewardOverride": 1875000,
+	"travelOnly": false,
+	"useTravelCostPenalty": false,
+	"usesExpiration": false,
+	"expirationTimeOverride": -1,
+	"negotiatedSalary": 0.5,
+	"negotiatedSalvage": 0.5,
+	"excludedFromProceduralGeneration": true,
+	"player1Team": {
+		"encounterLayerData": {
+			"EncounterObjectGuid": "c1dd76b9-5f5f-46f1-b5a2-d1f22dd4991b"
+		},
+		"teamGuid": "bf40fd39-ccf9-47c4-94a6-061809681140",
+		"teamName": "Player 1",
+		"faction": "Player1sMercUnit",
+		"teamLeaderCastDefId": "castDef_TeamLeader_Current",
+		"lanceOverrideList": [
+			{
+				"lanceSpawner": {
+					"EncounterObjectGuid": "76b654a6-4f2c-4a6f-86e6-d4cf868335fe"
+				},
+				"name": "Spawner_PlayerLance",
+				"lanceDefId": "Manual",
+				"lanceTagSet": {
+					"items": [],
+					"tagSetSourceFile": "tags/LanceTags"
+				},
+				"lanceExcludedTagSet": {
+					"items": [],
+					"tagSetSourceFile": "tags/LanceTags"
+				},
+				"spawnEffectTags": {
+					"items": [],
+					"tagSetSourceFile": "tags/SpawnEffectTags"
+				},
+				"lanceDifficultyAdjustment": 0,
+				"selectedLanceDefId": null,
+				"selectedLanceDifficulty": 0,
+				"unitSpawnPointOverrideList": [
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "ec9d2280-ca9a-4d90-8a20-963d8a4c0a39"
+						},
+						"customUnitName": null,
+						"customHeraldryDefId": null,
+						"unitType": "Mech",
+						"unitDefId": "mechDef_None",
+						"unitTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"unitExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"spawnEffectTags": {
+							"items": [],
+							"tagSetSourceFile": "tags/SpawnEffectTags"
+						},
+						"pilotDefId": "pilotDef_InheritLance",
+						"pilotTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"pilotExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": null,
+						"selectedPilotDefId": null
+					},
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "5df48a48-1840-49b0-84e9-126847053afa"
+						},
+						"customUnitName": null,
+						"customHeraldryDefId": null,
+						"unitType": "Mech",
+						"unitDefId": "mechDef_None",
+						"unitTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"unitExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"spawnEffectTags": {
+							"items": [],
+							"tagSetSourceFile": "tags/SpawnEffectTags"
+						},
+						"pilotDefId": "pilotDef_InheritLance",
+						"pilotTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"pilotExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": null,
+						"selectedPilotDefId": null
+					},
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "a55fc76c-c955-4b61-bb64-2608c9beb9f5"
+						},
+						"customUnitName": null,
+						"customHeraldryDefId": null,
+						"unitType": "Mech",
+						"unitDefId": "mechDef_None",
+						"unitTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"unitExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"spawnEffectTags": {
+							"items": [],
+							"tagSetSourceFile": "tags/SpawnEffectTags"
+						},
+						"pilotDefId": "pilotDef_InheritLance",
+						"pilotTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"pilotExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": null,
+						"selectedPilotDefId": null
+					},
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "0f10a383-7325-4726-b2c4-a0ef416e4b27"
+						},
+						"customUnitName": null,
+						"customHeraldryDefId": null,
+						"unitType": "Mech",
+						"unitDefId": "mechDef_None",
+						"unitTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"unitExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"spawnEffectTags": {
+							"items": [],
+							"tagSetSourceFile": "tags/SpawnEffectTags"
+						},
+						"pilotDefId": "pilotDef_InheritLance",
+						"pilotTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"pilotExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": null,
+						"selectedPilotDefId": null
+					},
+					
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "5bd6cdbe-c20b-40a1-b93c-ccac95a38741"
+						},
+						"customUnitName": null,
+						"customHeraldryDefId": null,
+						"unitType": "Mech",
+						"unitDefId": "mechDef_None",
+						"unitTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"unitExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"spawnEffectTags": {
+							"items": [],
+							"tagSetSourceFile": "tags/SpawnEffectTags"
+						},
+						"pilotDefId": "pilotDef_InheritLance",
+						"pilotTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"pilotExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": null,
+						"selectedPilotDefId": null
+					},
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "d3c659df-6471-49cd-b5a2-dad533e48cd8"
+						},
+						"customUnitName": null,
+						"customHeraldryDefId": null,
+						"unitType": "Mech",
+						"unitDefId": "mechDef_None",
+						"unitTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"unitExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"spawnEffectTags": {
+							"items": [],
+							"tagSetSourceFile": "tags/SpawnEffectTags"
+						},
+						"pilotDefId": "pilotDef_InheritLance",
+						"pilotTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"pilotExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": null,
+						"selectedPilotDefId": null
+					},
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "ed7dce24-d8e0-4d8e-8443-ac299b807a94"
+						},
+						"customUnitName": null,
+						"customHeraldryDefId": null,
+						"unitType": "Mech",
+						"unitDefId": "mechDef_None",
+						"unitTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"unitExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"spawnEffectTags": {
+							"items": [],
+							"tagSetSourceFile": "tags/SpawnEffectTags"
+						},
+						"pilotDefId": "pilotDef_InheritLance",
+						"pilotTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"pilotExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": null,
+						"selectedPilotDefId": null
+					},
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "d001b77a-43bc-467b-82cf-31b02d87fb7b"
+						},
+						"customUnitName": null,
+						"customHeraldryDefId": null,
+						"unitType": "Mech",
+						"unitDefId": "mechDef_None",
+						"unitTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"unitExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"spawnEffectTags": {
+							"items": [],
+							"tagSetSourceFile": "tags/SpawnEffectTags"
+						},
+						"pilotDefId": "pilotDef_InheritLance",
+						"pilotTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"pilotExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": null,
+						"selectedPilotDefId": null
+					},
+					
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "b3779250-80f0-4290-90fd-0e3e4767da37"
+						},
+						"customUnitName": null,
+						"customHeraldryDefId": null,
+						"unitType": "Mech",
+						"unitDefId": "mechDef_None",
+						"unitTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"unitExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"spawnEffectTags": {
+							"items": [],
+							"tagSetSourceFile": "tags/SpawnEffectTags"
+						},
+						"pilotDefId": "pilotDef_InheritLance",
+						"pilotTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"pilotExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": null,
+						"selectedPilotDefId": null
+					},
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "7995627d-0f10-4ec8-b747-86e540df7235"
+						},
+						"customUnitName": null,
+						"customHeraldryDefId": null,
+						"unitType": "Mech",
+						"unitDefId": "mechDef_None",
+						"unitTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"unitExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"spawnEffectTags": {
+							"items": [],
+							"tagSetSourceFile": "tags/SpawnEffectTags"
+						},
+						"pilotDefId": "pilotDef_InheritLance",
+						"pilotTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"pilotExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": null,
+						"selectedPilotDefId": null
+					},
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "6341d888-3950-4c2d-bf9e-80fd9d9dad4d"
+						},
+						"customUnitName": null,
+						"customHeraldryDefId": null,
+						"unitType": "Mech",
+						"unitDefId": "mechDef_None",
+						"unitTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"unitExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"spawnEffectTags": {
+							"items": [],
+							"tagSetSourceFile": "tags/SpawnEffectTags"
+						},
+						"pilotDefId": "pilotDef_InheritLance",
+						"pilotTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"pilotExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": null,
+						"selectedPilotDefId": null
+					},
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "816d3962-2a7e-480e-963f-08ba623a6aef"
+						},
+						"customUnitName": null,
+						"customHeraldryDefId": null,
+						"unitType": "Mech",
+						"unitDefId": "mechDef_None",
+						"unitTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"unitExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"spawnEffectTags": {
+							"items": [],
+							"tagSetSourceFile": "tags/SpawnEffectTags"
+						},
+						"pilotDefId": "pilotDef_InheritLance",
+						"pilotTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"pilotExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": null,
+						"selectedPilotDefId": null
+					},
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "f431afe4-6fc0-46ed-a9d2-42131bbf79b3"
+						},
+						"customUnitName": null,
+						"customHeraldryDefId": null,
+						"unitType": "Mech",
+						"unitDefId": "mechDef_None",
+						"unitTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"unitExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"spawnEffectTags": {
+							"items": [],
+							"tagSetSourceFile": "tags/SpawnEffectTags"
+						},
+						"pilotDefId": "pilotDef_InheritLance",
+						"pilotTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"pilotExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": null,
+						"selectedPilotDefId": null
+					},
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "5fbfd266-9522-4636-b5b6-8bd44ac2d15d"
+						},
+						"customUnitName": null,
+						"customHeraldryDefId": null,
+						"unitType": "Mech",
+						"unitDefId": "mechDef_None",
+						"unitTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"unitExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"spawnEffectTags": {
+							"items": [],
+							"tagSetSourceFile": "tags/SpawnEffectTags"
+						},
+						"pilotDefId": "pilotDef_InheritLance",
+						"pilotTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"pilotExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": null,
+						"selectedPilotDefId": null
+					},
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "10050749-bdf2-4add-ba62-28ee5f169406"
+						},
+						"customUnitName": null,
+						"customHeraldryDefId": null,
+						"unitType": "Mech",
+						"unitDefId": "mechDef_None",
+						"unitTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"unitExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"spawnEffectTags": {
+							"items": [],
+							"tagSetSourceFile": "tags/SpawnEffectTags"
+						},
+						"pilotDefId": "pilotDef_InheritLance",
+						"pilotTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"pilotExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": null,
+						"selectedPilotDefId": null
+					},
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "5c995dc3-3097-4347-a8e4-af50881c7c6c"
+						},
+						"customUnitName": null,
+						"customHeraldryDefId": null,
+						"unitType": "Mech",
+						"unitDefId": "mechDef_None",
+						"unitTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"unitExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"spawnEffectTags": {
+							"items": [],
+							"tagSetSourceFile": "tags/SpawnEffectTags"
+						},
+						"pilotDefId": "pilotDef_InheritLance",
+						"pilotTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"pilotExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": null,
+						"selectedPilotDefId": null
+					}
+				]
+			}
+		]
+	},
+	"player2Team": {
+		"encounterLayerData": {
+			"EncounterObjectGuid": "c1dd76b9-5f5f-46f1-b5a2-d1f22dd4991b"
+		},
+		"teamGuid": "757173dd-b4e1-4bb5-9bee-d78e623cc867",
+		"teamName": "Player 2",
+		"faction": "Player2sMercUnit",
+		"teamLeaderCastDefId": "castDef_TeamLeader_Current",
+		"lanceOverrideList": []
+	},
+	"employerTeam": {
+		"encounterLayerData": {
+			"EncounterObjectGuid": "c1dd76b9-5f5f-46f1-b5a2-d1f22dd4991b"
+		},
+		"teamGuid": "ecc8d4f2-74b4-465d-adf6-84445e5dfc230",
+		"teamName": "Employer",
+		"faction": "INVALID_UNSET",
+		"teamLeaderCastDefId": "castDef_TeamLeader_Current",
+		"lanceOverrideList": [
+			{
+				"lanceSpawner": {
+					"EncounterObjectGuid": "559d756d-4c4e-495c-ac38-ca593e041896"
+				},
+				"name": "Employer_Lance_01",
+				"lanceDefId": "Manual",
+				"lanceTagSet": {
+					"items": [],
+					"tagSetSourceFile": "tags/LanceTags"
+				},
+				"lanceExcludedTagSet": {
+					"items": ["mc_no_extended_lance"],
+					"tagSetSourceFile": "tags/LanceTags"
+				},
+				"spawnEffectTags": {
+					"items": ["convoy_player_control"],
+					"tagSetSourceFile": "tags/SpawnEffectTags"
+				},
+				"lanceDifficultyAdjustment": 0,
+				"selectedLanceDefId": "",
+				"selectedLanceDifficulty": 0,
+				"unitSpawnPointOverrideList": [
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "70db0bca-424d-4366-8c07-df3b0d9019e6"
+						},
+						"customUnitName": "Atlas - Claymore",
+						"customHeraldryDefId": "",
+						"unitType": "Mech",
+						"unitDefId": "mechdef_atlas_AS7-Claymore",
+						"unitTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"unitExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"spawnEffectTags": {
+							"items": [],
+							"tagSetSourceFile": "tags/SpawnEffectTags"
+						},
+						"pilotDefId": "pilot_kos_Claymore",
+						"pilotTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"pilotExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": "",
+						"selectedPilotDefId": ""
+					}
+				]
+			}			
+		]
+	},
+	"targetTeam": {
+		"encounterLayerData": {
+			"EncounterObjectGuid": "c1dd76b9-5f5f-46f1-b5a2-d1f22dd4991b"
+		},
+		"teamGuid": "be77cadd-e245-4240-a93e-b99cc98902a5",
+		"teamName": "Target",
+		"faction": "AuriganPirates",
+		"teamLeaderCastDefId": "castDef_TeamLeader_Current",
+		"lanceOverrideList": [
+			{
+				"lanceSpawner": {
+					"EncounterObjectGuid": "f78cce05-8078-4f5d-b240-256af1f7f71b"
+				},
+				"name": "Target_Lance_01",
+				"lanceDefId": "Manual",
+				"lanceTagSet": {
+					"items": [],
+					"tagSetSourceFile": "tags/LanceTags"
+				},
+				"lanceExcludedTagSet": {
+					"items": [],
+					"tagSetSourceFile": "tags/LanceTags"
+				},
+				"spawnEffectTags": {
+					"items": [],
+					"tagSetSourceFile": "tags/SpawnEffectTags"
+				},
+				"lanceDifficultyAdjustment": 0,
+				"selectedLanceDefId": "",
+				"selectedLanceDifficulty": 0,
+				"unitSpawnPointOverrideList": [
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "67d95242-284a-4316-b93d-7c03951e1664"
+						},
+						"customUnitName": "",
+						"customHeraldryDefId": "",
+						"unitType": "Mech",
+						"unitDefId": "mechdef_enforcer_ENF-4AS",
+						"unitTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"unitExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"spawnEffectTags": {
+							"items": [],
+							"tagSetSourceFile": "tags/SpawnEffectTags"
+						},
+						"pilotDefId": "pilot_d4_pilot",
+						"pilotTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"pilotExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": "",
+						"selectedPilotDefId": ""
+					},
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "d50c4ce7-6596-49c2-947d-28d3c95a8d6d"
+						},
+						"customUnitName": "",
+						"customHeraldryDefId": "",
+						"unitType": "Mech",
+						"unitDefId": "mechdef_hunchback_HBK-4H",
+						"unitTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"unitExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"spawnEffectTags": {
+							"items": [],
+							"tagSetSourceFile": "tags/SpawnEffectTags"
+						},
+						"pilotDefId": "pilot_d4_pilot",
+						"pilotTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"pilotExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": "",
+						"selectedPilotDefId": ""
+					},
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "f013df77-26bc-4717-b031-a901d412ac48"
+						},
+						"customUnitName": "",
+						"customHeraldryDefId": "",
+						"unitType": "Mech",
+						"unitDefId": "mechdef_dervish_DV-6M",
+						"unitTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"unitExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"spawnEffectTags": {
+							"items": [],
+							"tagSetSourceFile": "tags/SpawnEffectTags"
+						},
+						"pilotDefId": "pilot_d4_pilot",
+						"pilotTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"pilotExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": "",
+						"selectedPilotDefId": ""
+					},
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "c96293d7-9b95-48c0-a72f-8a9d8f82d361"
+						},
+						"customUnitName": "",
+						"customHeraldryDefId": "",
+						"unitType": "Mech",
+						"unitDefId": "mechdef_firestarter_FS9-S1",
+						"unitTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"unitExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"spawnEffectTags": {
+							"items": [],
+							"tagSetSourceFile": "tags/SpawnEffectTags"
+						},
+						"pilotDefId": "pilot_d4_pilot",
+						"pilotTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"pilotExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": "",
+						"selectedPilotDefId": ""
+					}
+				]
+			},
+			{
+				"lanceSpawner": {
+					"EncounterObjectGuid": "3f899376-6d15-413c-a260-a5f0aecff9bd"
+				},
+				"name": "Target_Lance_02",
+				"lanceDefId": "Manual",
+				"lanceTagSet": {
+					"items": [],
+					"tagSetSourceFile": "tags/LanceTags"
+				},
+				"lanceExcludedTagSet": {
+					"items": [],
+					"tagSetSourceFile": "tags/LanceTags"
+				},
+				"spawnEffectTags": {
+					"items": [],
+					"tagSetSourceFile": "tags/SpawnEffectTags"
+				},
+				"lanceDifficultyAdjustment": 0,
+				"selectedLanceDefId": "",
+				"selectedLanceDifficulty": 0,
+				"unitSpawnPointOverrideList": [
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "00c4ad37-d0f5-45e4-b54e-ab29d1646935"
+						},
+						"customUnitName": "",
+						"customHeraldryDefId": "",
+						"unitType": "Mech",
+						"unitDefId": "mechdef_brigand_LDT-X2",
+						"unitTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"unitExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"spawnEffectTags": {
+							"items": [],
+							"tagSetSourceFile": "tags/SpawnEffectTags"
+						},
+						"pilotDefId": "pilot_d4_pilot",
+						"pilotTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"pilotExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": "",
+						"selectedPilotDefId": ""
+					},
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "fb517114-a960-4d21-ac59-7af694107ab1"
+						},
+						"customUnitName": "",
+						"customHeraldryDefId": "",
+						"unitType": "Mech",
+						"unitDefId": "mechdef_chameleon_CLN-8Z",
+						"unitTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"unitExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"spawnEffectTags": {
+							"items": [],
+							"tagSetSourceFile": "tags/SpawnEffectTags"
+						},
+						"pilotDefId": "pilot_d4_pilot",
+						"pilotTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"pilotExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": "",
+						"selectedPilotDefId": ""
+					},
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "4c74c107-23a4-4648-b758-11f8a8917d64"
+						},
+						"customUnitName": "",
+						"customHeraldryDefId": "",
+						"unitType": "Mech",
+						"unitDefId": "mechdef_quickdraw_QKD-5M",
+						"unitTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"unitExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"spawnEffectTags": {
+							"items": [],
+							"tagSetSourceFile": "tags/SpawnEffectTags"
+						},
+						"pilotDefId": "pilot_d4_pilot",
+						"pilotTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"pilotExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": "",
+						"selectedPilotDefId": ""
+					},
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "666fff26-8734-4d15-858d-12ed74f036d2"
+						},
+						"customUnitName": "",
+						"customHeraldryDefId": "",
+						"unitType": "Mech",
+						"unitDefId": "mechdef_stinger_STG-3Y",
+						"unitTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"unitExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"spawnEffectTags": {
+							"items": [],
+							"tagSetSourceFile": "tags/SpawnEffectTags"
+						},
+						"pilotDefId": "pilot_d4_pilot",
+						"pilotTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"pilotExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": "",
+						"selectedPilotDefId": ""
+					}
+				]
+			},
+			{
+				"lanceSpawner": {
+					"EncounterObjectGuid": "fddf5e8b-07c6-492b-861e-2d9c2bde80ee"
+				},
+				"name": "Target_Lance_03",
+				"lanceDefId": "Manual",
+				"lanceTagSet": {
+					"items": [],
+					"tagSetSourceFile": "tags/LanceTags"
+				},
+				"lanceExcludedTagSet": {
+					"items": [],
+					"tagSetSourceFile": "tags/LanceTags"
+				},
+				"spawnEffectTags": {
+					"items": [],
+					"tagSetSourceFile": "tags/SpawnEffectTags"
+				},
+				"lanceDifficultyAdjustment": 0,
+				"selectedLanceDefId": "",
+				"selectedLanceDifficulty": 0,
+				"unitSpawnPointOverrideList": [
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "37634f3f-6855-4572-b526-1fa66e770831"
+						},
+						"customUnitName": "",
+						"customHeraldryDefId": "",
+						"unitType": "Mech",
+						"unitDefId": "mechdef_javelin_JVN-10N",
+						"unitTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"unitExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"spawnEffectTags": {
+							"items": [],
+							"tagSetSourceFile": "tags/SpawnEffectTags"
+						},
+						"pilotDefId": "pilot_d4_pilot",
+						"pilotTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"pilotExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": "",
+						"selectedPilotDefId": ""
+					},
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "c2f52419-e1ba-43db-bb53-f2d21eba4f8c"
+						},
+						"customUnitName": "",
+						"customHeraldryDefId": "",
+						"unitType": "Mech",
+						"unitDefId": "mechdef_urbanmech_UM-R61",
+						"unitTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"unitExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"spawnEffectTags": {
+							"items": [],
+							"tagSetSourceFile": "tags/SpawnEffectTags"
+						},
+						"pilotDefId": "pilot_d4_pilot",
+						"pilotTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"pilotExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": "",
+						"selectedPilotDefId": ""
+					},
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "3ae6c2d2-470c-4c61-866a-1e2ff3cfb918"
+						},
+						"customUnitName": "",
+						"customHeraldryDefId": "",
+						"unitType": "Mech",
+						"unitDefId": "mechdef_cicada_CDA-3F",
+						"unitTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"unitExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"spawnEffectTags": {
+							"items": [],
+							"tagSetSourceFile": "tags/SpawnEffectTags"
+						},
+						"pilotDefId": "pilot_d4_pilot",
+						"pilotTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"pilotExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": "",
+						"selectedPilotDefId": ""
+					},
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "39045acd-b014-45d3-8bdd-6c0f3a91cb99"
+						},
+						"customUnitName": "",
+						"customHeraldryDefId": "",
+						"unitType": "Mech",
+						"unitDefId": "mechdef_clint_CLNT-2-3T",
+						"unitTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"unitExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"spawnEffectTags": {
+							"items": [],
+							"tagSetSourceFile": "tags/SpawnEffectTags"
+						},
+						"pilotDefId": "pilot_d4_pilot",
+						"pilotTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"pilotExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": "",
+						"selectedPilotDefId": ""
+					}
+				]
+			},
+			{
+				"lanceSpawner": {
+					"EncounterObjectGuid": "9cd2da77-9a07-4c41-afbe-bbfdfbe0a257"
+				},
+				"name": "Target_Lance_04",
+				"lanceDefId": "Manual",
+				"lanceTagSet": {
+					"items": [],
+					"tagSetSourceFile": "tags/LanceTags"
+				},
+				"lanceExcludedTagSet": {
+					"items": [],
+					"tagSetSourceFile": "tags/LanceTags"
+				},
+				"spawnEffectTags": {
+					"items": [],
+					"tagSetSourceFile": "tags/SpawnEffectTags"
+				},
+				"lanceDifficultyAdjustment": 0,
+				"selectedLanceDefId": "",
+				"selectedLanceDifficulty": 0,
+				"unitSpawnPointOverrideList": [
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "8b83155c-95b9-486c-acba-9621a0a88ac5"
+						},
+						"customUnitName": "",
+						"customHeraldryDefId": "",
+						"unitType": "Mech",
+						"unitDefId": "mechdef_chameleon_TRC-4B",
+						"unitTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"unitExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"spawnEffectTags": {
+							"items": [],
+							"tagSetSourceFile": "tags/SpawnEffectTags"
+						},
+						"pilotDefId": "pilot_d4_pilot",
+						"pilotTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"pilotExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": "",
+						"selectedPilotDefId": ""
+					},
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "5ac42749-004e-46a6-9e39-16530ceaafb1"
+						},
+						"customUnitName": "",
+						"customHeraldryDefId": "",
+						"unitType": "Mech",
+						"unitDefId": "mechdef_shadowhawk_SHD-2H",
+						"unitTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"unitExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"spawnEffectTags": {
+							"items": [],
+							"tagSetSourceFile": "tags/SpawnEffectTags"
+						},
+						"pilotDefId": "pilot_d4_pilot",
+						"pilotTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"pilotExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": "",
+						"selectedPilotDefId": ""
+					},
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "5d56649b-20a9-4b5f-8b48-4fd147ade7cf"
+						},
+						"customUnitName": "",
+						"customHeraldryDefId": "",
+						"unitType": "Mech",
+						"unitDefId": "mechdef_spider_SDR-5V",
+						"unitTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"unitExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"spawnEffectTags": {
+							"items": [],
+							"tagSetSourceFile": "tags/SpawnEffectTags"
+						},
+						"pilotDefId": "pilot_d4_pilot",
+						"pilotTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"pilotExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": "",
+						"selectedPilotDefId": ""
+					},
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "4b762f22-4c5b-4b80-8a05-3ad929e27a8f"
+						},
+						"customUnitName": "",
+						"customHeraldryDefId": "",
+						"unitType": "Mech",
+						"unitDefId": "mechdef_wasp_WSP-1A",
+						"unitTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"unitExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/UnitTags"
+						},
+						"spawnEffectTags": {
+							"items": [],
+							"tagSetSourceFile": "tags/SpawnEffectTags"
+						},
+						"pilotDefId": "pilot_d4_pilot",
+						"pilotTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"pilotExcludedTagSet": {
+							"items": [],
+							"tagSetSourceFile": "tags/PilotTags"
+						},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": "",
+						"selectedPilotDefId": ""
+					}
+				]
+			}
+		]
+	},
+	"targetsAllyTeam": {
+		"encounterLayerData": {
+			"EncounterObjectGuid": "c1dd76b9-5f5f-46f1-b5a2-d1f22dd4991b"
+		},
+		"teamGuid": "31151ed6-cfc2-467e-98c4-9ae5bea784cf",
+		"teamName": "Target's Ally",
+		"faction": "Liao",
+		"teamLeaderCastDefId": "castDef_TeamLeader_Current",
+		"lanceOverrideList": [
+			{
+				"lanceSpawner": {
+					"EncounterObjectGuid": "a7944fc0-efe6-44e4-a5fc-b32fb14dbb3b"
+				},
+				"name": "Target_Lance_06",
+				"lanceDefId": "Manual",
+				"lanceTagSet": {
+					"items": ["mc_force_extended_lance"],
+					"tagSetSourceFile": "tags/LanceTags"
+				},
+				"lanceExcludedTagSet": {
+					"items": [],
+					"tagSetSourceFile": "tags/LanceTags"
+				},
+				"spawnEffectTags": {
+					"items": [],
+					"tagSetSourceFile": "tags/SpawnEffectTags"
+				},
+				"lanceDifficultyAdjustment": 0,
+				"selectedLanceDefId": "",
+				"selectedLanceDifficulty": 0,
+				"unitSpawnPointOverrideList": [
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "693f94f8-0a0a-49e5-8059-7880f662318a"
+						},
+						"customUnitName": "",
+						"customHeraldryDefId": "",
+						"unitType": "Mech",
+						"unitDefId": "mechdef_blackjack_BJ-1",
+						"unitTagSet": {"items": [], "tagSetSourceFile": "tags/UnitTags"},
+						"unitExcludedTagSet": {"items": [], "tagSetSourceFile": "tags/UnitTags"},
+						"spawnEffectTags": {"items": [], "tagSetSourceFile": "tags/SpawnEffectTags"},
+						"pilotDefId": "pilot_d4_pilot",
+						"pilotTagSet": {"items": [], "tagSetSourceFile": "tags/PilotTags" },
+						"pilotExcludedTagSet": {"items": [], "tagSetSourceFile": "tags/PilotTags"},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": "",
+						"selectedPilotDefId": ""
+					},
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "3d9462b0-03e7-40b6-814a-9eceda8df20d"
+						},
+						"customUnitName": "",
+						"customHeraldryDefId": "",
+						"unitType": "Mech",
+						"unitDefId": "mechdef_centurion_CN9-A",
+						"unitTagSet": {"items": [], "tagSetSourceFile": "tags/UnitTags"},
+						"unitExcludedTagSet": {"items": [], "tagSetSourceFile": "tags/UnitTags"},
+						"spawnEffectTags": {"items": [], "tagSetSourceFile": "tags/SpawnEffectTags"},
+						"pilotDefId": "pilot_d4_pilot",
+						"pilotTagSet": {"items": [], "tagSetSourceFile": "tags/PilotTags" },
+						"pilotExcludedTagSet": {"items": [], "tagSetSourceFile": "tags/PilotTags"},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": "",
+						"selectedPilotDefId": ""
+					},
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "06c2b57f-5d6e-445d-a84a-1c38ba9e2569"
+						},
+						"customUnitName": "",
+						"customHeraldryDefId": "",
+						"unitType": "Mech",
+						"unitDefId": "mechdef_firestarter_O-PRIME",
+						"unitTagSet": {"items": [], "tagSetSourceFile": "tags/UnitTags"},
+						"unitExcludedTagSet": {"items": [], "tagSetSourceFile": "tags/UnitTags"},
+						"spawnEffectTags": {"items": [], "tagSetSourceFile": "tags/SpawnEffectTags"},
+						"pilotDefId": "pilot_d4_pilot",
+						"pilotTagSet": {"items": [], "tagSetSourceFile": "tags/PilotTags" },
+						"pilotExcludedTagSet": {"items": [], "tagSetSourceFile": "tags/PilotTags"},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": "",
+						"selectedPilotDefId": ""
+					},
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "b42a763a-fe97-4d01-adb0-f30c7bf26e95"
+						},
+						"customUnitName": "",
+						"customHeraldryDefId": "",
+						"unitType": "Mech",
+						"unitDefId": "mechdef_gladiator_GLD-3R",
+						"unitTagSet": {"items": [], "tagSetSourceFile": "tags/UnitTags"},
+						"unitExcludedTagSet": {"items": [], "tagSetSourceFile": "tags/UnitTags"},
+						"spawnEffectTags": {"items": [], "tagSetSourceFile": "tags/SpawnEffectTags"},
+						"pilotDefId": "pilot_d4_pilot",
+						"pilotTagSet": {"items": [], "tagSetSourceFile": "tags/PilotTags" },
+						"pilotExcludedTagSet": {"items": [], "tagSetSourceFile": "tags/PilotTags"},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": "",
+						"selectedPilotDefId": ""
+					},
+
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "6d5971cd-894e-44d5-9b3e-5e54d84205fc"
+						},
+						"customUnitName": "",
+						"customHeraldryDefId": "",
+						"unitType": "Mech",
+						"unitDefId": "mechdef_hermesii_HER-2S",
+						"unitTagSet": {"items": [], "tagSetSourceFile": "tags/UnitTags"},
+						"unitExcludedTagSet": {"items": [], "tagSetSourceFile": "tags/UnitTags"},
+						"spawnEffectTags": {"items": [], "tagSetSourceFile": "tags/SpawnEffectTags"},
+						"pilotDefId": "pilot_d4_pilot",
+						"pilotTagSet": {"items": [], "tagSetSourceFile": "tags/PilotTags" },
+						"pilotExcludedTagSet": {"items": [], "tagSetSourceFile": "tags/PilotTags"},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": "",
+						"selectedPilotDefId": ""
+					},
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "874eb575-cba9-4533-8d03-64aede6c7ba0"
+						},
+						"customUnitName": "",
+						"customHeraldryDefId": "",
+						"unitType": "Mech",
+						"unitDefId": "mechdef_hunchback_HBK-4H",
+						"unitTagSet": {"items": [], "tagSetSourceFile": "tags/UnitTags"},
+						"unitExcludedTagSet": {"items": [], "tagSetSourceFile": "tags/UnitTags"},
+						"spawnEffectTags": {"items": [], "tagSetSourceFile": "tags/SpawnEffectTags"},
+						"pilotDefId": "pilot_d4_pilot",
+						"pilotTagSet": {"items": [], "tagSetSourceFile": "tags/PilotTags" },
+						"pilotExcludedTagSet": {"items": [], "tagSetSourceFile": "tags/PilotTags"},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": "",
+						"selectedPilotDefId": ""
+					},
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "a62f6a3e-04a3-40cc-9486-603fdc723a0f"
+						},
+						"customUnitName": "",
+						"customHeraldryDefId": "",
+						"unitType": "Mech",
+						"unitDefId": "mechdef_huronw_HUR-WO-R4L",
+						"unitTagSet": {"items": [], "tagSetSourceFile": "tags/UnitTags"},
+						"unitExcludedTagSet": {"items": [], "tagSetSourceFile": "tags/UnitTags"},
+						"spawnEffectTags": {"items": [], "tagSetSourceFile": "tags/SpawnEffectTags"},
+						"pilotDefId": "pilot_d4_pilot",
+						"pilotTagSet": {"items": [], "tagSetSourceFile": "tags/PilotTags" },
+						"pilotExcludedTagSet": {"items": [], "tagSetSourceFile": "tags/PilotTags"},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": "",
+						"selectedPilotDefId": ""
+					},					
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "0051a6ff-38c0-483a-af00-ebf3139ccc07"
+						},
+						"customUnitName": "",
+						"customHeraldryDefId": "",
+						"unitType": "Mech",
+						"unitDefId": "mechdef_vindicator_VND-1R",
+						"unitTagSet": {"items": [], "tagSetSourceFile": "tags/UnitTags"},
+						"unitExcludedTagSet": {"items": [], "tagSetSourceFile": "tags/UnitTags"},
+						"spawnEffectTags": {"items": [], "tagSetSourceFile": "tags/SpawnEffectTags"},
+						"pilotDefId": "pilot_d4_pilot",
+						"pilotTagSet": {"items": [], "tagSetSourceFile": "tags/PilotTags" },
+						"pilotExcludedTagSet": {"items": [], "tagSetSourceFile": "tags/PilotTags"},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": "",
+						"selectedPilotDefId": ""
+					},
+
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "ba6fe585-8d75-48e9-817f-417844598058"
+						},
+						"customUnitName": "",
+						"customHeraldryDefId": "",
+						"unitType": "Mech",
+						"unitDefId": "mechdef_wolverine_WVR-6R",
+						"unitTagSet": {"items": [], "tagSetSourceFile": "tags/UnitTags"},
+						"unitExcludedTagSet": {"items": [], "tagSetSourceFile": "tags/UnitTags"},
+						"spawnEffectTags": {"items": [], "tagSetSourceFile": "tags/SpawnEffectTags"},
+						"pilotDefId": "pilot_d4_pilot",
+						"pilotTagSet": {"items": [], "tagSetSourceFile": "tags/PilotTags" },
+						"pilotExcludedTagSet": {"items": [], "tagSetSourceFile": "tags/PilotTags"},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": "",
+						"selectedPilotDefId": ""
+					},
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "efccd3f7-079b-4641-9e52-2f4d4e1ed2d4"
+						},
+						"customUnitName": "",
+						"customHeraldryDefId": "",
+						"unitType": "Mech",
+						"unitDefId": "mechdef_wyvern_WVE-5N",
+						"unitTagSet": {"items": [], "tagSetSourceFile": "tags/UnitTags"},
+						"unitExcludedTagSet": {"items": [], "tagSetSourceFile": "tags/UnitTags"},
+						"spawnEffectTags": {"items": [], "tagSetSourceFile": "tags/SpawnEffectTags"},
+						"pilotDefId": "pilot_d4_pilot",
+						"pilotTagSet": {"items": [], "tagSetSourceFile": "tags/PilotTags" },
+						"pilotExcludedTagSet": {"items": [], "tagSetSourceFile": "tags/PilotTags"},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": "",
+						"selectedPilotDefId": ""
+					},
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "76196207-64c7-4b8f-b98b-0c34046d36fb"
+						},
+						"customUnitName": "",
+						"customHeraldryDefId": "",
+						"unitType": "Mech",
+						"unitDefId": "mechdef_cataphract_CTF-3D",
+						"unitTagSet": {"items": [], "tagSetSourceFile": "tags/UnitTags"},
+						"unitExcludedTagSet": {"items": [], "tagSetSourceFile": "tags/UnitTags"},
+						"spawnEffectTags": {"items": [], "tagSetSourceFile": "tags/SpawnEffectTags"},
+						"pilotDefId": "pilot_d4_pilot",
+						"pilotTagSet": {"items": [], "tagSetSourceFile": "tags/PilotTags" },
+						"pilotExcludedTagSet": {"items": [], "tagSetSourceFile": "tags/PilotTags"},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": "",
+						"selectedPilotDefId": ""
+					},
+					{
+						"unitSpawnPoint": {
+							"EncounterObjectGuid": "34bcb9b1-8c87-4a7c-b665-a25fe7e6854a"
+						},
+						"customUnitName": "",
+						"customHeraldryDefId": "",
+						"unitType": "Mech",
+						"unitDefId": "mechdef_ostwar_OWR-2N",
+						"unitTagSet": {"items": [], "tagSetSourceFile": "tags/UnitTags"},
+						"unitExcludedTagSet": {"items": [], "tagSetSourceFile": "tags/UnitTags"},
+						"spawnEffectTags": {"items": [], "tagSetSourceFile": "tags/SpawnEffectTags"},
+						"pilotDefId": "pilot_d4_pilot",
+						"pilotTagSet": {"items": [], "tagSetSourceFile": "tags/PilotTags" },
+						"pilotExcludedTagSet": {"items": [], "tagSetSourceFile": "tags/PilotTags"},
+						"selectedUnitType": "UNDEFINED",
+						"selectedUnitDefId": "",
+						"selectedPilotDefId": ""
+					}
+				]
+			}			
+		]
+	},
+	"neutralToAllTeam": {
+		"encounterLayerData": {
+			"EncounterObjectGuid": "c1dd76b9-5f5f-46f1-b5a2-d1f22dd4991b"
+		},
+		"teamGuid": "61612bb3-abf9-4586-952a-0559fa9dcd75",
+		"teamName": "Neutral to All",
+		"faction": "INVALID_UNSET",
+		"teamLeaderCastDefId": "castDef_TeamLeader_Current",
+		"lanceOverrideList": []
+	},
+	"hostileToAllTeam": {
+		"encounterLayerData": {
+			"EncounterObjectGuid": "c1dd76b9-5f5f-46f1-b5a2-d1f22dd4991b"
+		},
+		"teamGuid": "3c9f3a20-ab03-4bcb-8ab6-b1ef0442bbf0",
+		"teamName": "Hostile to All",
+		"faction": "INVALID_UNSET",
+		"teamLeaderCastDefId": "castDef_TeamLeader_Current",
+		"lanceOverrideList": []
+	},
+	"employersAllyTeam": {
+		"encounterLayerData": null,
+		"teamGuid": "70af7e7f-39a8-4e81-87c2-bd01dcb01b5e",
+		"teamName": "Employers Ally",
+		"faction": "INVALID_UNSET",
+		"teamLeaderCastDefId": "castDef_TeamLeader_Current",
+		"lanceOverrideList": []
+	},
+	"contractTypeID": "MC2_08a"
+}
