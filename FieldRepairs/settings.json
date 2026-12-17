@@ -1,7 +1,7 @@
 {
         "EnableTBAS_Injuries": true,
 		"DisableInjuriesForTroopers": true,
-		"Debug": true,
+		"Debug": false,
 		"Trace": false,
 		"Skirmish": {
 			"Tag": "spawn_poorly_maintained_50"
