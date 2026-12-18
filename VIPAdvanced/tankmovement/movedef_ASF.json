@@ -1,0 +1,21 @@
+{
+	"Description": {
+		"Id": "movedef_ASF",
+		"Name": "MovementCapabilitiesDef for true Aerospace Fighters that can move entire maps in the blink of an eye.",
+		"Details": "",
+		"Icon": ""
+	},
+	"MaxWalkDistance": 99999.0,
+	"MaxSprintDistance": 99999.0,
+	"WalkVelocity": 200.0,
+	"RunVelocity": 200.0,
+	"SprintVelocity": 200.0,
+	"LimpVelocity": 28.0,
+	"WalkAcceleration": 25.0,
+	"SprintAcceleration": 30.0,
+	"MaxRadialVelocity": 90.0,
+	"MaxRadialAcceleration": 180.0,
+	"MaxJumpVel": 80.0,
+	"MaxJumpAccel": 30.0,
+	"MaxJumpVerticalAccel": 60.0
+}
