@@ -496,4 +496,6 @@ nodes:
         header: EPILOGUE
         subheader: In Orbit - Coromodir
     - reward: Sword_Reward_End
+    - event:
+        id: forcedevent_Argo_Conversation
     - goto: Exit
