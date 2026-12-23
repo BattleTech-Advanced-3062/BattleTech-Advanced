@@ -18,10 +18,10 @@
 		{
 			"Scope": "StarSystem",
 			"RequirementTags": {
-				"items": [],
+				"items": []
 			},
 			"ExclusionTags": {
-				"items": [],
+				"items": []
 			},
 			"RequirementComparisons": []
 		}
@@ -133,7 +133,7 @@
 			"overrideDialogueBucketId": "",
 			"dialogueContent": [
 				{
-					"words": "Great show, Commander, the ComGuard adepts are already pouring over the data from the duel as we speak.",
+					"words": "Great show, Commander, the ComGuard adepts are already poring over the data from the duel as we speak.",
 					"wordsColor": {
 						"r": 1,
 						"g": 1,
@@ -207,13 +207,13 @@
 				"name": "Spawner_PlayerLance",
 				"lanceDefId": "Manual",
 				"lanceTagSet": {
-					"items": [],
+					"items": []
 				},
 				"lanceExcludedTagSet": {
-					"items": [],
+					"items": []
 				},
 				"spawnEffectTags": {
-					"items": [],
+					"items": []
 				},
 				"lanceDifficultyAdjustment": 0,
 				"selectedLanceDefId": null,
@@ -231,23 +231,23 @@
 							"items": [
 								"2ndArmyVMu",
 								"unit_mech"
-							],
+							]
 						},
 						"unitExcludedTagSet": {
 							"items": [
 								"unit_light",
 								"unit_bracket_low"
-							],
+							]
 						},
 						"spawnEffectTags": {
-							"items": [],
+							"items": []
 						},
 						"pilotDefId": "",
 						"pilotTagSet": {
-							"items": [],
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -296,16 +296,16 @@
 					"items": [
 						"lance_type_solo",
 						"lance_type_mech"
-					],
+					]
 				},
 				"lanceExcludedTagSet": {
 					"items": [
 						"lance_type_turret",
 						"lance_type_gladiator"
-					],
+					]
 				},
 				"spawnEffectTags": {
-					"items": [],
+					"items": []
 				},
 				"lanceDifficultyAdjustment": 2,
 				"selectedLanceDefId": "",
@@ -320,20 +320,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechDef_InheritLance",
 						"unitTagSet": {
-							"items": [],
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
+							"items": []
 						},
 						"pilotDefId": "pilot_gameworld_gladiator",
 						"pilotTagSet": {
-							"items": [],
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
