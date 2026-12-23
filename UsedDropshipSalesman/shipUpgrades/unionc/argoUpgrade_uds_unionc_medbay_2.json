@@ -1,44 +1,42 @@
 {
-    "Description" : {
-        "Cost" : 0,
-        "Rarity" : 0,
-        "Purchasable" : true,
-        "UIName" : "",
-        "Id" : "argoUpgrade_uds_unionc_medbay_2",
-        "Name" : "Med Bay Modernization",
-        "Details" : "The Med Bay's operational but it is, to be polite, aged at best and obsolete at worst. It's a good tim eto modernize the Med Bay and bring it into the 31st century.",
-        "Icon" : "uixSvgIcon_shipUpgrade_medbay2"
-    },
-    "Illustration" : "uixTxrSpot_MedBay",
-    "Location" : "SHIP",
-    "shipUpgradeCategoryID" : "MED_BAY",
-    "AssignedCastDefId": "castDef_FarahDefault",
-    "AssignedCastDescription": "Our doctors are doing their best with what they've got but what they've got isn't much. Let's help them out.",
-    "RequiredModules" : {
-        "items" : [
-            "argoUpgrade_uds_persistent_medtech_crew_1",
-            "argoUpgrade_uds_unionc_medbay_1"
-        ],
-        "tagSetSourceFile" : ""
-    },
-    "Requirements" : [
-        
-    ],
-    "TechCost" : 14,
-    "PurchaseCost" : 450000,
-    "AdditionalCost" : 500,
-    "Tags" : {
-        "items" : [
-            "uds_upgrade_medbay_2"
-        ],
-        "tagSetSourceFile" : ""
-    },
-    "Stats" : [
+	"Description": {
+		"Cost": 0,
+		"Rarity": 0,
+		"Purchasable": true,
+		"UIName": "",
+		"Id": "argoUpgrade_uds_unionc_medbay_2",
+		"Name": "Med Bay Modernization",
+		"Details": "The Med Bay's operational but it is, to be polite, aged at best and obsolete at worst. It's a good time to modernize the Med Bay and bring it into the 31st century.",
+		"Icon": "uixSvgIcon_shipUpgrade_medbay2"
+	},
+	"Illustration": "uixTxrSpot_MedBay",
+	"Location": "SHIP",
+	"shipUpgradeCategoryID": "MED_BAY",
+	"AssignedCastDefId": "castDef_FarahDefault",
+	"AssignedCastDescription": "Our doctors are doing their best with what they've got but what they've got isn't much. Let's help them out.",
+	"RequiredModules": {
+		"items": [
+			"argoUpgrade_uds_persistent_medtech_crew_1",
+			"argoUpgrade_uds_unionc_medbay_1"
+		],
+		"tagSetSourceFile": ""
+	},
+	"Requirements": [],
+	"TechCost": 14,
+	"PurchaseCost": 450000,
+	"AdditionalCost": 500,
+	"Tags": {
+		"items": [
+			"uds_upgrade_medbay_2"
+		],
+		"tagSetSourceFile": ""
+	},
+	"Stats": [
 		{
-			"typeString" : "System.Int32",
-			"name" : "MedTechSkill",
-			"value" : 2,
-			"valueConstant" : ""
+			"typeString": "System.Int32",
+			"name": "MedTechSkill",
+			"value": 2,
+			"valueConstant": ""
 		}
-    ]
+	]
 }

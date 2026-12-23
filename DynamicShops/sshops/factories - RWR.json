@@ -49,5 +49,12 @@
 			"tag": "planet_name_kwangjong-ni"
 		},
 		"items": "BTA_List_KwangjongNi"
+	},
+	{
+		"name": "Finmark",
+		"conditions": {
+			"tag": "planet_name_finmark"
+		},
+		"items": "BTA_List_Finmark"
 	}
 ]
