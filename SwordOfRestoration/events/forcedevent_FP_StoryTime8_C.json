@@ -55,6 +55,17 @@
 									]
 								}
 							],
+							"ForceEvents": [],
+							"TemporaryResult": false,
+							"ResultDuration": 0
+						},
+						{
+							"Scope": "Company",
+							"Requirements": null,
+							"AddedTags": {},
+							"RemovedTags": {},
+							"Stats": [],
+							"Actions": [],
 							"ForceEvents": [
 								{
 									"Scope": "Company",
