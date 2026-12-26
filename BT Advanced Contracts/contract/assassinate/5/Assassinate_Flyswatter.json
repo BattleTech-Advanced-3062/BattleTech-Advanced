@@ -18,10 +18,10 @@
 		{
 			"Scope": "StarSystem",
 			"RequirementTags": {
-				"items": [],
+				"items": []
 			},
 			"ExclusionTags": {
-				"items": [],
+				"items": []
 			},
 			"RequirementComparisons": [
 				{
@@ -84,10 +84,10 @@
 					"Scope": "Company",
 					"Requirements": null,
 					"AddedTags": {
-						"items": [],
+						"items": []
 					},
 					"RemovedTags": {
-						"items": [],
+						"items": []
 					},
 					"Stats": [
 						{
@@ -120,10 +120,10 @@
 					"Scope": "Company",
 					"Requirements": null,
 					"AddedTags": {
-						"items": [],
+						"items": []
 					},
 					"RemovedTags": {
-						"items": [],
+						"items": []
 					},
 					"Stats": [
 						{
@@ -578,13 +578,13 @@
 				"name": "Spawner_PlayerLance",
 				"lanceDefId": "Manual",
 				"lanceTagSet": {
-					"items": [],
+					"items": []
 				},
 				"lanceExcludedTagSet": {
-					"items": [],
+					"items": []
 				},
 				"spawnEffectTags": {
-					"items": [],
+					"items": []
 				},
 				"lanceDifficultyAdjustment": 0,
 				"selectedLanceDefId": "",
@@ -599,20 +599,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechDef_None",
 						"unitTagSet": {
-							"items": [],
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
+							"items": []
 						},
 						"pilotDefId": "pilotDef_InheritLance",
 						"pilotTagSet": {
-							"items": [],
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -627,20 +627,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechDef_None",
 						"unitTagSet": {
-							"items": [],
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
+							"items": []
 						},
 						"pilotDefId": "pilotDef_InheritLance",
 						"pilotTagSet": {
-							"items": [],
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -655,20 +655,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechDef_None",
 						"unitTagSet": {
-							"items": [],
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
+							"items": []
 						},
 						"pilotDefId": "pilotDef_InheritLance",
 						"pilotTagSet": {
-							"items": [],
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -683,20 +683,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechDef_None",
 						"unitTagSet": {
-							"items": [],
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
+							"items": []
 						},
 						"pilotDefId": "pilotDef_InheritLance",
 						"pilotTagSet": {
-							"items": [],
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -744,15 +744,16 @@
 				"lanceTagSet": {
 					"items": [
 						"lance_type_heavy"
-					],
+					]
 				},
 				"lanceExcludedTagSet": {
 					"items": [
-						"lance_type_gladiator"
-					],
+						"lance_type_gladiator",
+						"lance_type_turret"
+					]
 				},
 				"spawnEffectTags": {
-					"items": [],
+					"items": []
 				},
 				"lanceDifficultyAdjustment": 2,
 				"selectedLanceDefId": "",
@@ -767,20 +768,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechDef_InheritLance",
 						"unitTagSet": {
-							"items": [],
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
+							"items": []
 						},
 						"pilotDefId": "pilotDef_InheritLance",
 						"pilotTagSet": {
-							"items": [],
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -795,20 +796,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechDef_InheritLance",
 						"unitTagSet": {
-							"items": [],
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
+							"items": []
 						},
 						"pilotDefId": "pilotDef_InheritLance",
 						"pilotTagSet": {
-							"items": [],
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -823,20 +824,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechDef_InheritLance",
 						"unitTagSet": {
-							"items": [],
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
+							"items": []
 						},
 						"pilotDefId": "pilotDef_InheritLance",
 						"pilotTagSet": {
-							"items": [],
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -851,20 +852,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechDef_InheritLance",
 						"unitTagSet": {
-							"items": [],
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
+							"items": []
 						},
 						"pilotDefId": "pilotDef_InheritLance",
 						"pilotTagSet": {
-							"items": [],
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -881,15 +882,15 @@
 				"lanceTagSet": {
 					"items": [
 						"lance_type_support"
-					],
+					]
 				},
 				"lanceExcludedTagSet": {
 					"items": [
 						"lance_type_gladiator"
-					],
+					]
 				},
 				"spawnEffectTags": {
-					"items": [],
+					"items": []
 				},
 				"lanceDifficultyAdjustment": 1,
 				"selectedLanceDefId": "",
@@ -904,20 +905,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechDef_InheritLance",
 						"unitTagSet": {
-							"items": [],
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
+							"items": []
 						},
 						"pilotDefId": "pilotDef_InheritLance",
 						"pilotTagSet": {
-							"items": [],
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -932,20 +933,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechDef_InheritLance",
 						"unitTagSet": {
-							"items": [],
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
+							"items": []
 						},
 						"pilotDefId": "pilotDef_InheritLance",
 						"pilotTagSet": {
-							"items": [],
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -960,20 +961,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechDef_InheritLance",
 						"unitTagSet": {
-							"items": [],
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
+							"items": []
 						},
 						"pilotDefId": "pilotDef_InheritLance",
 						"pilotTagSet": {
-							"items": [],
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -988,20 +989,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechDef_InheritLance",
 						"unitTagSet": {
-							"items": [],
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
+							"items": []
 						},
 						"pilotDefId": "pilotDef_InheritLance",
 						"pilotTagSet": {
-							"items": [],
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -1016,16 +1017,16 @@
 				"name": "Lance_Enemy_AssassinationTarget",
 				"lanceDefId": "Manual",
 				"lanceTagSet": {
-					"items": [],
+					"items": []
 				},
 				"lanceExcludedTagSet": {
 					"items": [
 						"no_extended_lance",
 						"lance_type_gladiator"
-					],
+					]
 				},
 				"spawnEffectTags": {
-					"items": [],
+					"items": []
 				},
 				"lanceDifficultyAdjustment": 0,
 				"selectedLanceDefId": "",
@@ -1040,20 +1041,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechdef_cicada_CDA-2A",
 						"unitTagSet": {
-							"items": [],
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
+							"items": []
 						},
 						"pilotDefId": "pilot_d7_pilot",
 						"pilotTagSet": {
-							"items": [],
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -1068,20 +1069,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechDef_None",
 						"unitTagSet": {
-							"items": [],
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
+							"items": []
 						},
 						"pilotDefId": "",
 						"pilotTagSet": {
-							"items": [],
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -1096,20 +1097,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechDef_None",
 						"unitTagSet": {
-							"items": [],
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
+							"items": []
 						},
 						"pilotDefId": "",
 						"pilotTagSet": {
-							"items": [],
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
@@ -1124,20 +1125,20 @@
 						"unitType": "Mech",
 						"unitDefId": "mechDef_None",
 						"unitTagSet": {
-							"items": [],
+							"items": []
 						},
 						"unitExcludedTagSet": {
-							"items": [],
+							"items": []
 						},
 						"spawnEffectTags": {
-							"items": [],
+							"items": []
 						},
 						"pilotDefId": "",
 						"pilotTagSet": {
-							"items": [],
+							"items": []
 						},
 						"pilotExcludedTagSet": {
-							"items": [],
+							"items": []
 						},
 						"selectedUnitType": "UNDEFINED",
 						"selectedUnitDefId": "",
