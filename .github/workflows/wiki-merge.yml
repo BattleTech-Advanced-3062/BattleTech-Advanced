@@ -41,7 +41,7 @@ jobs:
               run: |
                 python3 /home/runner/work/BattleTech-Advanced/BattleTech-Advanced/wiki-gen/src/factionRenderer.py
     factory-update:
-        needs: cloudflare-pass-enable
+        needs: faction-update
         name: Post Factory Info to Wiki
         runs-on: ubuntu-latest
         steps:
@@ -60,9 +60,72 @@ jobs:
                 WIKI_PASS: ${{ secrets.WIKI_PASS }}
                 WIKI_USER: ${{ secrets.WIKI_USER}}
               run: |
-                python3 /home/runner/work/BattleTech-Advanced/BattleTech-Advanced/wiki-gen/src/factoryRenderer.py
-    pilot-update:
+                python3 /home/runner/work/BattleTech-Advanced/BattleTech-Advanced/wiki-gen/src/factoryRenderer.py   
+    starterCollection-update:
+        needs: factory-update
+        name: Post starterCollection Gear Info to Wiki
+        runs-on: ubuntu-latest
+        steps:
+            - name: Check out repository code
+              uses: actions/checkout@v5
+              with:
+                repository: ${{ github.repository }}
+                path: bta
+            - name: Check out automation code
+              uses: actions/checkout@v5
+              with:
+                repository: 'BattleTech-Advanced-3062/bta-wiki-automation'
+                path: wiki-gen
+            - name: Run starterCollection automation
+              env:
+                WIKI_PASS: ${{ secrets.WIKI_PASS }}
+                WIKI_USER: ${{ secrets.WIKI_USER}}
+              run: |
+                python3 /home/runner/work/BattleTech-Advanced/BattleTech-Advanced/wiki-gen/src/starterCollectionRenderer.py   
+    starterList-update:
+        needs: starterCollection-update
+        name: Post starterList Gear Info to Wiki
+        runs-on: ubuntu-latest
+        steps:
+            - name: Check out repository code
+              uses: actions/checkout@v5
+              with:
+                repository: ${{ github.repository }}
+                path: bta
+            - name: Check out automation code
+              uses: actions/checkout@v5
+              with:
+                repository: 'BattleTech-Advanced-3062/bta-wiki-automation'
+                path: wiki-gen
+            - name: Run starterList automation
+              env:
+                WIKI_PASS: ${{ secrets.WIKI_PASS }}
+                WIKI_USER: ${{ secrets.WIKI_USER}}
+              run: |
+                python3 /home/runner/work/BattleTech-Advanced/BattleTech-Advanced/wiki-gen/src/starterListRenderer.py 
+    skill-update:
         needs: cloudflare-pass-enable
+        name: Post Skill Info to Wiki
+        runs-on: ubuntu-latest
+        steps:
+            - name: Check out repository code
+              uses: actions/checkout@v5
+              with:
+                repository: ${{ github.repository }}
+                path: bta
+            - name: Check out automation code
+              uses: actions/checkout@v5
+              with:
+                repository: 'BattleTech-Advanced-3062/bta-wiki-automation'
+                path: wiki-gen
+            - name: Run Skill automation
+              env:
+                WIKI_PASS: ${{ secrets.WIKI_PASS }}
+                WIKI_USER: ${{ secrets.WIKI_USER}}
+              run: |
+                python3 /home/runner/work/BattleTech-Advanced/BattleTech-Advanced/wiki-gen/src/abilityRenderer.py
+    pilot-update:
+        needs: skill-update
         name: Post Pilot Info to Wiki
         runs-on: ubuntu-latest
         steps:
@@ -82,6 +145,279 @@ jobs:
                 WIKI_USER: ${{ secrets.WIKI_USER}}
               run: |
                 python3 /home/runner/work/BattleTech-Advanced/BattleTech-Advanced/wiki-gen/src/pilotRenderer.py
+    armor-update:
+        needs: cloudflare-pass-enable
+        name: Post Armor Info to Wiki
+        runs-on: ubuntu-latest
+        steps:
+            - name: Check out repository code
+              uses: actions/checkout@v5
+              with:
+                repository: ${{ github.repository }}
+                path: bta
+            - name: Check out automation code
+              uses: actions/checkout@v5
+              with:
+                repository: 'BattleTech-Advanced-3062/bta-wiki-automation'
+                path: wiki-gen
+            - name: Run armor automation
+              env:
+                WIKI_PASS: ${{ secrets.WIKI_PASS }}
+                WIKI_USER: ${{ secrets.WIKI_USER}}
+              run: |
+                python3 /home/runner/work/BattleTech-Advanced/BattleTech-Advanced/wiki-gen/src/armorRenderer.py
+    structure-update:
+        needs: armor-update
+        name: Post Structure Info to Wiki
+        runs-on: ubuntu-latest
+        steps:
+            - name: Check out repository code
+              uses: actions/checkout@v5
+              with:
+                repository: ${{ github.repository }}
+                path: bta
+            - name: Check out automation code
+              uses: actions/checkout@v5
+              with:
+                repository: 'BattleTech-Advanced-3062/bta-wiki-automation'
+                path: wiki-gen
+            - name: Run Structure automation
+              env:
+                WIKI_PASS: ${{ secrets.WIKI_PASS }}
+                WIKI_USER: ${{ secrets.WIKI_USER}}
+              run: |
+                python3 /home/runner/work/BattleTech-Advanced/BattleTech-Advanced/wiki-gen/src/structureRenderer.py  
+    cockpit-update:
+        needs: structure-update
+        name: Post Cockpit Info to Wiki
+        runs-on: ubuntu-latest
+        steps:
+            - name: Check out repository code
+              uses: actions/checkout@v5
+              with:
+                repository: ${{ github.repository }}
+                path: bta
+            - name: Check out automation code
+              uses: actions/checkout@v5
+              with:
+                repository: 'BattleTech-Advanced-3062/bta-wiki-automation'
+                path: wiki-gen
+            - name: Run Cockpit automation
+              env:
+                WIKI_PASS: ${{ secrets.WIKI_PASS }}
+                WIKI_USER: ${{ secrets.WIKI_USER}}
+              run: |
+                python3 /home/runner/work/BattleTech-Advanced/BattleTech-Advanced/wiki-gen/src/cockpitRenderer.py
+    actuator-update:
+        needs: cockpit-update
+        name: Post Actuator Info to Wiki
+        runs-on: ubuntu-latest
+        steps:
+            - name: Check out repository code
+              uses: actions/checkout@v5
+              with:
+                repository: ${{ github.repository }}
+                path: bta
+            - name: Check out automation code
+              uses: actions/checkout@v5
+              with:
+                repository: 'BattleTech-Advanced-3062/bta-wiki-automation'
+                path: wiki-gen
+            - name: Run Actuator automation
+              env:
+                WIKI_PASS: ${{ secrets.WIKI_PASS }}
+                WIKI_USER: ${{ secrets.WIKI_USER}}
+              run: |
+                python3 /home/runner/work/BattleTech-Advanced/BattleTech-Advanced/wiki-gen/src/actuatorRenderer.py
+    cooling-update:
+        needs: actuator-update
+        name: Post Cooling Info to Wiki
+        runs-on: ubuntu-latest
+        steps:
+            - name: Check out repository code
+              uses: actions/checkout@v5
+              with:
+                repository: ${{ github.repository }}
+                path: bta
+            - name: Check out automation code
+              uses: actions/checkout@v5
+              with:
+                repository: 'BattleTech-Advanced-3062/bta-wiki-automation'
+                path: wiki-gen
+            - name: Run Cooling automation
+              env:
+                WIKI_PASS: ${{ secrets.WIKI_PASS }}
+                WIKI_USER: ${{ secrets.WIKI_USER}}
+              run: |
+                python3 /home/runner/work/BattleTech-Advanced/BattleTech-Advanced/wiki-gen/src/coolingRenderer.py
+    engine-update:
+        needs: cooling-update
+        name: Post Engine Info to Wiki
+        runs-on: ubuntu-latest
+        steps:
+            - name: Check out repository code
+              uses: actions/checkout@v5
+              with:
+                repository: ${{ github.repository }}
+                path: bta
+            - name: Check out automation code
+              uses: actions/checkout@v5
+              with:
+                repository: 'BattleTech-Advanced-3062/bta-wiki-automation'
+                path: wiki-gen
+            - name: Run Engine automation
+              env:
+                WIKI_PASS: ${{ secrets.WIKI_PASS }}
+                WIKI_USER: ${{ secrets.WIKI_USER}}
+              run: |
+                python3 /home/runner/work/BattleTech-Advanced/BattleTech-Advanced/wiki-gen/src/engineRenderer.py
+    gyro-update:
+        needs: engine-update
+        name: Post Gyro Info to Wiki
+        runs-on: ubuntu-latest
+        steps:
+            - name: Check out repository code
+              uses: actions/checkout@v5
+              with:
+                repository: ${{ github.repository }}
+                path: bta
+            - name: Check out automation code
+              uses: actions/checkout@v5
+              with:
+                repository: 'BattleTech-Advanced-3062/bta-wiki-automation'
+                path: wiki-gen
+            - name: Run Gyro automation
+              env:
+                WIKI_PASS: ${{ secrets.WIKI_PASS }}
+                WIKI_USER: ${{ secrets.WIKI_USER}}
+              run: |
+                python3 /home/runner/work/BattleTech-Advanced/BattleTech-Advanced/wiki-gen/src/gyroRenderer.py
+    jumpjet-update:
+        needs: gyro-update
+        name: Post Jump Jet Info to Wiki
+        runs-on: ubuntu-latest
+        steps:
+            - name: Check out repository code
+              uses: actions/checkout@v5
+              with:
+                repository: ${{ github.repository }}
+                path: bta
+            - name: Check out automation code
+              uses: actions/checkout@v5
+              with:
+                repository: 'BattleTech-Advanced-3062/bta-wiki-automation'
+                path: wiki-gen
+            - name: Run Jump Jet automation
+              env:
+                WIKI_PASS: ${{ secrets.WIKI_PASS }}
+                WIKI_USER: ${{ secrets.WIKI_USER}}
+              run: |
+                python3 /home/runner/work/BattleTech-Advanced/BattleTech-Advanced/wiki-gen/src/jumpjetRenderer.py
+    beacon-update:
+        needs: jumpjet-update
+        name: Post Beacon Info to Wiki
+        runs-on: ubuntu-latest
+        steps:
+            - name: Check out repository code
+              uses: actions/checkout@v5
+              with:
+                repository: ${{ github.repository }}
+                path: bta
+            - name: Check out automation code
+              uses: actions/checkout@v5
+              with:
+                repository: 'BattleTech-Advanced-3062/bta-wiki-automation'
+                path: wiki-gen
+            - name: Run Beacon automation
+              env:
+                WIKI_PASS: ${{ secrets.WIKI_PASS }}
+                WIKI_USER: ${{ secrets.WIKI_USER}}
+              run: |
+                python3 /home/runner/work/BattleTech-Advanced/BattleTech-Advanced/wiki-gen/src/callinRenderer.py 
+    myomer-update:
+        needs: beacon-update
+        name: Post Myomer Info to Wiki
+        runs-on: ubuntu-latest
+        steps:
+            - name: Check out repository code
+              uses: actions/checkout@v5
+              with:
+                repository: ${{ github.repository }}
+                path: bta
+            - name: Check out automation code
+              uses: actions/checkout@v5
+              with:
+                repository: 'BattleTech-Advanced-3062/bta-wiki-automation'
+                path: wiki-gen
+            - name: Run Myomer automation
+              env:
+                WIKI_PASS: ${{ secrets.WIKI_PASS }}
+                WIKI_USER: ${{ secrets.WIKI_USER}}
+              run: |
+                python3 /home/runner/work/BattleTech-Advanced/BattleTech-Advanced/wiki-gen/src/myomerRenderer.py          
+    ewar-update:
+        needs: myomer-update
+        name: Post E-war Info to Wiki
+        runs-on: ubuntu-latest
+        steps:
+            - name: Check out repository code
+              uses: actions/checkout@v5
+              with:
+                repository: ${{ github.repository }}
+                path: bta
+            - name: Check out automation code
+              uses: actions/checkout@v5
+              with:
+                repository: 'BattleTech-Advanced-3062/bta-wiki-automation'
+                path: wiki-gen
+            - name: Run E-war automation
+              env:
+                WIKI_PASS: ${{ secrets.WIKI_PASS }}
+                WIKI_USER: ${{ secrets.WIKI_USER}}
+              run: |
+                python3 /home/runner/work/BattleTech-Advanced/BattleTech-Advanced/wiki-gen/src/ewarRenderer.py           
+    thermal-update:
+        needs: ewar-update
+        name: Post Thermal Gear Info to Wiki
+        runs-on: ubuntu-latest
+        steps:
+            - name: Check out repository code
+              uses: actions/checkout@v5
+              with:
+                repository: ${{ github.repository }}
+                path: bta
+            - name: Check out automation code
+              uses: actions/checkout@v5
+              with:
+                repository: 'BattleTech-Advanced-3062/bta-wiki-automation'
+                path: wiki-gen
+            - name: Run Thermal Gear automation
+              env:
+                WIKI_PASS: ${{ secrets.WIKI_PASS }}
+                WIKI_USER: ${{ secrets.WIKI_USER}}
+              run: |
+                python3 /home/runner/work/BattleTech-Advanced/BattleTech-Advanced/wiki-gen/src/thermalRenderer.py
+    dropship-update:
+        needs: thermal-update
+        name: Post dropship Gear Info to Wiki
+        runs-on: ubuntu-latest
+        steps:
+            - name: Check out repository code
+              uses: actions/checkout@v5
+              with:
+                repository: ${{ github.repository }}
+                path: bta
+            - name: Check out automation code
+              uses: actions/checkout@v5
+              with:
+                repository: 'BattleTech-Advanced-3062/bta-wiki-automation'
+                path: wiki-gen
+            - name: Run dropship automation
+              env:
+                WIKI_PASS: ${{ secrets.WIKI_PASS }}
+                WIKI_USER: ${{ secrets.WIKI_USER}}
+              run: |
+                python3 /home/runner/work/BattleTech-Advanced/BattleTech-Advanced/wiki-gen/src/dropshipRenderer.py
     vehicle-update:
         needs: cloudflare-pass-enable
         name: Post Vehicle Info to Wiki
@@ -104,7 +440,7 @@ jobs:
               run: |
                 python3 /home/runner/work/BattleTech-Advanced/BattleTech-Advanced/wiki-gen/src/vehicleRenderer.py
     weapon-update:
-        needs: cloudflare-pass-enable
+        needs: vehicle-update
         name: Post Weapon Info to Wiki
         runs-on: ubuntu-latest
         steps:
@@ -123,261 +459,9 @@ jobs:
                 WIKI_PASS: ${{ secrets.WIKI_PASS }}
                 WIKI_USER: ${{ secrets.WIKI_USER}}
               run: |
-                python3 /home/runner/work/BattleTech-Advanced/BattleTech-Advanced/wiki-gen/src/weaponRenderer.py
-    armor-update:
-        needs: cloudflare-pass-enable
-        name: Post Armor Info to Wiki
-        runs-on: ubuntu-latest
-        steps:
-            - name: Check out repository code
-              uses: actions/checkout@v5
-              with:
-                repository: ${{ github.repository }}
-                path: bta
-            - name: Check out automation code
-              uses: actions/checkout@v5
-              with:
-                repository: 'BattleTech-Advanced-3062/bta-wiki-automation'
-                path: wiki-gen
-            - name: Run armor automation
-              env:
-                WIKI_PASS: ${{ secrets.WIKI_PASS }}
-                WIKI_USER: ${{ secrets.WIKI_USER}}
-              run: |
-                python3 /home/runner/work/BattleTech-Advanced/BattleTech-Advanced/wiki-gen/src/armorRenderer.py
-    skill-update:
-        needs: cloudflare-pass-enable
-        name: Post Skill Info to Wiki
-        runs-on: ubuntu-latest
-        steps:
-            - name: Check out repository code
-              uses: actions/checkout@v5
-              with:
-                repository: ${{ github.repository }}
-                path: bta
-            - name: Check out automation code
-              uses: actions/checkout@v5
-              with:
-                repository: 'BattleTech-Advanced-3062/bta-wiki-automation'
-                path: wiki-gen
-            - name: Run Skill automation
-              env:
-                WIKI_PASS: ${{ secrets.WIKI_PASS }}
-                WIKI_USER: ${{ secrets.WIKI_USER}}
-              run: |
-                python3 /home/runner/work/BattleTech-Advanced/BattleTech-Advanced/wiki-gen/src/abilityRenderer.py
-    cockpit-update:
-        needs: cloudflare-pass-enable
-        name: Post Cockpit Info to Wiki
-        runs-on: ubuntu-latest
-        steps:
-            - name: Check out repository code
-              uses: actions/checkout@v5
-              with:
-                repository: ${{ github.repository }}
-                path: bta
-            - name: Check out automation code
-              uses: actions/checkout@v5
-              with:
-                repository: 'BattleTech-Advanced-3062/bta-wiki-automation'
-                path: wiki-gen
-            - name: Run Cockpit automation
-              env:
-                WIKI_PASS: ${{ secrets.WIKI_PASS }}
-                WIKI_USER: ${{ secrets.WIKI_USER}}
-              run: |
-                python3 /home/runner/work/BattleTech-Advanced/BattleTech-Advanced/wiki-gen/src/cockpitRenderer.py
-    actuator-update:
-        needs: cloudflare-pass-enable
-        name: Post Actuator Info to Wiki
-        runs-on: ubuntu-latest
-        steps:
-            - name: Check out repository code
-              uses: actions/checkout@v5
-              with:
-                repository: ${{ github.repository }}
-                path: bta
-            - name: Check out automation code
-              uses: actions/checkout@v5
-              with:
-                repository: 'BattleTech-Advanced-3062/bta-wiki-automation'
-                path: wiki-gen
-            - name: Run Actuator automation
-              env:
-                WIKI_PASS: ${{ secrets.WIKI_PASS }}
-                WIKI_USER: ${{ secrets.WIKI_USER}}
-              run: |
-                python3 /home/runner/work/BattleTech-Advanced/BattleTech-Advanced/wiki-gen/src/actuatorRenderer.py
-    cooling-update:
-        needs: cloudflare-pass-enable
-        name: Post Cooling Info to Wiki
-        runs-on: ubuntu-latest
-        steps:
-            - name: Check out repository code
-              uses: actions/checkout@v5
-              with:
-                repository: ${{ github.repository }}
-                path: bta
-            - name: Check out automation code
-              uses: actions/checkout@v5
-              with:
-                repository: 'BattleTech-Advanced-3062/bta-wiki-automation'
-                path: wiki-gen
-            - name: Run Cooling automation
-              env:
-                WIKI_PASS: ${{ secrets.WIKI_PASS }}
-                WIKI_USER: ${{ secrets.WIKI_USER}}
-              run: |
-                python3 /home/runner/work/BattleTech-Advanced/BattleTech-Advanced/wiki-gen/src/coolingRenderer.py
-    engine-update:
-        needs: cloudflare-pass-enable
-        name: Post Engine Info to Wiki
-        runs-on: ubuntu-latest
-        steps:
-            - name: Check out repository code
-              uses: actions/checkout@v5
-              with:
-                repository: ${{ github.repository }}
-                path: bta
-            - name: Check out automation code
-              uses: actions/checkout@v5
-              with:
-                repository: 'BattleTech-Advanced-3062/bta-wiki-automation'
-                path: wiki-gen
-            - name: Run Engine automation
-              env:
-                WIKI_PASS: ${{ secrets.WIKI_PASS }}
-                WIKI_USER: ${{ secrets.WIKI_USER}}
-              run: |
-                python3 /home/runner/work/BattleTech-Advanced/BattleTech-Advanced/wiki-gen/src/engineRenderer.py
-    gyro-update:
-        needs: cloudflare-pass-enable
-        name: Post Gyro Info to Wiki
-        runs-on: ubuntu-latest
-        steps:
-            - name: Check out repository code
-              uses: actions/checkout@v5
-              with:
-                repository: ${{ github.repository }}
-                path: bta
-            - name: Check out automation code
-              uses: actions/checkout@v5
-              with:
-                repository: 'BattleTech-Advanced-3062/bta-wiki-automation'
-                path: wiki-gen
-            - name: Run Gyro automation
-              env:
-                WIKI_PASS: ${{ secrets.WIKI_PASS }}
-                WIKI_USER: ${{ secrets.WIKI_USER}}
-              run: |
-                python3 /home/runner/work/BattleTech-Advanced/BattleTech-Advanced/wiki-gen/src/gyroRenderer.py
-    jumpjet-update:
-        needs: cloudflare-pass-enable
-        name: Post Jump Jet Info to Wiki
-        runs-on: ubuntu-latest
-        steps:
-            - name: Check out repository code
-              uses: actions/checkout@v5
-              with:
-                repository: ${{ github.repository }}
-                path: bta
-            - name: Check out automation code
-              uses: actions/checkout@v5
-              with:
-                repository: 'BattleTech-Advanced-3062/bta-wiki-automation'
-                path: wiki-gen
-            - name: Run Jump Jet automation
-              env:
-                WIKI_PASS: ${{ secrets.WIKI_PASS }}
-                WIKI_USER: ${{ secrets.WIKI_USER}}
-              run: |
-                python3 /home/runner/work/BattleTech-Advanced/BattleTech-Advanced/wiki-gen/src/jumpjetRenderer.py
-    structure-update:
-        needs: cloudflare-pass-enable
-        name: Post Structure Info to Wiki
-        runs-on: ubuntu-latest
-        steps:
-            - name: Check out repository code
-              uses: actions/checkout@v5
-              with:
-                repository: ${{ github.repository }}
-                path: bta
-            - name: Check out automation code
-              uses: actions/checkout@v5
-              with:
-                repository: 'BattleTech-Advanced-3062/bta-wiki-automation'
-                path: wiki-gen
-            - name: Run Structure automation
-              env:
-                WIKI_PASS: ${{ secrets.WIKI_PASS }}
-                WIKI_USER: ${{ secrets.WIKI_USER}}
-              run: |
-                python3 /home/runner/work/BattleTech-Advanced/BattleTech-Advanced/wiki-gen/src/structureRenderer.py  
-    beacon-update:
-        needs: cloudflare-pass-enable
-        name: Post Beacon Info to Wiki
-        runs-on: ubuntu-latest
-        steps:
-            - name: Check out repository code
-              uses: actions/checkout@v5
-              with:
-                repository: ${{ github.repository }}
-                path: bta
-            - name: Check out automation code
-              uses: actions/checkout@v5
-              with:
-                repository: 'BattleTech-Advanced-3062/bta-wiki-automation'
-                path: wiki-gen
-            - name: Run Beacon automation
-              env:
-                WIKI_PASS: ${{ secrets.WIKI_PASS }}
-                WIKI_USER: ${{ secrets.WIKI_USER}}
-              run: |
-                python3 /home/runner/work/BattleTech-Advanced/BattleTech-Advanced/wiki-gen/src/callinRenderer.py 
-    myomer-update:
-        needs: cloudflare-pass-enable
-        name: Post Myomer Info to Wiki
-        runs-on: ubuntu-latest
-        steps:
-            - name: Check out repository code
-              uses: actions/checkout@v5
-              with:
-                repository: ${{ github.repository }}
-                path: bta
-            - name: Check out automation code
-              uses: actions/checkout@v5
-              with:
-                repository: 'BattleTech-Advanced-3062/bta-wiki-automation'
-                path: wiki-gen
-            - name: Run Myomer automation
-              env:
-                WIKI_PASS: ${{ secrets.WIKI_PASS }}
-                WIKI_USER: ${{ secrets.WIKI_USER}}
-              run: |
-                python3 /home/runner/work/BattleTech-Advanced/BattleTech-Advanced/wiki-gen/src/myomerRenderer.py          
-    ewar-update:
-        needs: cloudflare-pass-enable
-        name: Post E-war Info to Wiki
-        runs-on: ubuntu-latest
-        steps:
-            - name: Check out repository code
-              uses: actions/checkout@v5
-              with:
-                repository: ${{ github.repository }}
-                path: bta
-            - name: Check out automation code
-              uses: actions/checkout@v5
-              with:
-                repository: 'BattleTech-Advanced-3062/bta-wiki-automation'
-                path: wiki-gen
-            - name: Run E-war automation
-              env:
-                WIKI_PASS: ${{ secrets.WIKI_PASS }}
-                WIKI_USER: ${{ secrets.WIKI_USER}}
-              run: |
-                python3 /home/runner/work/BattleTech-Advanced/BattleTech-Advanced/wiki-gen/src/ewarRenderer.py 
+                python3 /home/runner/work/BattleTech-Advanced/BattleTech-Advanced/wiki-gen/src/weaponRenderer.py   
     quirk-update:
-        needs: cloudflare-pass-enable
+        needs: weapon-update
         name: Post Quirk Info to Wiki
         runs-on: ubuntu-latest
         steps:
@@ -396,94 +480,9 @@ jobs:
                 WIKI_PASS: ${{ secrets.WIKI_PASS }}
                 WIKI_USER: ${{ secrets.WIKI_USER}}
               run: |
-                python3 /home/runner/work/BattleTech-Advanced/BattleTech-Advanced/wiki-gen/src/quirkRenderer.py          
-    thermal-update:
-        needs: cloudflare-pass-enable
-        name: Post Thermal Gear Info to Wiki
-        runs-on: ubuntu-latest
-        steps:
-            - name: Check out repository code
-              uses: actions/checkout@v5
-              with:
-                repository: ${{ github.repository }}
-                path: bta
-            - name: Check out automation code
-              uses: actions/checkout@v5
-              with:
-                repository: 'BattleTech-Advanced-3062/bta-wiki-automation'
-                path: wiki-gen
-            - name: Run Thermal Gear automation
-              env:
-                WIKI_PASS: ${{ secrets.WIKI_PASS }}
-                WIKI_USER: ${{ secrets.WIKI_USER}}
-              run: |
-                python3 /home/runner/work/BattleTech-Advanced/BattleTech-Advanced/wiki-gen/src/thermalRenderer.py   
-    starterCollection-update:
-        needs: cloudflare-pass-enable
-        name: Post starterCollection Gear Info to Wiki
-        runs-on: ubuntu-latest
-        steps:
-            - name: Check out repository code
-              uses: actions/checkout@v5
-              with:
-                repository: ${{ github.repository }}
-                path: bta
-            - name: Check out automation code
-              uses: actions/checkout@v5
-              with:
-                repository: 'BattleTech-Advanced-3062/bta-wiki-automation'
-                path: wiki-gen
-            - name: Run starterCollection automation
-              env:
-                WIKI_PASS: ${{ secrets.WIKI_PASS }}
-                WIKI_USER: ${{ secrets.WIKI_USER}}
-              run: |
-                python3 /home/runner/work/BattleTech-Advanced/BattleTech-Advanced/wiki-gen/src/starterCollectionRenderer.py   
-    starterList-update:
-        needs: cloudflare-pass-enable
-        name: Post starterList Gear Info to Wiki
-        runs-on: ubuntu-latest
-        steps:
-            - name: Check out repository code
-              uses: actions/checkout@v5
-              with:
-                repository: ${{ github.repository }}
-                path: bta
-            - name: Check out automation code
-              uses: actions/checkout@v5
-              with:
-                repository: 'BattleTech-Advanced-3062/bta-wiki-automation'
-                path: wiki-gen
-            - name: Run starterList automation
-              env:
-                WIKI_PASS: ${{ secrets.WIKI_PASS }}
-                WIKI_USER: ${{ secrets.WIKI_USER}}
-              run: |
-                python3 /home/runner/work/BattleTech-Advanced/BattleTech-Advanced/wiki-gen/src/starterListRenderer.py   
-    dropship-update:
-        needs: cloudflare-pass-enable
-        name: Post dropship Gear Info to Wiki
-        runs-on: ubuntu-latest
-        steps:
-            - name: Check out repository code
-              uses: actions/checkout@v5
-              with:
-                repository: ${{ github.repository }}
-                path: bta
-            - name: Check out automation code
-              uses: actions/checkout@v5
-              with:
-                repository: 'BattleTech-Advanced-3062/bta-wiki-automation'
-                path: wiki-gen
-            - name: Run dropship automation
-              env:
-                WIKI_PASS: ${{ secrets.WIKI_PASS }}
-                WIKI_USER: ${{ secrets.WIKI_USER}}
-              run: |
-                python3 /home/runner/work/BattleTech-Advanced/BattleTech-Advanced/wiki-gen/src/dropshipRenderer.py   
-
+                python3 /home/runner/work/BattleTech-Advanced/BattleTech-Advanced/wiki-gen/src/quirkRenderer.py  
     import-game-info-to-wiki:
-        needs: cloudflare-pass-enable
+        needs: quirk-update
         name: Uploading game info to wiki
         runs-on: ubuntu-latest
         steps:
@@ -506,7 +505,7 @@ jobs:
                 ./bta-wiki-import import  -l https://www.bta3062.com/api.php  ./path-to-wikitext/
     cloudflare-pass-disable:
         if: ${{ always() }}
-        needs: [faction-update, factory-update, pilot-update, vehicle-update, import-game-info-to-wiki, armor-update, weapon-update, skill-update, cockpit-update, actuator-update, engine-update, gyro-update, jumpjet-update, structure-update, beacon-update, myomer-update, ewar-update, quirk-update, thermal-update, starterCollection-update, starterList-update, dropship-update]
+        needs: [starterList-update, pilot-update, dropship-update, import-game-info-to-wiki]
         name: Disable Cloudflare Workaround
         runs-on: ubuntu-latest
         steps:
