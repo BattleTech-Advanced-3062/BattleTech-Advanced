@@ -199,7 +199,7 @@
         {
             "Description" : {
                 "Id" : "outcome_1",
-                "Name" : "Deploy the Leopard to destroy the debris.",
+                "Name" : "Engage the DropShip's weapons to destroy the debris.",
                 "Details" : "Risky",
                 "Icon" : null
             },
@@ -209,7 +209,7 @@
                     "Description" : {
                         "Id" : "outcome_1_0",
                         "Name" : "Major success",
-                        "Details" : "You watch with amazement from a viewscreen as the Leopard jumps from the DropShip's docking collar and fires at the debris. With precise PPC barrages, Sumire carves out a gap for the DropShip to slip through as the rest of the junk drifts away.\r\n\r\nAfter the DropShip reaches a safe distance, Dr. Murad reports into Navigation over the comms. \"We were pelted by smaller shards, but hull damage was minimal. I'll run a diagnostic, but congratulations are in order\u2014Sumire, no one else could have pulled that off.\"\r\n\r\nSumire punches a fist into the air and says, \"It's a whole lot easier to thread a needle after you blast a giant hole through it!\"",
+                        "Details" : "You watch with amazement from a viewscreen as Sumire activates the weapons cluster and fires at the debris. With precise barrages, Sumire carves out a gap for the DropShip to slip through as the rest of the junk drifts away.\r\n\r\nAfter the DropShip reaches a safe distance, Dr. Murad reports into Navigation over the comms. \"We were pelted by smaller shards, but hull damage was minimal. I'll run a diagnostic, but congratulations are in order\u2014Sumire, no one else could have pulled that off.\"\r\n\r\nSumire punches a fist into the air and says, \"It's a whole lot easier to thread a needle after you blast a giant hole through it!\"",
                         "Icon" : null
                     },
                     "Weight" : 33,
@@ -243,7 +243,7 @@
                     "Description" : {
                         "Id" : "outcome_1_1",
                         "Name" : "Major damage to Med Bay",
-                        "Details" : "You watch from a viewscreen as the Leopard jumps from the DropShip's docking collar and fires at the debris. The LRM barrage scatters the scrap metal in unexpected directions. Pieces spin, break apart, and smack against the hull.\r\n\r\nAfter the DropShip reaches a safe distance, Dr. Murad reports in over the comms. \"The Med Bay took a serious hit. Expect a delay for a couple weeks as the MedTechs will be forced to operate with limited power until repairs are finalized.\"",
+                        "Details" : "You watch from a viewscreen as Sumire activates the weapons cluster and fires at the debris. The weapons barrage scatters the scrap metal in unexpected directions. Pieces spin, break apart, and smack against the hull.\r\n\r\nAfter the DropShip reaches a safe distance, Dr. Murad reports in over the comms. \"The Med Bay took a serious hit. Expect a delay for a couple weeks as the MedTechs will be forced to operate with limited power until repairs are finalized.\"",
                         "Icon" : null
                     },
                     "Weight" : 33,
@@ -294,7 +294,7 @@
                     "Description" : {
                         "Id" : "outcome_1_2",
                         "Name" : "Explosion in the Mech Hangar",
-                        "Details" : "You watch from a viewscreen as the Leopard jumps from the DropShip's docking collar and fires at the debris. The PPC barrage scatters the scrap metal in unexpected directions. Pieces spin, break apart, and smack against the hull.\r\n\r\nAfter the DropShip reaches a safe distance, Dr. Murad reports in over the comms. \"We sustained serious damage to the Mech Hangar. The 'Mechs are safe, but an unsecured canister exploded, injuring some of the technicians. It'll be a couple weeks before their injuries heal, and the MedBay will be a little cramped during this time.\"",
+                        "Details" : "You watch from a viewscreen as Sumire activates the weapons cluster and fires at the debris. The weapons barrage scatters the scrap metal in unexpected directions. Pieces spin, break apart, and smack against the hull.\r\n\r\nAfter the DropShip reaches a safe distance, Dr. Murad reports in over the comms. \"We sustained serious damage to the Mech Hangar. The 'Mechs are safe, but an unsecured canister exploded, injuring some of the technicians. It'll be a couple weeks before their injuries heal, and the MedBay will be a little cramped during this time.\"",
                         "Icon" : null
                     },
                     "Weight" : 33,
