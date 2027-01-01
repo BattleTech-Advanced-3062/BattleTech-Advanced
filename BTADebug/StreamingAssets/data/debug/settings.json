@@ -75,19 +75,19 @@
 		},
 		{
 			"k": "CustomShops",
-			"v": "Debug"
+			"v": "Error"
 		},
 		{
 			"k": "DynamicShops",
-			"v": "Debug"
+			"v": "Error"
 		},
 		{
 			"k": "LewdableTanks",
-			"v": "Debug"
+			"v": "Error"
 		},
 		{
 			"k": "CustomSalvage",
-			"v": "Debug"
+			"v": "Error"
 		},
 		{
 			"k": "CustomComponents",
@@ -96,6 +96,10 @@
 		{
 			"k": "MechEngineer",
 			"v": "Log"
+		},
+		{
+			"k": "CBTBE",
+			"v": "INFO"
 		}
 	],
 	"fileLogAppenders": [
