@@ -18,7 +18,7 @@
         "effectData": [
           {
             "Description": {
-              "Details": "Sharmat gains +20% damage reduction from his belief in his own superiority.",
+              "Details": "Sharmat gains +20% damage reduction in his Dagoth from his belief in his own superiority.",
               "Icon": "UixSvgIcon_specialEquip_System",
               "Id": "StatusEffect-Affinity-SharmatDagoth",
               "Name": "Sharmat Affinity Damage Reduction"
@@ -39,7 +39,7 @@
               "effectTargetType": "Creator",
               "effectTriggerType": "Passive",
               "hideApplicationFloatie": true,
-              "showInStatusPanel": false,
+              "showInStatusPanel": true,
               "showInTargetPreview": false
             }
           }
